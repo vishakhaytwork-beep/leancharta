@@ -4,6 +4,8 @@
   "lean": "PA1949",
   "title": "Parliament Act 1949",
   "enacted": "1949-12-16",
+  "base": "enacted",
+  "base_day": "1949-12-16",
   "versions": [
    "1991-02-01"
   ],
@@ -391,6 +393,25 @@
      "old": " \"",
      "new": "”",
      "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "preamble",
+   "title": "Preamble",
+   "enacted": "Be it enacted by the King's most Excellent Majesty, by and with the advice and consent of the Commons, in this present Parliament assembled, in accordance with the provisions of the Parliament Act, 1911, and by authority of the same, as follows:—",
+   "today": null,
+   "edits": [
+    {
+     "day": "1991-02-01",
+     "op": "omit",
+     "pos": 0,
+     "old": "",
+     "new": "",
+     "kind": "unexplained",
      "source": null,
      "via": "",
      "note": ""

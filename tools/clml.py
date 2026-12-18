@@ -88,8 +88,12 @@ def write(e, w: Writer, root: bool):
             write(num, w, False)  # records its refs
             n = plain(num)
             w.prefix = f"({n}) " if t != "P1" else f"{n} "
-    if t in ("Text", "P", "Para", "ListItem"):
+    if t in ("Text", "P", "Para", "ListItem", "tr"):
         w.line()
+    if t in ("td", "th") and not w.fresh:  # a table row is one line, its cells parted by " | "
+        w.space = True
+        w.words("|")
+        w.space = True
     span = None
     if t in CHANGE:
         span = [w.n, None, e.get("CommentaryRef"), e.get("ChangeId")]
@@ -100,7 +104,7 @@ def write(e, w: Writer, root: bool):
     if span:
         span[1] = w.n
         w.spans.append(span)
-    if t in ("Text", "P", "Para", "ListItem"):
+    if t in ("Text", "P", "Para", "ListItem", "tr"):
         w.line()
 
 
@@ -179,7 +183,7 @@ def provisions(root) -> list[dict]:
                     w.spans.append([w.n, w.n, r.get("Ref"), None])
                 return
             t = tag(e)
-            if t in ("Text", "P", "Para", "ListItem") and not any(r in roots for r in e.iter() if r is not e):
+            if t in ("Text", "P", "Para", "ListItem", "Tabular") and not any(r in roots for r in e.iter() if r is not e):
                 write(e, w, False)
                 return
             if t in SILENT:
@@ -195,6 +199,14 @@ def provisions(root) -> list[dict]:
         if text or spans:
             units.append({"id": uid, "title": heading(container), "text": text, "spans": spans})
 
+    # The preamble: in old Acts it can hold the Act's main words (the Bill of Rights' declarations).
+    pre = root.find(f".//{NS}PrimaryPreamble")
+    if pre is not None and not ended(pre):
+        w = Writer()
+        write(pre, w, True)
+        text, spans = finish(w)
+        if text or spans:
+            units.append({"id": "preamble", "title": "Preamble", "text": text, "spans": spans})
     body = root.find(f".//{NS}Body")
     if body is not None:
         for p1 in body.iter(NS + "P1"):
@@ -202,6 +214,9 @@ def provisions(root) -> list[dict]:
                 continue
             if not any(tag(a) == "P1" for a in ancestors(p1)):
                 unit(p1, p1.get("id"))
+    if body is not None:  # words of the body in no section of their own
+        top = {p for p in body.iter(NS + "P1") if not any(tag(x) == "P1" for x in ancestors(p))}
+        loose(body, "body-text", top)
     for sch in root.iter(NS + "Schedule"):
         num = re.search(r"(\d+[A-Z]*)", plain(sch.find(NS + "Number"))) or re.search(r"(\d+[A-Z]*)", sch.get("id") or "")
         sid = f"schedule-{num.group(1)}" if num else "schedule"  # an instrument's only Schedule has no number

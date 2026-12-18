@@ -42,6 +42,11 @@ def load():
         yield json.loads((ROOT / "data" / "acts" / f"{act['id'].replace('/', '-')}.json").read_text())
 
 
+def start(a: dict) -> str:
+    """The day the history starts: enactment, or the first version with text if there is no enacted text."""
+    return a.get("base_day", a["enacted"])
+
+
 def states(enacted_day: str, p: dict):
     """The provision's text after each day's amendments: [(day, text or None, edits that day)]."""
     out, t = [(enacted_day, p["enacted"], [])], p["enacted"]
@@ -109,7 +114,7 @@ def lasting(acts):
         a = d["act"]
         enacted = still = 0
         for p in d["provisions"]:
-            live, dead = threads(a["enacted"], p)
+            live, dead = threads(start(a), p)
             for x in dead:  # the words each source took out, whoever wrote them
                 if x["by"] in titles:
                     entry(x["by"])["took_out"] += words(x["w"])
@@ -132,12 +137,13 @@ def lasting(acts):
                     s["first"] = min(s["first"] or e["day"], e["day"])
                     s["acts"].add(a["title"])
         per_act.append({"act": a["id"], "title": a["title"], "enacted": a["enacted"],
+                        "base": a.get("base", "enacted"), "base_day": a.get("base_day", a["enacted"]),
                         "words": sum(words(p["enacted"] or "") for p in d["provisions"]),
                         "kept": round(still / enacted, 4) if enacted else 0})
     out = []
     for s in src.values():
         removed = [{"day": day, "by": by, "by_title": titles.get(by, by), "share": round(n / s["chars"], 4)}
-                   for (day, by), n in sorted(s["removed"].items())]
+                   for (day, by), n in sorted(s["removed"].items()) if n and s["chars"]]
         out.append({"id": s["id"], "title": s["title"], "kind": s["kind"], "first": s["first"], "words": s["words"],
                     "kept": round(s["kept"] / s["chars"], 4) if s["words"] else None, "removed": removed,
                     "took_out": s["took_out"], "acts": sorted(s["acts"])})
@@ -158,7 +164,7 @@ def offices(acts):
             if not touched:
                 continue
             spans = []
-            for day, text, _ in states(a["enacted"], p):
+            for day, text, _ in states(start(a), p):
                 named = [o for o in OFFICES if text and o in text]
                 if spans and spans[-1]["offices"] == named and spans[-1]["exists"] == (text is not None):
                     continue
@@ -205,7 +211,7 @@ def time_limits(acts):
             if (a["id"], p["id"]) in NOT_OWN or p["id"].startswith(NOT_OWN_PREFIX):
                 continue
             open_, done = {}, []
-            for day, text, eds in states(a["enacted"], p):
+            for day, text, eds in states(start(a), p):
                 by = next((e["source"] for e in eds if e["kind"] in ("act", "instrument")), None)
                 seen = {}
                 for m in PERIOD.finditer(text or ""):
@@ -240,7 +246,8 @@ def main():
     (ROOT / "data" / "analysis.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n")
     L = out["lasting"]
     for a in L["acts"]:
-        print(f"{a['title']}: {a['words']} words as enacted, {a['kept']:.0%} of them still there")
+        start_ = "as enacted" if a["base"] == "enacted" else f"on record from {a['base_day']}"
+        print(f"{a['title']}: {a['words']} words {start_}, {a['kept']:.0%} of them still there")
     gone = [s for s in L["sources"] if s["kept"] == 0]
     print(f"{len(L['sources'])} Acts and orders changed these Acts; every word written by {len(gone)} of them is gone")
     print(f"{len(out['offices']['rows'])} provisions changed which office they name, on {len(out['offices']['changes'])} occasions")

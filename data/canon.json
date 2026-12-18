@@ -1,6 +1,27 @@
 {
-  "about": "The Acts Leancharta treats as constitutional. The UK has no single written constitution, so this list is a choice; each entry says why it is on it. Ids are legislation.gov.uk ids.",
+  "about": "The Acts Leancharta treats as constitutional. The UK has no single written constitution, so this list is a choice; each entry says why it is on it. Ids are legislation.gov.uk ids. royal_assent is given only where legislation.gov.uk's metadata has no enactment date (Acts before 1800); it is the date of Royal Assent in the standard histories.",
   "acts": [
+    {
+      "id": "aep/WillandMarSess2/1/2",
+      "lean": "BOR1688",
+      "title": "Bill of Rights [1688]",
+      "why": "Sets limits on the Crown's powers, and protects freedom of speech and debate in Parliament.",
+      "royal_assent": "1689-12-16"
+    },
+    {
+      "id": "aep/Will3/12-13/2",
+      "lean": "AOS1700",
+      "title": "Act of Settlement (1700)",
+      "why": "Settles the succession to the Crown, and gives senior judges security of tenure.",
+      "royal_assent": "1701-06-12"
+    },
+    {
+      "id": "aep/Ann/6/11",
+      "lean": "UWS1706",
+      "title": "Union with Scotland Act 1706",
+      "why": "The English Act ratifying the Treaty of Union that joined England and Scotland as Great Britain.",
+      "royal_assent": "1707-03-06"
+    },
     {
       "id": "ukpga/Geo5/1-2/13",
       "lean": "PA1911",
@@ -14,10 +35,52 @@
       "why": "Amends the 1911 Act to shorten the Lords' delaying power: the first replay test, one Act changing another."
     },
     {
+      "id": "ukpga/Eliz2/6-7/21",
+      "lean": "LPA1958",
+      "title": "Life Peerages Act 1958",
+      "why": "Lets the Crown make peers for life, women among them, who sit in the House of Lords."
+    },
+    {
+      "id": "ukpga/1972/68",
+      "lean": "ECA1972",
+      "title": "European Communities Act 1972",
+      "why": "Gave European law effect in the UK until it was repealed on the UK's exit from the EU."
+    },
+    {
       "id": "ukpga/1998/42",
       "lean": "HRA1998",
       "title": "Human Rights Act 1998",
       "why": "Brings the European Convention on Human Rights into UK law; courts may declare an Act incompatible with it."
+    },
+    {
+      "id": "ukpga/1999/34",
+      "lean": "HLA1999",
+      "title": "House of Lords Act 1999",
+      "why": "Ended membership of the House of Lords by hereditary peerage, with exceptions."
+    },
+    {
+      "id": "ukpga/2011/14",
+      "lean": "FTPA2011",
+      "title": "Fixed-term Parliaments Act 2011",
+      "why": "Fixed the dates of general elections and took away the power to dissolve Parliament early; later repealed."
+    },
+    {
+      "id": "ukpga/2013/20",
+      "lean": "SCA2013",
+      "title": "Succession to the Crown Act 2013",
+      "why": "Ended male preference in the succession to the Crown, and the bar on an heir who marries a Roman Catholic."
+    },
+    {
+      "id": "ukpga/2018/16",
+      "lean": "EUWA2018",
+      "title": "European Union (Withdrawal) Act 2018",
+      "why": "Repealed the European Communities Act 1972 and kept the body of EU law in UK law."
+    },
+    {
+      "id": "ukpga/2022/11",
+      "lean": "DCPA2022",
+      "title": "Dissolution and Calling of Parliament Act 2022",
+      "why": "Repealed the Fixed-term Parliaments Act 2011 and revived the power to dissolve Parliament."
     }
   ]
 }

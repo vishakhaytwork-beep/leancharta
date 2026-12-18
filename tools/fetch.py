@@ -41,7 +41,7 @@ def get(url: str, tries: int = 4) -> bytes:
             time.sleep(PAUSE)
             return body
         except urllib.error.HTTPError as e:
-            if e.code in (400, 403, 404, 410):
+            if e.code in (300, 400, 403, 404, 410):  # 300: the address names more than one document
                 raise
             wait = 3 * (k + 1)
             print(f"  {e.code} on {url}, retrying in {wait}s", file=sys.stderr)

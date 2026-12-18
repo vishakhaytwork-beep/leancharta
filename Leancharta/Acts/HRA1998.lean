@@ -11,6 +11,15 @@ UK legislation is Crown copyright, reused under the Open Government Licence v3.0
 namespace Charta
 namespace HRA1998
 
+/-- preamble. Preamble -/
+def preamble : Provision where
+  act := "ukpga/1998/42"
+  id := "preamble"
+  title := "Preamble"
+  enacted := some words!"Be it enacted by the Queen’s most Excellent Majesty, by and with the advice and consent of the Lords Spiritual and Temporal, and Commons, in this present Parliament assembled, and by the authority of the same, as follows:—"
+  amendments := []
+  today := some words!"Be it enacted by the Queen’s most Excellent Majesty, by and with the advice and consent of the Lords Spiritual and Temporal, and Commons, in this present Parliament assembled, and by the authority of the same, as follows:—"
+
 /-- section-1. The Convention Rights. -/
 def s1 : Provision where
   act := "ukpga/1998/42"
@@ -283,7 +292,7 @@ def s22 : Provision where
   title := "Short title, commencement, application and extent."
   enacted := some words!"(1) This Act may be cited as the Human Rights Act 1998.\n(2) Sections 18, 20 and 21(5) and this section come into force on the passing of this Act.\n(3) The other provisions of this Act come into force on such day as the Secretary of State may by order appoint; and different days may be appointed for different purposes.\n(4) Paragraph (b) of subsection (1) of section 7 applies to proceedings brought by or at the instigation of a public authority whenever the act in question took place; but otherwise that subsection does not apply to an act taking place before the coming into force of that section.\n(5) This Act binds the Crown.\n(6) This Act extends to Northern Ireland.\n(7) Section 21(5), so far as it relates to any provision contained in the Army Act 1955, the Air Force Act 1955 or the Naval Discipline Act 1957, extends to any place to which that provision extends."
   amendments := [
-    ⟨.unexplained, "", 20091031, .splice 678 words!"Section 21(5), so far as it relates to any provision contained in the Army Act 1955, the Air Force Act 1955 or the Naval Discipline Act 1957, extends to any place to which that provision extends" words!". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . "⟩,
+    ⟨.act "ukpga/2006/52", "Sch. 17", 20091031, .splice 678 words!"Section 21(5), so far as it relates to any provision contained in the Army Act 1955, the Air Force Act 1955 or the Naval Discipline Act 1957, extends to any place to which that provision extends" words!". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . "⟩,
     ⟨.act "ukpga/2021/23", "ss. 11(3)", 20210630, .splice 603 words!"" words!"4A) Section 7A (limitation: overseas armed forces proceedings) applies to proceedings brought under section 7(1)(a) on or after the date on which section 7A comes into force, whenever the act in question took place.\n("⟩]
   today := some words!"(1) This Act may be cited as the Human Rights Act 1998.\n(2) Sections 18, 20 and 21(5) and this section come into force on the passing of this Act.\n(3) The other provisions of this Act come into force on such day as the Secretary of State may by order appoint; and different days may be appointed for different purposes.\n(4) Paragraph (b) of subsection (1) of section 7 applies to proceedings brought by or at the instigation of a public authority whenever the act in question took place; but otherwise that subsection does not apply to an act taking place before the coming into force of that section.\n(4A) Section 7A (limitation: overseas armed forces proceedings) applies to proceedings brought under section 7(1)(a) on or after the date on which section 7A comes into force, whenever the act in question took place.\n(5) This Act binds the Crown.\n(6) This Act extends to Northern Ireland.\n(7) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ."
 
@@ -603,7 +612,7 @@ def sch1_p3_art2 : Provision where
   today := none
 
 /-- Every provision of the Human Rights Act 1998, as it stands or once stood. -/
-def all : List Provision := [s1, s2, s3, s4, s5, s6, s7, s7A, s8, s9, s10, s11, s12, s13, s14, s15, s16, s17, s18, s19, s20, s21, s22, sch1_p1_art2, sch1_p1_art3, sch1_p1_art4, sch1_p1_art5, sch1_p1_art6, sch1_p1_art7, sch1_p1_art8, sch1_p1_art9, sch1_p1_art10, sch1_p1_art11, sch1_p1_art12, sch1_p1_art14, sch1_p1_art16, sch1_p1_art17, sch1_p1_art18, sch1_p2_art1, sch1_p2_art2, sch1_p2_art3, sch1_p3_art1, sch1_p3_text, sch2_para1, sch2_para2, sch2_para3, sch2_para4, sch2_para5, sch2_para6, sch2_para7, sch3_p1_text, sch3_p2_text, sch4_para1, sch4_para2, sch4_para3, sch4_para4, sch1_p3_art2]
+def all : List Provision := [preamble, s1, s2, s3, s4, s5, s6, s7, s7A, s8, s9, s10, s11, s12, s13, s14, s15, s16, s17, s18, s19, s20, s21, s22, sch1_p1_art2, sch1_p1_art3, sch1_p1_art4, sch1_p1_art5, sch1_p1_art6, sch1_p1_art7, sch1_p1_art8, sch1_p1_art9, sch1_p1_art10, sch1_p1_art11, sch1_p1_art12, sch1_p1_art14, sch1_p1_art16, sch1_p1_art17, sch1_p1_art18, sch1_p2_art1, sch1_p2_art2, sch1_p2_art3, sch1_p3_art1, sch1_p3_text, sch2_para1, sch2_para2, sch2_para3, sch2_para4, sch2_para5, sch2_para6, sch2_para7, sch3_p1_text, sch3_p2_text, sch4_para1, sch4_para2, sch4_para3, sch4_para4, sch1_p3_art2]
 
 /-- The text as enacted, with every edit applied in order, is the text printed today. -/
 theorem replays : all.all Provision.replays = true := by decide +kernel

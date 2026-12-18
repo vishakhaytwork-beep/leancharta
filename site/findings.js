@@ -28,11 +28,11 @@ const the = t => /^the\s/i.test(t) ? t : `the ${t}`;
   const L = A.lasting, root = $('lasting');
   const hra = L.acts.find(a => a.act === 'ukpga/1998/42'), gone = L.sources.filter(s => s.kept === 0);
   $('lasting-lede').textContent =
-    `${L.acts.map(a => `${pct(a.kept)} of the ${n0(a.words)} words of the ${a.title} as passed are still in it`).join('; ')}. ` +
+    `${L.acts.filter(a => a.words).map(a => `${a.title}: ${pct(a.kept)} of ${n0(a.words)} words${a.base === 'enacted' ? '' : ` (from ${a.base_day.slice(0, 4)})`}`).join('; ')}. ` +
     `${L.sources.length} later Acts and orders changed them. Every word written by ${gone.length} of them has since gone: ` +
     gone.map(s => the(s.title)).join(' and ') + '.';
   const rows = [
-    ...L.acts.map(a => ({day: a.enacted, title: `${a.title}, as passed`, kind: 'base', words: a.words, kept: a.kept, note: `${n0(a.words)} words; ${pct(a.kept)} still there`})),
+    ...L.acts.map(a => ({day: a.base_day, title: a.base === 'enacted' ? `${a.title}, as passed` : `${a.title}, as on ${fmt(a.base_day)} (no text as passed on record)`, kind: 'base', words: a.words, kept: a.kept, note: `${n0(a.words)} words; ${pct(a.kept)} still there`})),
     ...L.sources.map(s => {
       const parts = [];
       if (s.words) parts.push(`wrote ${n0(s.words)} word${s.words === 1 ? '' : 's'}; ${s.kept === 1 ? 'all still there' : s.kept === 0 ? 'none left' : `${pct(s.kept)} still there`}`);
@@ -107,7 +107,7 @@ const the = t => /^the\s/i.test(t) ? t : `the ${t}`;
 /* ------------------------------------------------------------------ time limits */
 {
   const T = A.time_limits, root = $('limits');
-  const T0 = ms('1911-01-01'), T1 = ms(D.acts.reduce((m, a) => a.today > m ? a.today : m, '0'));
+  const T0 = ms(T.reduce((m, o) => o.from < m ? o.from : m, '9999')), T1 = ms(D.acts.reduce((m, a) => a.today > m ? a.today : m, '0'));
   const X = s => ((s ? ms(s) : T1) - T0) / (T1 - T0) * 100;
   let act = '';
   for (const o of T) {
@@ -128,7 +128,8 @@ const the = t => /^the\s/i.test(t) ? t : `the ${t}`;
     root.append(row);
   }
   const axis = el('div', 'axis');
-  for (const y of [1920, 1940, 1960, 1980, 2000, 2020]) { const t = el('span', null, String(y)); t.style.left = `${X(`${y}-01-01`)}%`; axis.append(t); }
+  const y0 = new Date(T0).getUTCFullYear(), step = 2026 - y0 > 200 ? 50 : 20;
+  for (let y = Math.ceil(y0 / step) * step; y < 2027; y += step) { const t = el('span', null, String(y)); t.style.left = `${X(`${y}-01-01`)}%`; axis.append(t); }
   root.after(axis);
 }
 
@@ -152,6 +153,29 @@ const the = t => /^the\s/i.test(t) ? t : `the ${t}`;
     const good = os.every(o => o.status.startsWith('in the cited provision'));
     body.append(el('small', null, `${os.length} passage${os.length === 1 ? '' : 's'} into ${into.join(', ')}: ` +
       (good ? `found in ${found.join(', ')}` : os.map(o => o.status).join('; '))));
+    row.append(body);
+    root.append(row);
+  }
+}
+
+/* ------------------------------------------------------------------ pointing at nothing */
+{
+  const R = A.references, root = $('refs');
+  const fails = R.flatMap(r => r.failing.map(x => ({...x, act: r.act})));
+  const inter = R.reduce((n, r) => n + r.internal, 0), ext = R.reduce((n, r) => n + r.external, 0), rep = R.reduce((n, r) => n + r.repealed, 0);
+  $('refs-lede').textContent =
+    `In force today, these Acts make ${n0(inter)} references to their own sections and Schedules, and ${n0(ext)} to other Acts. ` +
+    `${fails.length} of their own references point at something that is no longer there; they are listed below for checking, ` +
+    `as some are spent provisions and a few may be read wrongly. ${rep} references name an Act that has since been repealed as a ` +
+    `whole; almost all of them do so on purpose, in repealing it, saving its effects or defining law by what it was.`;
+  const WHY = {'section gone': 'that section is repealed', 'subsection gone': 'that subsection is repealed',
+    'no such section': 'there is no such section', 'no such subsection': 'there is no such subsection',
+    'schedule gone': 'that Schedule is repealed', 'no such schedule': 'there is no such Schedule'};
+  for (const x of fails) {
+    const row = el('li', 'row');
+    row.append(el('time', null, label(x.from)));
+    const body = el('div');
+    body.append(el('b', null, `${x.act}: “${x.words}”`), el('small', null, WHY[x.fails] || x.fails), el('q', null, x.quote));
     row.append(body);
     root.append(row);
   }

@@ -4,6 +4,8 @@
   "lean": "PA1911",
   "title": "Parliament Act 1911",
   "enacted": "1911-08-18",
+  "base": "enacted",
+  "base_day": "1911-08-18",
   "versions": [
    "1991-02-01",
    "2011-09-15"
@@ -31,6 +33,69 @@
   }
  },
  "provisions": [
+  {
+   "id": "preamble",
+   "title": "Preamble",
+   "enacted": "WHEREAS it is expedient that provision should be made for regulating the relations between the two Houses of Parliament :\nAnd whereas it is intended to substitute for the House of Lords as it at present exists a Second Chamber constituted on a popular instead of hereditary basis, but such substitution cannot be immediately brought into operation :\nAnd whereas provision will require hereafter to be made by Parliament in a measure effecting such substitution for limiting and defining the powers of the new Second Chamber, but it is expedient to make such provision as in this Act appears for restricting the existing powers of the House of Lords :\nBe it therefore enacted by the King's most Excellent Majesty, by and with the advice and consent of the Lords Spiritual and Temporal, and Commons, in this present Parliament assembled, and by the authority of the same, as follows:",
+   "today": "Whereas it is expedient that provision should be made for regulating the relations between the two Houses of Parliament:\nAnd whereas it is intended to substitute for the House of Lords as it at present exists a Second Chamber constituted on a popular instead of hereditary basis, but such substitution cannot be immediately brought into operation:\nAnd whereas provision will require hereafter to be made by Parliament in a measure effecting such substitution for limiting and defining the powers of the new Second Chamber, but it is expedient to make such provision as in this Act appears for restricting the existing powers of the House of Lords:",
+   "edits": [
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 0,
+     "old": "WHEREAS",
+     "new": "Whereas",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 119,
+     "old": " ",
+     "new": "",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 346,
+     "old": " ",
+     "new": "",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 646,
+     "old": " ",
+     "new": "",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 647,
+     "old": "\nBe it therefore enacted by the King's most Excellent Majesty, by and with the advice and consent of the Lords Spiritual and Temporal, and Commons, in this present Parliament assembled, and by the authority of the same, as follows:",
+     "new": "",
+     "kind": "unexplained",
+     "source": null,
+     "via": "",
+     "note": ""
+    }
+   ]
+  },
   {
    "id": "section-1",
    "title": "Powers of House of Lords as to Money Bills.",

@@ -5,11 +5,25 @@ import Leancharta.Kernel.History
 # Parliament Act 1911
 
 Enacted 1911-08-18. Text as printed on legislation.gov.uk in its version of 2011-09-15,
-with 32 edits across 2 versions.
+with 37 edits across 2 versions.
 UK legislation is Crown copyright, reused under the Open Government Licence v3.0. -/
 
 namespace Charta
 namespace PA1911
+
+/-- preamble. Preamble -/
+def preamble : Provision where
+  act := "ukpga/Geo5/1-2/13"
+  id := "preamble"
+  title := "Preamble"
+  enacted := some words!"WHEREAS it is expedient that provision should be made for regulating the relations between the two Houses of Parliament :\nAnd whereas it is intended to substitute for the House of Lords as it at present exists a Second Chamber constituted on a popular instead of hereditary basis, but such substitution cannot be immediately brought into operation :\nAnd whereas provision will require hereafter to be made by Parliament in a measure effecting such substitution for limiting and defining the powers of the new Second Chamber, but it is expedient to make such provision as in this Act appears for restricting the existing powers of the House of Lords :\nBe it therefore enacted by the King's most Excellent Majesty, by and with the advice and consent of the Lords Spiritual and Temporal, and Commons, in this present Parliament assembled, and by the authority of the same, as follows:"
+  amendments := [
+    ⟨.editorial, "", 19910201, .splice 0 words!"WHEREAS" words!"Whereas"⟩,
+    ⟨.editorial, "", 19910201, .splice 119 words!" " words!""⟩,
+    ⟨.editorial, "", 19910201, .splice 346 words!" " words!""⟩,
+    ⟨.editorial, "", 19910201, .splice 646 words!" " words!""⟩,
+    ⟨.unexplained, "", 19910201, .splice 647 words!"\nBe it therefore enacted by the King's most Excellent Majesty, by and with the advice and consent of the Lords Spiritual and Temporal, and Commons, in this present Parliament assembled, and by the authority of the same, as follows:" words!""⟩]
+  today := some words!"Whereas it is expedient that provision should be made for regulating the relations between the two Houses of Parliament:\nAnd whereas it is intended to substitute for the House of Lords as it at present exists a Second Chamber constituted on a popular instead of hereditary basis, but such substitution cannot be immediately brought into operation:\nAnd whereas provision will require hereafter to be made by Parliament in a measure effecting such substitution for limiting and defining the powers of the new Second Chamber, but it is expedient to make such provision as in this Act appears for restricting the existing powers of the House of Lords:"
 
 /-- section-1. Powers of House of Lords as to Money Bills. -/
 def s1 : Provision where
@@ -116,7 +130,7 @@ def s8 : Provision where
   today := some words!"This Act may be cited as the Parliament Act 1911."
 
 /-- Every provision of the Parliament Act 1911, as it stands or once stood. -/
-def all : List Provision := [s1, s2, s3, s4, s5, s6, s7, s8]
+def all : List Provision := [preamble, s1, s2, s3, s4, s5, s6, s7, s8]
 
 /-- The text as enacted, with every edit applied in order, is the text printed today. -/
 theorem replays : all.all Provision.replays = true := by decide +kernel

@@ -2,28 +2,176 @@
  "lasting": {
   "acts": [
    {
+    "act": "aep/WillandMarSess2/1/2",
+    "title": "Bill of Rights [1688]",
+    "enacted": "1689-12-16",
+    "base": "enacted",
+    "base_day": "1689-12-16",
+    "words": 3029,
+    "kept": 0.9489
+   },
+   {
+    "act": "aep/Will3/12-13/2",
+    "title": "Act of Settlement (1700)",
+    "enacted": "1701-06-12",
+    "base": "enacted",
+    "base_day": "1701-06-12",
+    "words": 1990,
+    "kept": 0.8577
+   },
+   {
+    "act": "aep/Ann/6/11",
+    "title": "Union with Scotland Act 1706",
+    "enacted": "1707-03-06",
+    "base": "first revised version",
+    "base_day": "1991-02-01",
+    "words": 4714,
+    "kept": 0.9902
+   },
+   {
     "act": "ukpga/Geo5/1-2/13",
     "title": "Parliament Act 1911",
     "enacted": "1911-08-18",
-    "words": 1029,
-    "kept": 0.9574
+    "base": "enacted",
+    "base_day": "1911-08-18",
+    "words": 1175,
+    "kept": 0.9263
    },
    {
     "act": "ukpga/Geo6/12-13-14/103",
     "title": "Parliament Act 1949",
     "enacted": "1949-12-16",
-    "words": 381,
-    "kept": 0.5841
+    "base": "enacted",
+    "base_day": "1949-12-16",
+    "words": 423,
+    "kept": 0.5239
+   },
+   {
+    "act": "ukpga/Eliz2/6-7/21",
+    "title": "Life Peerages Act 1958",
+    "enacted": "1958-04-30",
+    "base": "enacted",
+    "base_day": "1958-04-30",
+    "words": 213,
+    "kept": 0.7275
+   },
+   {
+    "act": "ukpga/1972/68",
+    "title": "European Communities Act 1972",
+    "enacted": "1972-10-17",
+    "base": "enacted",
+    "base_day": "1972-10-17",
+    "words": 14391,
+    "kept": 0.0022
    },
    {
     "act": "ukpga/1998/42",
     "title": "Human Rights Act 1998",
     "enacted": "1998-11-09",
-    "words": 9576,
-    "kept": 0.8427
+    "base": "enacted",
+    "base_day": "1998-11-09",
+    "words": 9614,
+    "kept": 0.8433
+   },
+   {
+    "act": "ukpga/1999/34",
+    "title": "House of Lords Act 1999",
+    "enacted": "1999-11-11",
+    "base": "enacted",
+    "base_day": "1999-11-11",
+    "words": 744,
+    "kept": 0.6363
+   },
+   {
+    "act": "ukpga/2011/14",
+    "title": "Fixed-term Parliaments Act 2011",
+    "enacted": "2011-09-15",
+    "base": "enacted",
+    "base_day": "2011-09-15",
+    "words": 2683,
+    "kept": 0.0026
+   },
+   {
+    "act": "ukpga/2013/20",
+    "title": "Succession to the Crown Act 2013",
+    "enacted": "2013-04-25",
+    "base": "enacted",
+    "base_day": "2013-04-25",
+    "words": 772,
+    "kept": 0.9991
+   },
+   {
+    "act": "ukpga/2018/16",
+    "title": "European Union (Withdrawal) Act 2018",
+    "enacted": "2018-06-26",
+    "base": "enacted",
+    "base_day": "2018-06-26",
+    "words": 40450,
+    "kept": 0.633
+   },
+   {
+    "act": "ukpga/2022/11",
+    "title": "Dissolution and Calling of Parliament Act 2022",
+    "enacted": "2022-03-24",
+    "base": "enacted",
+    "base_day": "2022-03-24",
+    "words": 2342,
+    "kept": 0.9287
    }
   ],
   "sources": [
+   {
+    "id": "ukpga/1825/50",
+    "title": "Juries Act 1825",
+    "kind": "act",
+    "first": "1825-06-22",
+    "words": 0,
+    "kept": null,
+    "removed": [],
+    "took_out": 15,
+    "acts": [
+     "Bill of Rights [1688]"
+    ]
+   },
+   {
+    "id": "ukpga/1867/59",
+    "title": "Statute Law Revision Act 1867",
+    "kind": "act",
+    "first": "1867-07-15",
+    "words": 0,
+    "kept": null,
+    "removed": [],
+    "took_out": 67,
+    "acts": [
+     "Bill of Rights [1688]"
+    ]
+   },
+   {
+    "id": "ukpga/1881/59",
+    "title": "Statute Law Revision and Civil Procedure Act 1881",
+    "kind": "act",
+    "first": "1881-08-27",
+    "words": 0,
+    "kept": null,
+    "removed": [],
+    "took_out": 75,
+    "acts": [
+     "Act of Settlement (1700)"
+    ]
+   },
+   {
+    "id": "ukpga/1948/62",
+    "title": "Statute Law Revision Act 1948",
+    "kind": "act",
+    "first": "1948-07-30",
+    "words": 0,
+    "kept": null,
+    "removed": [],
+    "took_out": 27,
+    "acts": [
+     "Bill of Rights [1688]"
+    ]
+   },
    {
     "id": "ukpga/1949/103",
     "title": "Parliament Act 1949",
@@ -51,6 +199,296 @@
     ]
    },
    {
+    "id": "ukpga/1973/36",
+    "title": "Northern Ireland Constitution Act 1973",
+    "kind": "act",
+    "first": "1973-07-18",
+    "words": 0,
+    "kept": null,
+    "removed": [],
+    "took_out": 46,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "ukpga/1975/24",
+    "title": "House of Commons Disqualification Act 1975",
+    "kind": "act",
+    "first": "1975-05-08",
+    "words": 0,
+    "kept": null,
+    "removed": [],
+    "took_out": 71,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "ukpga/1976/3",
+    "title": "Road Traffic (Drivers' Ages and Hours of Work) Act 1976",
+    "kind": "act",
+    "first": "1976-03-25",
+    "words": 0,
+    "kept": null,
+    "removed": [],
+    "took_out": 288,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "ukpga/1976/55",
+    "title": "Agriculture (Miscellaneous Provisions) Act 1976",
+    "kind": "act",
+    "first": "1976-11-15",
+    "words": 0,
+    "kept": null,
+    "removed": [],
+    "took_out": 306,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "ukpga/1977/45",
+    "title": "Criminal Law Act 1977",
+    "kind": "act",
+    "first": "1977-07-29",
+    "words": 1,
+    "kept": 0.0,
+    "removed": [
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 1.0
+     }
+    ],
+    "took_out": 1,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "ukpga/1978/30",
+    "title": "Interpretation Act 1978",
+    "kind": "act",
+    "first": "1978-07-20",
+    "words": 0,
+    "kept": null,
+    "removed": [],
+    "took_out": 23,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "ukpga/1978/42",
+    "title": "Finance Act 1978",
+    "kind": "act",
+    "first": "1978-07-31",
+    "words": 0,
+    "kept": null,
+    "removed": [
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 0.2
+     }
+    ],
+    "took_out": 100,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "ukpga/1979/2",
+    "title": "Customs and Excise Management Act 1979",
+    "kind": "act",
+    "first": "1979-02-22",
+    "words": 27,
+    "kept": 0.006,
+    "removed": [
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 0.994
+     }
+    ],
+    "took_out": 1433,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "ukpga/1979/3",
+    "title": "Customs and Excise Duties (General Reliefs) Act 1979",
+    "kind": "act",
+    "first": "1979-02-22",
+    "words": 440,
+    "kept": 0.0008,
+    "removed": [
+     {
+      "day": "2009-12-01",
+      "by": "ukpga/2008/7",
+      "by_title": "European Union (Amendment) Act 2008",
+      "share": 0.0037
+     },
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 0.9955
+     }
+    ],
+    "took_out": 257,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "ukpga/1979/12",
+    "title": "Wages Council Act 1979",
+    "kind": "act",
+    "first": "1979-03-22",
+    "words": 0,
+    "kept": null,
+    "removed": [],
+    "took_out": 10,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "ukpga/1979/13",
+    "title": "Agricultural Statistics Act 1979",
+    "kind": "act",
+    "first": "1979-03-22",
+    "words": 4,
+    "kept": 0.0,
+    "removed": [
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 1.0
+     }
+    ],
+    "took_out": 3,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "nisi/1979/1714",
+    "title": "Perjury (Northern Ireland) Order 1979",
+    "kind": "instrument",
+    "first": "1979-12-19",
+    "words": 8,
+    "kept": 0.0,
+    "removed": [
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 1.0
+     }
+    ],
+    "took_out": 9,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "ukpga/1980/34",
+    "title": "Transport Act 1980",
+    "kind": "act",
+    "first": "1980-06-30",
+    "words": 0,
+    "kept": null,
+    "removed": [],
+    "took_out": 195,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "ukpga/1980/42",
+    "title": "Employment Act 1980",
+    "kind": "act",
+    "first": "1980-08-01",
+    "words": 1,
+    "kept": 0.0,
+    "removed": [
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 1.0
+     }
+    ],
+    "took_out": 1,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "ukpga/1981/22",
+    "title": "Animal Health Act 1981",
+    "kind": "act",
+    "first": "1981-06-11",
+    "words": 0,
+    "kept": null,
+    "removed": [],
+    "took_out": 273,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "ukpga/1982/48",
+    "title": "Criminal Justice Act 1982",
+    "kind": "act",
+    "first": "1982-10-28",
+    "words": 6,
+    "kept": 0.0,
+    "removed": [
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 1.0
+     }
+    ],
+    "took_out": 1,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "ukpga/1984/30",
+    "title": "Food Act 1984",
+    "kind": "act",
+    "first": "1984-06-26",
+    "words": 2,
+    "kept": 0.0,
+    "removed": [
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 1.0
+     }
+    ],
+    "took_out": 226,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
     "id": "ukpga/1986/12",
     "title": "Statute Law (Repeals) Act 1986",
     "kind": "act",
@@ -61,6 +499,291 @@
     "took_out": 159,
     "acts": [
      "Parliament Act 1949"
+    ]
+   },
+   {
+    "id": "ukpga/1986/58",
+    "title": "European Communities (Amendment) Act 1986",
+    "kind": "act",
+    "first": "1986-11-07",
+    "words": 273,
+    "kept": 0.0,
+    "removed": [
+     {
+      "day": "1995-01-16",
+      "by": "ukpga/1995/1",
+      "by_title": "European Communities (Finance) Act 1995 (repealed)",
+      "share": 0.1725
+     },
+     {
+      "day": "2008-02-19",
+      "by": "ukpga/2008/1",
+      "by_title": "European Communities (Finance) Act 2008",
+      "share": 0.0006
+     },
+     {
+      "day": "2009-12-01",
+      "by": "ukpga/2008/7",
+      "by_title": "European Union (Amendment) Act 2008",
+      "share": 0.0909
+     },
+     {
+      "day": "2015-09-21",
+      "by": "ukpga/2015/32",
+      "by_title": "European Union (Finance) Act 2015",
+      "share": 0.0049
+     },
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 0.7311
+     }
+    ],
+    "took_out": 0,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "ukpga/1914/17",
+    "title": "British Nationality and Status of Aliens Act 1914",
+    "kind": "act",
+    "first": "1991-02-01",
+    "words": 0,
+    "kept": null,
+    "removed": [],
+    "took_out": 2,
+    "acts": [
+     "Act of Settlement (1700)"
+    ]
+   },
+   {
+    "id": "ukpga/1993/32",
+    "title": "European Communities (Amendment) Act 1993 (repealed)",
+    "kind": "act",
+    "first": "1993-07-23",
+    "words": 69,
+    "kept": 0.0,
+    "removed": [
+     {
+      "day": "1993-11-05",
+      "by": "ukpga/1993/41",
+      "by_title": "European Parliamentary Elections Act 1993",
+      "share": 0.0105
+     },
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 0.9895
+     }
+    ],
+    "took_out": 0,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "uksi/1993/2038",
+    "title": "The Agriculture Act 1993 (Commencement No. 1) Order 1993",
+    "kind": "instrument",
+    "first": "1993-07-27",
+    "words": 0,
+    "kept": null,
+    "removed": [],
+    "took_out": 115,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "ukpga/1963/48",
+    "title": "Peerage Act 1963",
+    "kind": "act",
+    "first": "1993-11-05",
+    "words": 0,
+    "kept": null,
+    "removed": [],
+    "took_out": 52,
+    "acts": [
+     "Union with Scotland Act 1706"
+    ]
+   },
+   {
+    "id": "ukpga/1993/41",
+    "title": "European Parliamentary Elections Act 1993",
+    "kind": "act",
+    "first": "1993-11-05",
+    "words": 68,
+    "kept": 0.0023,
+    "removed": [
+     {
+      "day": "1994-11-03",
+      "by": "ukpga/1994/38",
+      "by_title": "European Union (Accessions) Act 1994 (repealed)",
+      "share": 0.0092
+     },
+     {
+      "day": "2009-12-01",
+      "by": "ukpga/2008/7",
+      "by_title": "European Union (Amendment) Act 2008",
+      "share": 0.0253
+     },
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 0.9631
+     }
+    ],
+    "took_out": 1,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "ukpga/1994/38",
+    "title": "European Union (Accessions) Act 1994 (repealed)",
+    "kind": "act",
+    "first": "1994-11-03",
+    "words": 36,
+    "kept": 0.0,
+    "removed": [
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 1.0
+     }
+    ],
+    "took_out": 1,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "ukpga/1995/1",
+    "title": "European Communities (Finance) Act 1995 (repealed)",
+    "kind": "act",
+    "first": "1995-01-16",
+    "words": 7,
+    "kept": 0.0,
+    "removed": [
+     {
+      "day": "2001-12-04",
+      "by": "ukpga/2001/22",
+      "by_title": "European Communities (Finance) Act 2001(repealed)",
+      "share": 0.1053
+     },
+     {
+      "day": "2008-02-19",
+      "by": "ukpga/2008/1",
+      "by_title": "European Communities (Finance) Act 2008",
+      "share": 0.0263
+     },
+     {
+      "day": "2015-09-21",
+      "by": "ukpga/2015/32",
+      "by_title": "European Union (Finance) Act 2015",
+      "share": 0.1053
+     },
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 0.7632
+     }
+    ],
+    "took_out": 47,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "ukpga/1995/40",
+    "title": "Criminal Procedure (Consequential Provisions) (Scotland) Act 1995",
+    "kind": "act",
+    "first": "1996-04-01",
+    "words": 5,
+    "kept": 0.0,
+    "removed": [
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 1.0
+     }
+    ],
+    "took_out": 3,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "ukpga/1997/66",
+    "title": "Plant Varieties Act 1997",
+    "kind": "act",
+    "first": "1998-05-08",
+    "words": 0,
+    "kept": null,
+    "removed": [
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 1.0
+     }
+    ],
+    "took_out": 61,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "ukpga/1998/21",
+    "title": "European Communities (Amendment) Act 1998 (repealed)",
+    "kind": "act",
+    "first": "1998-06-11",
+    "words": 75,
+    "kept": 0.0,
+    "removed": [
+     {
+      "day": "2008-02-19",
+      "by": "ukpga/2008/1",
+      "by_title": "European Communities (Finance) Act 2008",
+      "share": 0.0023
+     },
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 0.9977
+     }
+    ],
+    "took_out": 0,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "uksi/1999/1820",
+    "title": "The Scotland Act 1998 (Consequential Modifications) (No.2) Order 1999",
+    "kind": "instrument",
+    "first": "1999-07-01",
+    "words": 3,
+    "kept": 0.0,
+    "removed": [
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 1.0
+     }
+    ],
+    "took_out": 0,
+    "acts": [
+     "European Communities Act 1972"
     ]
    },
    {
@@ -90,6 +813,26 @@
     ]
    },
    {
+    "id": "uksi/2001/3686",
+    "title": "The Intervention Board for Agricultural Produce (Abolition) Regulations 2001",
+    "kind": "instrument",
+    "first": "2001-11-15",
+    "words": 18,
+    "kept": 0.0,
+    "removed": [
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 1.0
+     }
+    ],
+    "took_out": 310,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
     "id": "uksi/2001/3500",
     "title": "The Transfer of Functions (Miscellaneous) Order 2001",
     "kind": "instrument",
@@ -107,6 +850,38 @@
     "took_out": 27,
     "acts": [
      "Human Rights Act 1998"
+    ]
+   },
+   {
+    "id": "ukpga/2001/22",
+    "title": "European Communities (Finance) Act 2001(repealed)",
+    "kind": "act",
+    "first": "2001-12-04",
+    "words": 4,
+    "kept": 0.0,
+    "removed": [
+     {
+      "day": "2008-02-19",
+      "by": "ukpga/2008/1",
+      "by_title": "European Communities (Finance) Act 2008",
+      "share": 0.1667
+     },
+     {
+      "day": "2015-09-21",
+      "by": "ukpga/2015/32",
+      "by_title": "European Union (Finance) Act 2015",
+      "share": 0.1667
+     },
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 0.6667
+     }
+    ],
+    "took_out": 1,
+    "acts": [
+     "European Communities Act 1972"
     ]
    },
    {
@@ -130,6 +905,38 @@
     ]
    },
    {
+    "id": "ukpga/2002/3",
+    "title": "European Communities (Amendment) Act 2002 (repealed)",
+    "kind": "act",
+    "first": "2002-02-26",
+    "words": 89,
+    "kept": 0.0,
+    "removed": [
+     {
+      "day": "2008-06-19",
+      "by": "ukpga/2008/7",
+      "by_title": "European Union (Amendment) Act 2008",
+      "share": 0.0155
+     },
+     {
+      "day": "2009-12-01",
+      "by": "ukpga/2008/7",
+      "by_title": "European Union (Amendment) Act 2008",
+      "share": 0.323
+     },
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 0.6615
+     }
+    ],
+    "took_out": 0,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
     "id": "uksi/2003/1887",
     "title": "The Secretary of State for Constitutional Affairs Order 2003",
     "kind": "instrument",
@@ -140,6 +947,32 @@
     "took_out": 35,
     "acts": [
      "Human Rights Act 1998"
+    ]
+   },
+   {
+    "id": "ukpga/2003/35",
+    "title": "European Union (Accessions) Act 2003",
+    "kind": "act",
+    "first": "2003-11-13",
+    "words": 58,
+    "kept": 0.0,
+    "removed": [
+     {
+      "day": "2008-06-19",
+      "by": "ukpga/2008/7",
+      "by_title": "European Union (Amendment) Act 2008",
+      "share": 0.0029
+     },
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 0.9971
+     }
+    ],
+    "took_out": 0,
+    "acts": [
+     "European Communities Act 1972"
     ]
    },
    {
@@ -195,6 +1028,26 @@
     ]
    },
    {
+    "id": "ukpga/2006/2",
+    "title": "European Union (Accessions) Act 2006",
+    "kind": "act",
+    "first": "2006-02-16",
+    "words": 25,
+    "kept": 0.0,
+    "removed": [
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 1.0
+     }
+    ],
+    "took_out": 0,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
     "id": "ukpga/2005/4",
     "title": "Constitutional Reform Act 2005",
     "kind": "act",
@@ -202,9 +1055,10 @@
     "words": 239,
     "kept": 1.0,
     "removed": [],
-    "took_out": 30,
+    "took_out": 47,
     "acts": [
-     "Human Rights Act 1998"
+     "Human Rights Act 1998",
+     "Life Peerages Act 1958"
     ]
    },
    {
@@ -218,6 +1072,52 @@
     "took_out": 2,
     "acts": [
      "Human Rights Act 1998"
+    ]
+   },
+   {
+    "id": "ukpga/2006/51",
+    "title": "Legislative and Regulatory Reform Act 2006",
+    "kind": "act",
+    "first": "2007-01-08",
+    "words": 887,
+    "kept": 0.0006,
+    "removed": [
+     {
+      "day": "2011-11-11",
+      "by": "ssi/2011/396",
+      "by_title": "The Interpretation and Legislative Reform (Scotland) Act 2010 (Consequential, Savings and Transitional Provisions) Order 2011",
+      "share": 0.0197
+     },
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 0.9797
+     }
+    ],
+    "took_out": 1,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "uksi/2007/1388",
+    "title": "The Government of Wales Act 2006 (Consequential Modifications and Transitional Provisions) Order 2007",
+    "kind": "instrument",
+    "first": "2007-05-01",
+    "words": 9,
+    "kept": 0.0,
+    "removed": [
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 1.0
+     }
+    ],
+    "took_out": 0,
+    "acts": [
+     "European Communities Act 1972"
     ]
    },
    {
@@ -247,6 +1147,64 @@
     ]
    },
    {
+    "id": "ukpga/2008/1",
+    "title": "European Communities (Finance) Act 2008",
+    "kind": "act",
+    "first": "2008-02-19",
+    "words": 4,
+    "kept": 0.0,
+    "removed": [
+     {
+      "day": "2009-12-01",
+      "by": "ukpga/2008/7",
+      "by_title": "European Union (Amendment) Act 2008",
+      "share": 0.0455
+     },
+     {
+      "day": "2015-09-21",
+      "by": "ukpga/2015/32",
+      "by_title": "European Union (Finance) Act 2015",
+      "share": 0.1364
+     },
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 0.8182
+     }
+    ],
+    "took_out": 1,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "ukpga/2008/7",
+    "title": "European Union (Amendment) Act 2008",
+    "kind": "act",
+    "first": "2008-06-19",
+    "words": 168,
+    "kept": 0.005,
+    "removed": [
+     {
+      "day": "2011-07-19",
+      "by": "ukpga/2011/12",
+      "by_title": "European Union Act 2011",
+      "share": 0.0074
+     },
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 0.9876
+     }
+    ],
+    "took_out": 161,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
     "id": "ukpga/2006/52",
     "title": "Armed Forces Act 2006",
     "kind": "act",
@@ -254,9 +1212,29 @@
     "words": 2,
     "kept": 1.0,
     "removed": [],
-    "took_out": 54,
+    "took_out": 90,
     "acts": [
      "Human Rights Act 1998"
+    ]
+   },
+   {
+    "id": "ukpga/2011/12",
+    "title": "European Union Act 2011",
+    "kind": "act",
+    "first": "2011-07-19",
+    "words": 46,
+    "kept": 0.0071,
+    "removed": [
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 0.9929
+     }
+    ],
+    "took_out": 0,
+    "acts": [
+     "European Communities Act 1972"
     ]
    },
    {
@@ -270,6 +1248,46 @@
     "took_out": 23,
     "acts": [
      "Parliament Act 1911"
+    ]
+   },
+   {
+    "id": "ssi/2011/396",
+    "title": "The Interpretation and Legislative Reform (Scotland) Act 2010 (Consequential, Savings and Transitional Provisions) Order 2011",
+    "kind": "instrument",
+    "first": "2011-11-11",
+    "words": 9,
+    "kept": 0.0,
+    "removed": [
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 1.0
+     }
+    ],
+    "took_out": 13,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "ukpga/2013/5",
+    "title": "European Union (Croatian Accession and Irish Protocol) Act 2013",
+    "kind": "act",
+    "first": "2013-01-31",
+    "words": 46,
+    "kept": 0.0,
+    "removed": [
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 1.0
+     }
+    ],
+    "took_out": 0,
+    "acts": [
+     "European Communities Act 1972"
     ]
    },
    {
@@ -306,6 +1324,258 @@
     ]
    },
    {
+    "id": "ukpga/2013/6",
+    "title": "Electoral Registration and Administration Act 2013",
+    "kind": "act",
+    "first": "2014-04-06",
+    "words": 1,
+    "kept": 0.0,
+    "removed": [
+     {
+      "day": "2022-03-24",
+      "by": "ukpga/2022/11",
+      "by_title": "Dissolution and Calling of Parliament Act 2022",
+      "share": 1.0
+     }
+    ],
+    "took_out": 1,
+    "acts": [
+     "Fixed-term Parliaments Act 2011"
+    ]
+   },
+   {
+    "id": "ukpga/2014/29",
+    "title": "Wales Act 2014",
+    "kind": "act",
+    "first": "2015-02-17",
+    "words": 0,
+    "kept": null,
+    "removed": [],
+    "took_out": 118,
+    "acts": [
+     "Fixed-term Parliaments Act 2011"
+    ]
+   },
+   {
+    "id": "ukpga/2013/20",
+    "title": "Succession to the Crown Act 2013",
+    "kind": "act",
+    "first": "2015-03-26",
+    "words": 0,
+    "kept": null,
+    "removed": [],
+    "took_out": 27,
+    "acts": [
+     "Act of Settlement (1700)",
+     "Bill of Rights [1688]"
+    ]
+   },
+   {
+    "id": "ukpga/2015/32",
+    "title": "European Union (Finance) Act 2015",
+    "kind": "act",
+    "first": "2015-09-21",
+    "words": 22,
+    "kept": 0.0,
+    "removed": [
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2018/16",
+      "by_title": "European Union (Withdrawal) Act 2018",
+      "share": 1.0
+     }
+    ],
+    "took_out": 5,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "ukpga/2020/1",
+    "title": "European Union (Withdrawal Agreement) Act 2020",
+    "kind": "act",
+    "first": "2018-06-26",
+    "words": 12701,
+    "kept": 0.9396,
+    "removed": [
+     {
+      "day": "2018-07-04",
+      "by": "unexplained",
+      "by_title": "unexplained",
+      "share": 0.0007
+     },
+     {
+      "day": "2020-01-29",
+      "by": "unexplained",
+      "by_title": "unexplained",
+      "share": 0.0044
+     },
+     {
+      "day": "2020-01-30",
+      "by": "unexplained",
+      "by_title": "unexplained",
+      "share": 0.0023
+     },
+     {
+      "day": "2020-07-23",
+      "by": "unexplained",
+      "by_title": "unexplained",
+      "share": 0.0044
+     },
+     {
+      "day": "2020-12-31",
+      "by": "ukpga/2020/1",
+      "by_title": "European Union (Withdrawal Agreement) Act 2020",
+      "share": 0.0002
+     },
+     {
+      "day": "2022-03-31",
+      "by": "uksi/2022/357",
+      "by_title": "The European Union (Withdrawal) Act 2018 (Repeal of EU Restrictions in Devolution Legislation, etc.) Regulations 2022",
+      "share": 0.0078
+     },
+     {
+      "day": "2023-06-29",
+      "by": "ukpga/2023/28",
+      "by_title": "Retained EU Law (Revocation and Reform) Act 2023",
+      "share": 0.0227
+     },
+     {
+      "day": "2024-01-01",
+      "by": "ukpga/2023/28",
+      "by_title": "Retained EU Law (Revocation and Reform) Act 2023",
+      "share": 0.006
+     },
+     {
+      "day": "2024-01-01",
+      "by": "uksi/2023/1424",
+      "by_title": "The Retained EU Law (Revocation and Reform) Act 2023 (Consequential Amendment) Regulations 2023",
+      "share": 0.0001
+     },
+     {
+      "day": "2026-11-12",
+      "by": "uksi/2026/1186",
+      "by_title": "The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026",
+      "share": 0.0118
+     }
+    ],
+    "took_out": 4610,
+    "acts": [
+     "European Union (Withdrawal) Act 2018"
+    ]
+   },
+   {
+    "id": "uksi/2019/718",
+    "title": "The European Union (Withdrawal) Act 2018 (Exit Day) (Amendment) Regulations 2019",
+    "kind": "instrument",
+    "first": "2019-03-28",
+    "words": 67,
+    "kept": 0.0,
+    "removed": [
+     {
+      "day": "2019-04-11",
+      "by": "uksi/2019/859",
+      "by_title": "The European Union (Withdrawal) Act 2018 (Exit Day) (Amendment) (No. 2) Regulations 2019",
+      "share": 0.986
+     },
+     {
+      "day": "2019-10-30",
+      "by": "uksi/2019/1423",
+      "by_title": "The European Union (Withdrawal) Act 2018 (Exit Day) (Amendment) (No. 3) Regulations 2019",
+      "share": 0.014
+     }
+    ],
+    "took_out": 11,
+    "acts": [
+     "European Union (Withdrawal) Act 2018"
+    ]
+   },
+   {
+    "id": "ukpga/2019/16",
+    "title": "European Union (Withdrawal) Act 2019",
+    "kind": "act",
+    "first": "2019-04-08",
+    "words": 7,
+    "kept": 1.0,
+    "removed": [],
+    "took_out": 17,
+    "acts": [
+     "European Union (Withdrawal) Act 2018"
+    ]
+   },
+   {
+    "id": "uksi/2019/859",
+    "title": "The European Union (Withdrawal) Act 2018 (Exit Day) (Amendment) (No. 2) Regulations 2019",
+    "kind": "instrument",
+    "first": "2019-04-11",
+    "words": 12,
+    "kept": 0.7627,
+    "removed": [
+     {
+      "day": "2019-10-30",
+      "by": "uksi/2019/1423",
+      "by_title": "The European Union (Withdrawal) Act 2018 (Exit Day) (Amendment) (No. 3) Regulations 2019",
+      "share": 0.2373
+     }
+    ],
+    "took_out": 69,
+    "acts": [
+     "European Union (Withdrawal) Act 2018"
+    ]
+   },
+   {
+    "id": "ukpga/2019/26",
+    "title": "European Union (Withdrawal) (No. 2) Act 2019",
+    "kind": "act",
+    "first": "2019-09-09",
+    "words": 1,
+    "kept": 1.0,
+    "removed": [],
+    "took_out": 1,
+    "acts": [
+     "European Union (Withdrawal) Act 2018"
+    ]
+   },
+   {
+    "id": "uksi/2019/1423",
+    "title": "The European Union (Withdrawal) Act 2018 (Exit Day) (Amendment) (No. 3) Regulations 2019",
+    "kind": "instrument",
+    "first": "2019-10-30",
+    "words": 4,
+    "kept": 1.0,
+    "removed": [],
+    "took_out": 4,
+    "acts": [
+     "European Union (Withdrawal) Act 2018"
+    ]
+   },
+   {
+    "id": "ukpga/2018/16",
+    "title": "European Union (Withdrawal) Act 2018",
+    "kind": "act",
+    "first": "2020-01-31",
+    "words": 0,
+    "kept": null,
+    "removed": [],
+    "took_out": 9954,
+    "acts": [
+     "European Communities Act 1972"
+    ]
+   },
+   {
+    "id": "uksi/2020/463",
+    "title": "The Direct Payments to Farmers (Legislative Continuity) Act 2020 (Consequential Amendments) Regulations 2020",
+    "kind": "instrument",
+    "first": "2020-04-30",
+    "words": 10,
+    "kept": 1.0,
+    "removed": [],
+    "took_out": 0,
+    "acts": [
+     "European Union (Withdrawal) Act 2018"
+    ]
+   },
+   {
     "id": "uksi/2020/1160",
     "title": "The Human Rights Act 1998 (Remedial) Order 2020",
     "kind": "instrument",
@@ -326,6 +1596,59 @@
     ]
    },
    {
+    "id": "ukpga/2020/27",
+    "title": "United Kingdom Internal Market Act 2020",
+    "kind": "act",
+    "first": "2020-12-31",
+    "words": 105,
+    "kept": 0.9619,
+    "removed": [
+     {
+      "day": "2026-11-12",
+      "by": "uksi/2026/1186",
+      "by_title": "The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026",
+      "share": 0.0381
+     }
+    ],
+    "took_out": 0,
+    "acts": [
+     "European Union (Withdrawal) Act 2018"
+    ]
+   },
+   {
+    "id": "ukpga/2020/29",
+    "title": "European Union (Future Relationship) Act 2020",
+    "kind": "act",
+    "first": "2020-12-31",
+    "words": 27,
+    "kept": 1.0,
+    "removed": [],
+    "took_out": 0,
+    "acts": [
+     "European Union (Withdrawal) Act 2018"
+    ]
+   },
+   {
+    "id": "uksi/2020/1447",
+    "title": "The European Union Withdrawal (Consequential Modifications) (EU Exit) Regulations 2020",
+    "kind": "instrument",
+    "first": "2020-12-31",
+    "words": 886,
+    "kept": 0.9978,
+    "removed": [
+     {
+      "day": "2024-01-01",
+      "by": "ukpga/2023/28",
+      "by_title": "Retained EU Law (Revocation and Reform) Act 2023",
+      "share": 0.0022
+     }
+    ],
+    "took_out": 4,
+    "acts": [
+     "European Union (Withdrawal) Act 2018"
+    ]
+   },
+   {
     "id": "ukpga/2021/23",
     "title": "Overseas Operations (Service Personnel and Veterans) Act 2021",
     "kind": "act",
@@ -339,6 +1662,117 @@
     ]
    },
    {
+    "id": "ukpga/2022/11",
+    "title": "Dissolution and Calling of Parliament Act 2022",
+    "kind": "act",
+    "first": "2022-03-24",
+    "words": 0,
+    "kept": null,
+    "removed": [],
+    "took_out": 2577,
+    "acts": [
+     "Fixed-term Parliaments Act 2011"
+    ]
+   },
+   {
+    "id": "uksi/2022/357",
+    "title": "The European Union (Withdrawal) Act 2018 (Repeal of EU Restrictions in Devolution Legislation, etc.) Regulations 2022",
+    "kind": "instrument",
+    "first": "2022-03-31",
+    "words": 0,
+    "kept": null,
+    "removed": [],
+    "took_out": 5987,
+    "acts": [
+     "European Union (Withdrawal) Act 2018"
+    ]
+   },
+   {
+    "id": "ukpga/2023/28",
+    "title": "Retained EU Law (Revocation and Reform) Act 2023",
+    "kind": "act",
+    "first": "2023-06-29",
+    "words": 1368,
+    "kept": 0.9226,
+    "removed": [
+     {
+      "day": "2024-01-01",
+      "by": "ukpga/2023/28",
+      "by_title": "Retained EU Law (Revocation and Reform) Act 2023",
+      "share": 0.0132
+     },
+     {
+      "day": "2024-01-01",
+      "by": "uksi/2023/1424",
+      "by_title": "The Retained EU Law (Revocation and Reform) Act 2023 (Consequential Amendment) Regulations 2023",
+      "share": 0.0584
+     },
+     {
+      "day": "2025-08-20",
+      "by": "ukpga/2025/18",
+      "by_title": "Data (Use and Access) Act 2025",
+      "share": 0.0058
+     }
+    ],
+    "took_out": 4976,
+    "acts": [
+     "Dissolution and Calling of Parliament Act 2022",
+     "European Union (Withdrawal) Act 2018"
+    ]
+   },
+   {
+    "id": "uksi/2023/1424",
+    "title": "The Retained EU Law (Revocation and Reform) Act 2023 (Consequential Amendment) Regulations 2023",
+    "kind": "instrument",
+    "first": "2024-01-01",
+    "words": 3,
+    "kept": 1.0,
+    "removed": [],
+    "took_out": 174,
+    "acts": [
+     "European Union (Withdrawal) Act 2018"
+    ]
+   },
+   {
+    "id": "uksi/2024/164",
+    "title": "The Windsor Framework (Constitutional Status of Northern Ireland) Regulations 2024",
+    "kind": "instrument",
+    "first": "2024-02-20",
+    "words": 217,
+    "kept": 1.0,
+    "removed": [],
+    "took_out": 0,
+    "acts": [
+     "European Union (Withdrawal) Act 2018"
+    ]
+   },
+   {
+    "id": "ukpga/2025/18",
+    "title": "Data (Use and Access) Act 2025",
+    "kind": "act",
+    "first": "2025-08-20",
+    "words": 8,
+    "kept": 1.0,
+    "removed": [],
+    "took_out": 6,
+    "acts": [
+     "European Union (Withdrawal) Act 2018"
+    ]
+   },
+   {
+    "id": "ukpga/2026/12",
+    "title": "House of Lords (Hereditary Peers) Act 2026",
+    "kind": "act",
+    "first": "2026-04-29",
+    "words": 0,
+    "kept": null,
+    "removed": [],
+    "took_out": 273,
+    "acts": [
+     "House of Lords Act 1999"
+    ]
+   },
+   {
     "id": "uksi/2026/723",
     "title": "The Senior Courts (Transfer, Amendment and Consequential Provision) Order 2026",
     "kind": "instrument",
@@ -349,6 +1783,19 @@
     "took_out": 3,
     "acts": [
      "Human Rights Act 1998"
+    ]
+   },
+   {
+    "id": "uksi/2026/1186",
+    "title": "The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026",
+    "kind": "instrument",
+    "first": "2026-11-12",
+    "words": 87,
+    "kept": 1.0,
+    "removed": [],
+    "took_out": 126,
+    "acts": [
+     "European Union (Withdrawal) Act 2018"
     ]
    },
    {
@@ -743,6 +2190,76 @@
  },
  "time_limits": [
   {
+   "act": "aep/WillandMarSess2/1/2",
+   "act_title": "Bill of Rights [1688]",
+   "provision": "preamble",
+   "title": "Preamble",
+   "phrase": "12 years",
+   "quote": "…of the Crown. Papists debarred the Crown. Every King, &c. shall make the Declaration of 30 Car. II. If under 12 Years old, to be done after Attainment thereof. King’s and Queen’s Assent",
+   "from": "1689-12-16",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "aep/Ann/6/11",
+   "act_title": "Union with Scotland Act 1706",
+   "provision": "section-VI",
+   "title": "Recital of Act of Parliament of Scotland for settling Election of the Sixteen Peers and Forty-five Members for Scotland.",
+   "phrase": "one years",
+   "quote": "…that none shall be capable to elect or be elected for any of the said Estates but such as are twenty one years of Age complete . . .",
+   "from": "1991-02-01",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "aep/Ann/6/11",
+   "act_title": "Union with Scotland Act 1706",
+   "provision": "body-text",
+   "title": "",
+   "phrase": "five years",
+   "quote": "…such who have served in the Colledge of Justice as Advocates or Principal Clerks of Session for the Space of Five years or as Writers to the Signet for the Space of ten years with this provision that noWriter to the Signet be…",
+   "from": "1991-02-01",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "aep/Ann/6/11",
+   "act_title": "Union with Scotland Act 1706",
+   "provision": "body-text",
+   "title": "",
+   "phrase": "ten years",
+   "quote": "…or Principal Clerks of Session for the Space of Five years or as Writers to the Signet for the Space of ten years with this provision that noWriter to the Signet be capable to be admitted a Lord of the Session unless he…",
+   "from": "1991-02-01",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "aep/Ann/6/11",
+   "act_title": "Union with Scotland Act 1706",
+   "provision": "body-text",
+   "title": "",
+   "phrase": "two years",
+   "quote": "…Tryal on the Civil Law before the Faculty of Advocates and be found by them qualified for the said Office two years before he be named to be a Lord of the Session yet so as the Qualifications made or to be made for…",
+   "from": "1991-02-01",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
    "act": "ukpga/Geo5/1-2/13",
    "act_title": "Parliament Act 1911",
    "provision": "section-1",
@@ -867,6 +2384,90 @@
    "until_by": "ukpga/2011/14",
    "from_title": null,
    "until_title": "Fixed-term Parliaments Act 2011"
+  },
+  {
+   "act": "ukpga/1972/68",
+   "act_title": "European Communities Act 1972",
+   "provision": "section-9",
+   "title": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+   "phrase": "one month",
+   "quote": "such a copy shall be sent to him within one month after the coming into force of this subsection.",
+   "from": "1972-10-17",
+   "from_by": null,
+   "until": "1991-02-01",
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/1972/68",
+   "act_title": "European Communities Act 1972",
+   "provision": "schedule-2-paragraph-1",
+   "title": "",
+   "phrase": "two years",
+   "quote": "(d) to create any new criminal offence punishable with imprisonment for more than two years or punishable on summary conviction with imprisonment for more than three months or with a fine of more than level 5 on the standard…",
+   "from": "1972-10-17",
+   "from_by": null,
+   "until": "2020-12-31",
+   "until_by": "ukpga/2018/16",
+   "from_title": null,
+   "until_title": "European Union (Withdrawal) Act 2018"
+  },
+  {
+   "act": "ukpga/1972/68",
+   "act_title": "European Communities Act 1972",
+   "provision": "schedule-2-paragraph-1",
+   "title": "",
+   "phrase": "three months",
+   "quote": "…imprisonment for more than two years or punishable on summary conviction with imprisonment for more than three months or with a fine of more than level 5 on the standard scale (if not calculated on a daily basis) or with a…",
+   "from": "1972-10-17",
+   "from_by": null,
+   "until": "2020-12-31",
+   "until_by": "ukpga/2018/16",
+   "from_title": null,
+   "until_title": "European Union (Withdrawal) Act 2018"
+  },
+  {
+   "act": "ukpga/1972/68",
+   "act_title": "European Communities Act 1972",
+   "provision": "schedule-2-paragraph-4",
+   "title": "",
+   "phrase": "28 days",
+   "quote": "…of Commons after being made and, unless the order is approved by that House before the end of the period of 28 days beginning with the day on which it was made, it shall cease to have effect at the end of that period, but…",
+   "from": "1979-02-22",
+   "from_by": "ukpga/1979/3",
+   "until": "2020-12-31",
+   "until_by": "ukpga/2018/16",
+   "from_title": "Customs and Excise Duties (General Reliefs) Act 1979",
+   "until_title": "European Union (Withdrawal) Act 2018"
+  },
+  {
+   "act": "ukpga/1972/68",
+   "act_title": "European Communities Act 1972",
+   "provision": "schedule-2-paragraph-4",
+   "title": "",
+   "phrase": "4 days",
+   "quote": "In reckoning the said period of 28 days no account shall be taken of any time during which Parliament is dissolved or prorogued or during which the House of Commons is adjourned for more than 4 days.",
+   "from": "1979-02-22",
+   "from_by": "ukpga/1979/3",
+   "until": "2020-12-31",
+   "until_by": "ukpga/2018/16",
+   "from_title": "Customs and Excise Duties (General Reliefs) Act 1979",
+   "until_title": "European Union (Withdrawal) Act 2018"
+  },
+  {
+   "act": "ukpga/1972/68",
+   "act_title": "European Communities Act 1972",
+   "provision": "schedule-4-paragraph-6",
+   "title": "",
+   "phrase": "three months",
+   "quote": "…a second or subsequent conviction, to a fine not exceeding £400 or to imprisonment for a term not exceeding three months, or to both.",
+   "from": "1972-10-17",
+   "from_by": null,
+   "until": "2020-12-31",
+   "until_by": "ukpga/2018/16",
+   "from_title": null,
+   "until_title": "European Union (Withdrawal) Act 2018"
   },
   {
    "act": "ukpga/1998/42",
@@ -1049,6 +2650,664 @@
    "until_by": null,
    "from_title": "The Scotland Act 1998 (Consequential Modifications) Order 2000",
    "until_title": null
+  },
+  {
+   "act": "ukpga/2011/14",
+   "act_title": "Fixed-term Parliaments Act 2011",
+   "provision": "section-1",
+   "title": "Polling days for parliamentary general elections",
+   "phrase": "two months",
+   "quote": "…calendar year is to be later than the day determined under subsection (2) or (3), but not more than two months later.",
+   "from": "2011-09-15",
+   "from_by": null,
+   "until": "2022-03-24",
+   "until_by": "ukpga/2022/11",
+   "from_title": null,
+   "until_title": "Dissolution and Calling of Parliament Act 2022"
+  },
+  {
+   "act": "ukpga/2011/14",
+   "act_title": "Fixed-term Parliaments Act 2011",
+   "provision": "section-2",
+   "title": "Early parliamentary general elections",
+   "phrase": "14 days",
+   "quote": "(b) the period of 14 days after the day on which that motion is passed ends without the House passing a motion in the form set out in subsection (5).",
+   "from": "2011-09-15",
+   "from_by": null,
+   "until": "2022-03-24",
+   "until_by": "ukpga/2022/11",
+   "from_title": null,
+   "until_title": "Dissolution and Calling of Parliament Act 2022"
+  },
+  {
+   "act": "ukpga/2011/14",
+   "act_title": "Fixed-term Parliaments Act 2011",
+   "provision": "section-3",
+   "title": "Dissolution of Parliament",
+   "phrase": "30 days",
+   "quote": "(b) as a result, the day for the dissolution of a Parliament would (apart from this subsection) be brought forward from what it was immediately before the relevant day to a day that is earlier than 30 days after the relevant day,",
+   "from": "2011-09-15",
+   "from_by": null,
+   "until": "2022-03-24",
+   "until_by": "ukpga/2022/11",
+   "from_title": null,
+   "until_title": "Dissolution and Calling of Parliament Act 2022"
+  },
+  {
+   "act": "ukpga/2011/14",
+   "act_title": "Fixed-term Parliaments Act 2011",
+   "provision": "schedule-paragraph-16",
+   "title": "",
+   "phrase": "13 days",
+   "quote": "(b) any working day within the period of 13 days beginning with the day after the demise—",
+   "from": "2011-09-15",
+   "from_by": null,
+   "until": "2022-03-24",
+   "until_by": "ukpga/2022/11",
+   "from_title": null,
+   "until_title": "Dissolution and Calling of Parliament Act 2022"
+  },
+  {
+   "act": "ukpga/2011/14",
+   "act_title": "Fixed-term Parliaments Act 2011",
+   "provision": "schedule-paragraph-16",
+   "title": "",
+   "phrase": "seven days",
+   "quote": "(7) If the demise occurs within the period of seven days before the day of the dissolution of a Parliament by section 3(1) of the 2011 Act, subsections (2) to (6) have effect as if the demise occurred on that day.",
+   "from": "2011-09-15",
+   "from_by": null,
+   "until": "2022-03-24",
+   "until_by": "ukpga/2022/11",
+   "from_title": null,
+   "until_title": "Dissolution and Calling of Parliament Act 2022"
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "section-8",
+   "title": "Dealing with deficiencies arising from withdrawal",
+   "phrase": "two years",
+   "quote": "(8) No regulations may be made under this section after the end of the period of two years beginning with IP completion day.",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "section-8A",
+   "title": "Supplementary power in connection with implementation period",
+   "phrase": "two years",
+   "quote": "(4) No regulations may be made under subsection (1) after the end of the period of two years beginning with IP completion day.",
+   "from": "2020-01-23",
+   "from_by": "ukpga/2020/1",
+   "until": null,
+   "until_by": null,
+   "from_title": "European Union (Withdrawal Agreement) Act 2020",
+   "until_title": null
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "section-12",
+   "title": "Retaining EU restrictions in devolution legislation etc.",
+   "phrase": "40 day",
+   "quote": "(b) the 40 day period has ended without the Parliament having made such a decision.",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": "2022-03-31",
+   "until_by": "uksi/2022/357",
+   "from_title": null,
+   "until_title": "The European Union (Withdrawal) Act 2018 (Repeal of EU Restrictions in Devolution Legislation, etc.) Regulations 2022"
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "section-12",
+   "title": "Retaining EU restrictions in devolution legislation etc.",
+   "phrase": "two years",
+   "quote": "(7) No regulations may be made under this section after the end of the period of two years beginning with exit day.",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": "2022-03-31",
+   "until_by": "uksi/2022/357",
+   "from_title": null,
+   "until_title": "The European Union (Withdrawal) Act 2018 (Repeal of EU Restrictions in Devolution Legislation, etc.) Regulations 2022"
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "section-12",
+   "title": "Retaining EU restrictions in devolution legislation etc.",
+   "phrase": "five years",
+   "quote": "(9) Any regulations under this section which are in force at the end of the period of five years beginning with the time at which they came into force are revoked in their application to any Act of the Scottish Parliament which…",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": "2022-03-31",
+   "until_by": "uksi/2022/357",
+   "from_title": null,
+   "until_title": "The European Union (Withdrawal) Act 2018 (Repeal of EU Restrictions in Devolution Legislation, etc.) Regulations 2022"
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "section-12",
+   "title": "Retaining EU restrictions in devolution legislation etc.",
+   "phrase": "40 days",
+   "quote": "“the 40 day period” means the period of 40 days beginning with the day on which a copy of the draft instrument is provided to the Scottish Ministers,",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": "2022-03-31",
+   "until_by": "uksi/2022/357",
+   "from_title": null,
+   "until_title": "The European Union (Withdrawal) Act 2018 (Repeal of EU Restrictions in Devolution Legislation, etc.) Regulations 2022"
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "section-12",
+   "title": "Retaining EU restrictions in devolution legislation etc.",
+   "phrase": "four days",
+   "quote": "and, in calculating that period, no account is to be taken of any time during which the Parliament is dissolved or during which it is in recess for more than four days.",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": "2022-03-31",
+   "until_by": "uksi/2022/357",
+   "from_title": null,
+   "until_title": "The European Union (Withdrawal) Act 2018 (Repeal of EU Restrictions in Devolution Legislation, etc.) Regulations 2022"
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "section-12",
+   "title": "Retaining EU restrictions in devolution legislation etc.",
+   "phrase": "three months",
+   "quote": "the period of three months beginning with the day on which subsection (10) comes into force, and",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": "2022-03-31",
+   "until_by": "uksi/2022/357",
+   "from_title": null,
+   "until_title": "The European Union (Withdrawal) Act 2018 (Repeal of EU Restrictions in Devolution Legislation, etc.) Regulations 2022"
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "section-13",
+   "title": "Parliamentary approval of the outcome of negotiations with the EU",
+   "phrase": "21 days",
+   "quote": "(4) A Minister of the Crown must, within the period of 21 days beginning with the day on which the House of Commons decides not to pass the resolution, make a statement setting out how Her Majesty's Government proposes to proceed…",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": "2020-01-23",
+   "until_by": "ukpga/2020/1",
+   "from_title": null,
+   "until_title": "European Union (Withdrawal Agreement) Act 2020"
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "section-13",
+   "title": "Parliamentary approval of the outcome of negotiations with the EU",
+   "phrase": "14 days",
+   "quote": "(8) A Minister of the Crown must, within the period of 14 days beginning with the day on which the statement mentioned in subsection (7) is made—",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": "2020-01-23",
+   "until_by": "ukpga/2020/1",
+   "from_title": null,
+   "until_title": "European Union (Withdrawal Agreement) Act 2020"
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "section-13",
+   "title": "Parliamentary approval of the outcome of negotiations with the EU",
+   "phrase": "five days",
+   "quote": "(11) A Minister of the Crown must, within the period of five days beginning with the end of 21 January 2019—",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": "2020-01-23",
+   "until_by": "ukpga/2020/1",
+   "from_title": null,
+   "until_title": "European Union (Withdrawal Agreement) Act 2020"
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "section-13B",
+   "title": "Certain dispute procedures under withdrawal agreement",
+   "phrase": "14 day",
+   "quote": "(2) A Minister of the Crown must, within the 14 day period beginning with the day on which the request is made, make a statement in writing to each House of Parliament that the request has been made and setting out the details of it.",
+   "from": "2020-12-31",
+   "from_by": "ukpga/2020/1",
+   "until": null,
+   "until_by": null,
+   "from_title": "European Union (Withdrawal Agreement) Act 2020",
+   "until_title": null
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "section-13B",
+   "title": "Certain dispute procedures under withdrawal agreement",
+   "phrase": "one year",
+   "quote": "the period of one year beginning with the day on which IP completion day falls, and",
+   "from": "2020-12-31",
+   "from_by": "ukpga/2020/1",
+   "until": null,
+   "until_by": null,
+   "from_title": "European Union (Withdrawal Agreement) Act 2020",
+   "until_title": null
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "section-16",
+   "title": "Maintenance of environmental principles etc.",
+   "phrase": "six months",
+   "quote": "(1) The Secretary of State must, within the period of six months beginning with the day on which this Act is passed, publish a draft Bill consisting of—",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": "2020-01-23",
+   "until_by": "ukpga/2020/1",
+   "from_title": null,
+   "until_title": "European Union (Withdrawal Agreement) Act 2020"
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "section-17",
+   "title": "Family unity for those seeking asylum or other protection in Europe",
+   "phrase": "two months",
+   "quote": "(1) A Minister of the Crown must, within the period of two months beginning with the day on which the European Union (Withdrawal Agreement) Act 2020 is passed, lay before Parliament a statement of policy in relation to any future…",
+   "from": "2020-01-23",
+   "from_by": "ukpga/2020/1",
+   "until": null,
+   "until_by": null,
+   "from_title": "European Union (Withdrawal Agreement) Act 2020",
+   "until_title": null
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "section-20",
+   "title": "Interpretation",
+   "phrase": "2 years",
+   "quote": "…to Scotland or Northern Ireland, 21) is capable of being sentenced to imprisonment for a term of more than 2 years (ignoring any enactment prohibiting or restricting the imprisonment of individuals who have no previous…",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "section-23",
+   "title": "Consequential and transitional provision",
+   "phrase": "10 years",
+   "quote": "(4) No regulations may be made under subsection (1) after the end of the period of 10 years beginning with IP completion day.",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "schedule-2-paragraph-11A",
+   "title": "Supplementary power in connection with implementation period",
+   "phrase": "two years",
+   "quote": "(5) No regulations may be made under this Part after the end of the period of two years beginning with IP completion day.",
+   "from": "2020-01-23",
+   "from_by": "ukpga/2020/1",
+   "until": null,
+   "until_by": null,
+   "from_title": "European Union (Withdrawal Agreement) Act 2020",
+   "until_title": null
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "schedule-4-paragraph-5",
+   "title": "",
+   "phrase": "two years",
+   "quote": "(1) Subject to sub-paragraphs (2) and (2A), no regulations may be made under paragraph 1 after the end of the period of two years beginning with IP completion day.",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "schedule-7-paragraph-4",
+   "title": "",
+   "phrase": "14 days",
+   "quote": "(5) Condition 3 is that the period of 14 days beginning with the first day after the day on which the draft instrument was laid before the National Assembly for Wales as mentioned in sub-paragraph (3) has ended without any…",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "schedule-7-paragraph-4",
+   "title": "",
+   "phrase": "four days",
+   "quote": "(b) in recess for more than four days.",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "schedule-7-paragraph-5",
+   "title": "",
+   "phrase": "28 days",
+   "quote": "…in an instrument made in accordance with sub-paragraph (2) cease to have effect at the end of the period of 28 days beginning with the day on which the instrument is made unless, during that period, the instrument is approved…",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "schedule-7-paragraph-5",
+   "title": "",
+   "phrase": "four days",
+   "quote": "(b) either House of Parliament is adjourned for more than four days.",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "schedule-7-paragraph-6",
+   "title": "",
+   "phrase": "28 days",
+   "quote": "(4) Regulations made in accordance with sub-paragraph (2) cease to have effect at the end of the period of 28 days beginning with the day on which they are made unless, during that period, the regulations are approved by…",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "schedule-7-paragraph-6",
+   "title": "",
+   "phrase": "four days",
+   "quote": "(b) in recess for more than four days.",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "schedule-7-paragraph-7",
+   "title": "",
+   "phrase": "28 days",
+   "quote": "…in an instrument made in accordance with sub-paragraph (2) cease to have effect at the end of the period of 28 days beginning with the day on which the instrument is made unless, during that period, the instrument is approved…",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "schedule-7-paragraph-7",
+   "title": "",
+   "phrase": "four days",
+   "quote": "(b) in recess for more than four days.",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "schedule-7-paragraph-8",
+   "title": "",
+   "phrase": "28 days",
+   "quote": "(4) Regulations made in accordance with sub-paragraph (2) cease to have effect at the end of the period of 28 days beginning with the day on which they are made unless, during that period, the regulations are approved by a…",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "schedule-7-paragraph-8",
+   "title": "",
+   "phrase": "four days",
+   "quote": "(b) in recess for more than four days, or",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "schedule-7-paragraph-8",
+   "title": "",
+   "phrase": "six days",
+   "quote": "(c) adjourned for more than six days.",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "schedule-7-paragraph-19",
+   "title": "",
+   "phrase": "28 days",
+   "quote": "…in an instrument made in accordance with sub-paragraph (2) cease to have effect at the end of the period of 28 days beginning with the day on which the instrument is made unless, during that period, the instrument is approved…",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "schedule-7-paragraph-19",
+   "title": "",
+   "phrase": "four days",
+   "quote": "(b) either House of Parliament is adjourned for more than four days.",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "schedule-8-paragraph-14",
+   "title": "",
+   "phrase": "28 days",
+   "quote": "(2) The relevant authority must publish, in such manner as the relevant authority considers appropriate, a draft of the instrument at least 28 days before the instrument or draft is laid.",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": "2023-06-29",
+   "until_by": "ukpga/2023/28",
+   "from_title": null,
+   "until_title": "Retained EU Law (Revocation and Reform) Act 2023"
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "schedule-8-paragraph-14",
+   "title": "",
+   "phrase": "four days",
+   "quote": "(ii) either House of Parliament is adjourned for more than four days.",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": "2023-06-29",
+   "until_by": "ukpga/2023/28",
+   "from_title": null,
+   "until_title": "Retained EU Law (Revocation and Reform) Act 2023"
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "schedule-8-paragraph-39",
+   "title": "",
+   "phrase": "three years",
+   "quote": "(5) Paragraph 3 of Schedule 1 does not apply in relation to any proceedings begun within the period of three years beginning with IP completion day so far as—",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": "2024-01-01",
+   "until_by": "ukpga/2023/28",
+   "from_title": null,
+   "until_title": "Retained EU Law (Revocation and Reform) Act 2023"
+  },
+  {
+   "act": "ukpga/2018/16",
+   "act_title": "European Union (Withdrawal) Act 2018",
+   "provision": "schedule-8-paragraph-39",
+   "title": "",
+   "phrase": "two years",
+   "quote": "(7) Paragraph 4 of Schedule 1 does not apply in relation to any proceedings begun within the period of two years beginning with IP completion day so far as the proceedings relate to anything which occurred before IP completion day.",
+   "from": "2018-06-26",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/2022/11",
+   "act_title": "Dissolution and Calling of Parliament Act 2022",
+   "provision": "schedule-paragraph-9",
+   "title": "Representation of the People Act 1985 (c. 50)",
+   "phrase": "13 days",
+   "quote": "(i) in a case where the alternative polling day is before the subsection (3)(a) polling day, for “13 days” there were substituted “x days” where x is 13 minus the number of days that the alternative polling day is before the…",
+   "from": "2022-03-24",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/2022/11",
+   "act_title": "Dissolution and Calling of Parliament Act 2022",
+   "provision": "schedule-paragraph-15",
+   "title": "Political Parties, Elections and Referendums Act 2000 (c. 41)",
+   "phrase": "3 months",
+   "quote": "(3A) In a case where the pre-dissolution period is 3 months or less, the reporting period is the pre-dissolution period.",
+   "from": "2022-03-24",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/2022/11",
+   "act_title": "Dissolution and Calling of Parliament Act 2022",
+   "provision": "schedule-paragraph-21",
+   "title": "Welfare Reform Act 2012 (c. 5)",
+   "phrase": "five years",
+   "quote": "(a) in subsection (1), for “in each Parliament” substitute “every five years”;",
+   "from": "2022-03-24",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/2022/11",
+   "act_title": "Dissolution and Calling of Parliament Act 2022",
+   "provision": "schedule-paragraph-25",
+   "title": "Recall of MPs Act 2015 (c. 25)",
+   "phrase": "five years",
+   "quote": "…section 4 of the Dissolution and Calling of Parliament Act 2022 (automatic dissolution of Parliament after five years).",
+   "from": "2022-03-24",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/2022/11",
+   "act_title": "Dissolution and Calling of Parliament Act 2022",
+   "provision": "schedule-paragraph-29",
+   "title": "",
+   "phrase": "three months",
+   "quote": "(b) in subsection (10)(b), for “before the dissolution of Parliament” substitute “no later than three months after the commencement of the new Parliament”;",
+   "from": "2022-03-24",
+   "from_by": null,
+   "until": "2023-08-29",
+   "until_by": "ukpga/2023/28",
+   "from_title": null,
+   "until_title": "Retained EU Law (Revocation and Reform) Act 2023"
+  },
+  {
+   "act": "ukpga/2022/11",
+   "act_title": "Dissolution and Calling of Parliament Act 2022",
+   "provision": "schedule-paragraph-30",
+   "title": "",
+   "phrase": "two months",
+   "quote": "In section 24A (duty on relevant regulators to assess economic impact etc), in subsection (4), for paragraphs (a) and (b) substitute “they must be published no later than two months after the commencement of the new Parliament.”",
+   "from": "2022-03-24",
+   "from_by": null,
+   "until": "2023-08-29",
+   "until_by": "ukpga/2023/28",
+   "from_title": null,
+   "until_title": "Retained EU Law (Revocation and Reform) Act 2023"
   }
  ]
 }

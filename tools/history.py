@@ -33,7 +33,10 @@ MANIFEST: dict = {}
 def enactment(sid: str) -> int | None:
     """The day an Act received Royal Assent, or an order was made, from its own metadata.
     Used only when an annotation gives no date, as most written before 1991 do not."""
-    body = fetch.save(MANIFEST, RAW / "sources" / f"{sid.replace('/', '-')}.xml", f"{fetch.BASE}/{sid}/data.xml", False)
+    try:
+        body = fetch.save(MANIFEST, RAW / "sources" / f"{sid.replace('/', '-')}.xml", f"{fetch.BASE}/{sid}/data.xml", False)
+    except Exception:  # an id legislation.gov.uk cannot resolve to one document: no date from it
+        return None
     m = re.search(rb'<ukm:(?:EnactmentDate|Made) Date="(\d{4})-(\d{2})-(\d{2})"', body)
     return int(b"".join(m.groups())) if m else None
 
@@ -43,7 +46,10 @@ def title_of(sid: str, given: str) -> str:
     Then its own metadata gives the title."""
     if not re.match(r"^(S\.\s?I\.|S\.R\.|\d{4} c\.)", given or ""):
         return given
-    body = fetch.save(MANIFEST, RAW / "sources" / f"{sid.replace('/', '-')}.xml", f"{fetch.BASE}/{sid}/data.xml", False)
+    try:
+        body = fetch.save(MANIFEST, RAW / "sources" / f"{sid.replace('/', '-')}.xml", f"{fetch.BASE}/{sid}/data.xml", False)
+    except Exception:
+        return given
     m = re.search(rb"<dc:title>([^<]+)</dc:title>", body)
     return m.group(1).decode("utf-8").strip() if m else given
 
@@ -152,6 +158,29 @@ def blame(text, spans, notes, b0, b1, lo, hi, cosmetic=False):
     return None
 
 
+def named(uid: str, notes: dict, lo: int, hi: int):
+    """For a provision that came or went whole: an annotation of the version, made in the window,
+    that names it ("S. 2 repealed", "Ss. 1-3 omitted") or the whole Act ("Act repealed"), if
+    exactly one Act or order made such annotations."""
+    m = re.fullmatch(r"section-(\d+[A-Z]*)", uid)
+    pats = [r"^Act (repealed|omitted)", r"^Whole Act"]
+    if m:
+        n = re.escape(m.group(1))
+        pats += [rf"^S\. {n}\b", rf"^Ss\. [^(]*\b{n}\b"]
+    if uid == "preamble":
+        pats.append(r"^Preamble")
+    hits = []
+    for c in notes.values():
+        if c["type"] != "F" or not c["source"]:
+            continue
+        ds = [d for d in c["days"] if lo < d <= hi]
+        if ds and any(re.search(p, c["text"]) for p in pats):
+            hits.append({**c, "day": max(ds)})
+    if len({h["source"]["id"] for h in hits}) == 1:
+        return max(hits, key=lambda h: h["day"])
+    return None
+
+
 def fold(s: str) -> str:
     """Letters, digits and brackets only: what is left when typesetting is set aside."""
     return re.sub(r"[^a-z0-9()]", "", s.lower())
@@ -179,12 +208,19 @@ def history(versions: list[tuple[int, dict]], uid: str, sources: dict, stats: di
         if prev is None or cur is None:
             spans = p["spans"] if p else []
             c = blame(cur or "", spans, notes, 0, len(cur or ""), prev_day, day) if p else None
+            if c is None:
+                c = named(uid, notes, prev_day, day)
             d = when(c, prev_day, day)
             op = "create" if prev is None else "omit"
             edits.append(edit(d, op, 0, "", cur or "", c, sources, stats) | {"_seen": day, "_ann": c["days"] if c else []})
         else:
             for a0, a1, b0, b1 in hunks(prev, cur):
                 c = blame(cur, p["spans"], notes, b0, b1, prev_day, day, fold(prev[a0:a1]) == fold(cur[b0:b1]))
+                gone = c is None and not fold(cur[b0:b1]) and fold(prev[a0:a1])
+                if gone:  # words removed, perhaps with the whole section or Act: "Act repealed (...)"
+                    c = named(uid, notes, 0, day)
+                    if c:
+                        c = {**c, "days": []}  # the version's day stands: the words lasted until then
                 d = when(c, prev_day, day)
                 if c and c["day"] and not (prev_day < c["day"] <= day):
                     stats["outside_window"] += 1
@@ -205,16 +241,22 @@ def history(versions: list[tuple[int, dict]], uid: str, sources: dict, stats: di
 
 
 def settle(edits: list, uid: str, act: str, out: list) -> None:
-    """Where the official versions show a change on a different day from the one its own annotation
-    gives, date it by the annotation if that keeps the provision's edits in order, and list it."""
+    """Where an official version shows words before the day their own annotation gives (a version of
+    text not yet in force can already carry later amendments), date the edit by the annotation if
+    that keeps the provision's edits in order, and list it either way."""
     for i, e in enumerate(edits):
         seen, ann = e.pop("_seen"), e.pop("_ann")
         day = num(e["day"])
         if not ann or any(a == day for a in ann):
             continue
+        later = [a for a in ann if a > day]
+        if not later:
+            # the version shows the change after the annotation's date: the words lasted until the
+            # version (as a repeal saved for a time does), so the version's day stands
+            continue
         lo = num(edits[i - 1]["day"]) if i else 0
         hi = min((num(x["day"]) for x in edits[i + 1:]), default=99991231)
-        best = min(ann, key=lambda a: abs(a - day))
+        best = min(later)
         moved = lo <= best <= hi
         if moved:
             e["day"] = iso(best)
@@ -258,6 +300,34 @@ def replay(enacted, edits):
     return t
 
 
+def align(a: dict, b: dict) -> list:
+    """Two prints may label the same words differently: the text as enacted of an old Act can put its
+    declarations in the body where the revised text calls them a preamble, or leave section I
+    unnumbered. Rename provisions of version a that b does not have to b's names for them, pairing
+    them by how alike their words are (at least 60%, best pairs first). Returns the renamings."""
+    have_b = {p["id"] for p in b["provisions"]}
+    have_a = {p["id"] for p in a["provisions"]}
+    lone_a = [p for p in a["provisions"] if p["id"] not in have_b]
+    lone_b = [p for p in b["provisions"] if p["id"] not in have_a]
+    words = lambda t: re.findall(r"\w+", t.lower())
+    scored = []
+    for pa in lone_a:
+        for pb in lone_b:
+            r = difflib.SequenceMatcher(None, words(pa["text"]), words(pb["text"]), autojunk=False).ratio()
+            if r >= 0.6:
+                scored.append((r, pa["id"], pb["id"]))
+    done, out = set(), []
+    for r, ia, ib in sorted(scored, reverse=True):
+        if ia in done or ib in done:
+            continue
+        done |= {ia, ib}
+        for p in a["provisions"]:
+            if p["id"] == ia:
+                p["id"] = ib
+        out.append((ia, ib, round(r, 2)))
+    return out
+
+
 def main():
     canon = json.loads((ROOT / "data" / "canon.json").read_text())
     mpath = ROOT / "data" / "MANIFEST.json"
@@ -269,8 +339,18 @@ def main():
         enacted = clml.load(d / "enacted.xml")
         current = clml.load(d / "current.xml")
         dated = sorted(p.stem for p in d.glob("????-??-??.xml"))
-        start = num(enacted["meta"]["enacted"] or current["meta"]["enacted"])
-        versions = [(start, enacted)] + [(num(v), clml.load(d / f"{v}.xml", v)) for v in dated]
+        start = num(enacted["meta"]["enacted"] or current["meta"]["enacted"] or act["royal_assent"])
+        later = [(num(v), clml.load(d / f"{v}.xml", v)) for v in dated]
+        base = "enacted"
+        if not any(p["text"] for p in enacted["provisions"]):
+            # no text of the Act as enacted (legislation.gov.uk has only an image of it): the history
+            # starts from its first version with text, and claims nothing before that
+            versions, base = later, "first revised version"
+        else:
+            renamed = align(enacted, later[0][1]) if later else []
+            for ia, ib, r in renamed:
+                print(f"  {act['lean']}: the enacted text's {ia} is the revised text's {ib} ({r:.0%} alike)")
+            versions = [(start, enacted)] + later
         today = versions[-1][1]
         # every provision ever seen, in today's order, then the ones since removed
         order = [p["id"] for p in today["provisions"]]
@@ -292,8 +372,9 @@ def main():
                 if e["kind"] == "unexplained":
                     unexplained.append({"act": act["id"], "provision": uid, **{k: e[k] for k in ("day", "op", "old", "new")}})
         out = {
-            "act": {"id": act["id"], "lean": act["lean"], "title": enacted["meta"]["title"] or act["title"],
-                    "enacted": iso(start), "versions": [iso(x) for x, _ in versions[1:]], "today": iso(versions[-1][0])},
+            "act": {"id": act["id"], "lean": act["lean"], "title": act["title"], "enacted": iso(start),
+                    "base": base, "base_day": iso(versions[0][0]),
+                    "versions": [iso(x) for x, _ in versions[1:]], "today": iso(versions[-1][0])},
             "sources": dict(sorted(sources.items())),
             "provisions": provs,
         }

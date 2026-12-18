@@ -5,7 +5,7 @@ import Leancharta.Kernel.History
 # Parliament Act 1949
 
 Enacted 1949-12-16. Text as printed on legislation.gov.uk in its version of 1991-02-01,
-with 33 edits across 1 versions.
+with 34 edits across 1 versions.
 UK legislation is Crown copyright, reused under the Open Government Licence v3.0. -/
 
 namespace Charta
@@ -62,8 +62,18 @@ def s2 : Provision where
     ⟨.editorial, "", 19910201, .splice 502 words!" \"" words!"”"⟩]
   today := some words!"(1) This Act may be cited as the Parliament Act 1949.\n(2) This Act and the Parliament Act 1911, shall be construed as one and may be cited together as the Parliament Acts 1911 and 1949, and accordingly subsection (1) of section four of the Parliament Act, 1911 (which specifies the words of enactment to be inserted in a Bill presented to His Majesty under that Act) shall have effect with the substitution of the words “the Parliament Acts, 1911 and 1949” for the words “the Parliament Act, 1911”."
 
+/-- preamble. Preamble -/
+def preamble : Provision where
+  act := "ukpga/Geo6/12-13-14/103"
+  id := "preamble"
+  title := "Preamble"
+  enacted := some words!"Be it enacted by the King's most Excellent Majesty, by and with the advice and consent of the Commons, in this present Parliament assembled, in accordance with the provisions of the Parliament Act, 1911, and by authority of the same, as follows:—"
+  amendments := [
+    ⟨.unexplained, "", 19910201, .omit⟩]
+  today := none
+
 /-- Every provision of the Parliament Act 1949, as it stands or once stood. -/
-def all : List Provision := [s1, s2]
+def all : List Provision := [s1, s2, preamble]
 
 /-- The text as enacted, with every edit applied in order, is the text printed today. -/
 theorem replays : all.all Provision.replays = true := by decide +kernel

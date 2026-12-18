@@ -7,7 +7,7 @@ import Leancharta.Kernel.Quote
 Each entry is a passage an Act or order put into one of these Acts, and the lines of that Act
 or order, as first enacted or made, that hold it. A passage marked as read one place over is the
 same insertion with its first or last word taken from beside it, as the comparison of versions
-may cut it either way. 41 passages shorter than two words or eight letters are not
+may cut it either way. 969 passages shorter than two words or eight letters are not
 checked here. UK legislation is Crown copyright, reused under the Open Government Licence v3.0. -/
 
 namespace Charta.Quotations
@@ -21,6 +21,8 @@ def q1 : Quotation where
   parts := [words!"the National Loans Fund "]
   excerpt := words!"(1) The Treasury shall have an account at the Bank of England, to be called the National Loans Fund."
 
+theorem q1_found : q1.found = true := by decide +kernel
+
 /-- PA1911 section-2, 1949-12-16: Parliament Act 1949, s. 1. Found in section-1 of its enacted text. -/
 def q2 : Quotation where
   into := "PA1911 section-2"
@@ -29,369 +31,3962 @@ def q2 : Quotation where
   parts := [words!"one year has"]
   excerpt := words!"(b) there had been substituted in subsection (1) of the said section two, for the words \" two years have elapsed \" the words \" one year has elapsed \":"
 
-/-- HRA1998 section-1, 2001-11-26: The Transfer of Functions (Miscellaneous) Order 2001, Sch. 2 Pt. I para. 7(a). Found in schedule-2-paragraph-7 of its made text. -/
+theorem q2_found : q2.found = true := by decide +kernel
+
+/-- ECA1972 section-1, 1993-07-23: European Communities (Amendment) Act 1993 (repealed), s. 1(1). Found in section-1 of its enacted text. -/
 def q3 : Quotation where
+  into := "ECA1972 section-1"
+  source := "ukpga/1993/32"
+  via := "s. 1(1)"
+  parts := [words!"and\n(k) Titles II, III and IV of the Treaty on European Union signed at Maastricht on 7th February 1992, together with the other provisions of the Treaty so far as they relate to those Titles, and the Protocols adopted at Maastricht on that date and annexed to the Treaty establishing the European Community with the exception of the Protocol on Social Policy on page 117 of Cm 1934"]
+  excerpt := words!"and\n(k) Titles II, III and IV of the Treaty on European Union signed at Maastricht on 7th February 1992, together with the other provisions of the Treaty so far as they relate to those Titles, and the Protocols adopted at Maastricht on that date and annexed to the Treaty establishing the European Community with the exception of the Protocol on Social Policy on page 117 of Cm 1934"
+
+theorem q3_found : q3.found = true := by decide +kernel
+
+/-- ECA1972 section-1, 1995-01-16: European Communities (Finance) Act 1995 (repealed), s. 1. Found in section-1 of its enacted text. -/
+def q4 : Quotation where
+  into := "ECA1972 section-1"
+  source := "ukpga/1995/1"
+  via := "s. 1"
+  parts := [words!" of the Council"]
+  excerpt := words!"(e) the decisions of the Council of 7th May 1985, 24th June 1988, and 31st October 1994, on the Communities' system of own resources; and"
+
+theorem q4_found : q4.found = true := by decide +kernel
+
+/-- ECA1972 section-1, 1995-01-16: European Communities (Finance) Act 1995 (repealed), s. 1. Found in section-1 of its enacted text. -/
+def q5 : Quotation where
+  into := "ECA1972 section-1"
+  source := "ukpga/1995/1"
+  via := "s. 1"
+  parts := [words!"and 31st October 1994,"]
+  excerpt := words!"(e) the decisions of the Council of 7th May 1985, 24th June 1988, and 31st October 1994, on the Communities' system of own resources; and"
+
+theorem q5_found : q5.found = true := by decide +kernel
+
+/-- ECA1972 section-1, 1998-06-11: European Communities (Amendment) Act 1998 (repealed), s. 1. Found in section-1 of its enacted text. -/
+def q6 : Quotation where
+  into := "ECA1972 section-1"
+  source := "ukpga/1998/21"
+  via := "s. 1"
+  parts := [words!"and\n(o) the following provisions of the Treaty signed at Amsterdam on 2nd October 1997 amending the Treaty on European Union, the Treaties establishing the European Communities and certain related Acts—\n(i) Articles 2 to 9,\n(ii) Article 12, and\n(iii) the other provisions of the Treaty so far as they relate to those Articles,\nand the Protocols adopted on that occasion other than the Protocol on Article J.7 of the Treaty on European Union"]
+  excerpt := words!"and\n(o) the following provisions of the Treaty signed at Amsterdam on 2nd October 1997 amending the Treaty on European Union, the Treaties establishing the European Communities and certain related Acts—\n(i) Articles 2 to 9,\n(ii) Article 12, and\n(iii) the other provisions of the Treaty so far as they relate to those Articles,\nand the Protocols adopted on that occasion other than the Protocol on Article J.7 of the Treaty on European Union"
+
+theorem q6_found : q6.found = true := by decide +kernel
+
+/-- ECA1972 section-1, 2001-12-04: European Communities (Finance) Act 2001(repealed), s. 1. Found in section-1 of its enacted text. -/
+def q7 : Quotation where
+  into := "ECA1972 section-1"
+  source := "ukpga/2001/22"
+  via := "s. 1"
+  parts := [words!" and 29th September 2000"]
+  excerpt := words!"(e) the decisions of the Council of 7th May 1985, 24th June 1988, 31st October 1994 and 29th September 2000, on the Communities' system of own resources; and"
+
+theorem q7_found : q7.found = true := by decide +kernel
+
+/-- ECA1972 section-1, 2002-02-26: European Communities (Amendment) Act 2002 (repealed), s. 1(1) (read one place over). Found in section-1 of its enacted text. -/
+def q8 : Quotation where
+  into := "ECA1972 section-1"
+  source := "ukpga/2002/3"
+  via := "s. 1(1)"
+  parts := [words!"and\n(p) the following provisions of the Treaty signed at Nice on 26th February 2001 amending the Treaty on European Union"]
+  excerpt := words!"and\n(p) the following provisions of the Treaty signed at Nice on 26th February 2001 amending the Treaty on European Union, the Treaties establishing the European Communities and certain related Acts—"
+
+theorem q8_found : q8.found = true := by decide +kernel
+
+/-- ECA1972 section-1, 2002-02-26: European Communities (Amendment) Act 2002 (repealed), s. 1(1). Found in section-1 of its enacted text. -/
+def q9 : Quotation where
+  into := "ECA1972 section-1"
+  source := "ukpga/2002/3"
+  via := "s. 1(1)"
+  parts := [words!", the Treaties establishing the European Communities and certain related Acts—\n(i) Articles 2 to 10, and\n(ii) the other provisions of the Treaty so far as they relate to those Articles,\nand the Protocols adopted on that occasion;"]
+  excerpt := words!"(p) the following provisions of the Treaty signed at Nice on 26th February 2001 amending the Treaty on European Union, the Treaties establishing the European Communities and certain related Acts—\n(i) Articles 2 to 10, and\n(ii) the other provisions of the Treaty so far as they relate to those Articles,\nand the Protocols adopted on that occasion;"
+
+theorem q9_found : q9.found = true := by decide +kernel
+
+/-- ECA1972 section-1, 2003-11-13: European Union (Accessions) Act 2003, s. 1(1). Found in section-1 of its enacted text. -/
+def q10 : Quotation where
+  into := "ECA1972 section-1"
+  source := "ukpga/2003/35"
+  via := "s. 1(1)"
+  parts := [words!" and\n(q) the treaty concerning the accession of the Czech Republic, the Republic of Estonia, the Republic of Cyprus, the Republic of Latvia, the Republic of Lithuania, the Republic of Hungary, the Republic of Malta, the Republic of Poland, the Republic of Slovenia and the Slovak Republic to the European Union, signed at Athens on 16th April 2003;"]
+  excerpt := words!"and\n(q) the treaty concerning the accession of the Czech Republic, the Republic of Estonia, the Republic of Cyprus, the Republic of Latvia, the Republic of Lithuania, the Republic of Hungary, the Republic of Malta, the Republic of Poland, the Republic of Slovenia and the Slovak Republic to the European Union, signed at Athens on 16th April 2003;"
+
+theorem q10_found : q10.found = true := by decide +kernel
+
+/-- ECA1972 section-1, 2006-02-16: European Union (Accessions) Act 2006, s. 1(1). Found in section-1 of its enacted text. -/
+def q11 : Quotation where
+  into := "ECA1972 section-1"
+  source := "ukpga/2006/2"
+  via := "s. 1(1)"
+  parts := [words!" and\n(r) the treaty concerning the accession of the Republic of Bulgaria and Romania to the European Union, signed at Luxembourg on 25th April 2005;"]
+  excerpt := words!"and\n(r) the treaty concerning the accession of the Republic of Bulgaria and Romania to the European Union, signed at Luxembourg on 25th April 2005;"
+
+theorem q11_found : q11.found = true := by decide +kernel
+
+/-- ECA1972 section-1, 2008-02-19: European Communities (Finance) Act 2008, s. 1. Found in section-1 of its enacted text. -/
+def q12 : Quotation where
+  into := "ECA1972 section-1"
+  source := "ukpga/2008/1"
+  via := "s. 1"
+  parts := [words!" and 7th June 2007"]
+  excerpt := words!"(e) the decisions of the Council of 7th May 1985, 24th June 1988, 31st October 1994, 29th September 2000 and 7th June 2007 on the Communities' system of own resources;"
+
+theorem q12_found : q12.found = true := by decide +kernel
+
+/-- ECA1972 section-1, 2008-06-19: European Union (Amendment) Act 2008, s. 2. Found in section-2 of its enacted text. -/
+def q13 : Quotation where
+  into := "ECA1972 section-1"
+  source := "ukpga/2008/7"
+  via := "s. 2"
+  parts := [words!"; and\n(s) the Treaty of Lisbon Amending the Treaty on European Union and the Treaty Establishing the European Community signed at Lisbon on 13th December 2007 (together with its Annex and protocols), excluding any provision that relates to, or in so far as it relates to or could be applied in relation to, the Common Foreign and Security Policy"]
+  excerpt := words!"; and\n(s) the Treaty of Lisbon Amending the Treaty on European Union and the Treaty Establishing the European Community signed at Lisbon on 13th December 2007 (together with its Annex and protocols), excluding any provision that relates to, or in so far as it relates to or could be applied in relation to, the Common Foreign and Security Policy;"
+
+theorem q13_found : q13.found = true := by decide +kernel
+
+/-- ECA1972 section-1, 2009-12-01: European Union (Amendment) Act 2008, s. 3(1). Found in section-3 of its enacted text. -/
+def q14 : Quotation where
+  into := "ECA1972 section-1"
+  source := "ukpga/2008/7"
+  via := "s. 3(1)"
+  parts := [words!" the EU ” means the European Union, being the Union established by the Treaty on European Union signed at Maastricht on 7th February 1992 (as amended by any later Treaty),\n“ "]
+  excerpt := words!"“the EU” means the European Union, being the Union established by the Treaty on European Union signed at Maastricht on 7th February 1992 (as amended by any later Treaty),"
+
+theorem q14_found : q14.found = true := by decide +kernel
+
+/-- ECA1972 section-1, 2009-12-01: European Union (Amendment) Act 2008, Sch. Pt. 1. Found in schedule-part-1-text of its enacted text. -/
+def q15 : Quotation where
+  into := "ECA1972 section-1"
+  source := "ukpga/2008/7"
+  via := "Sch. Pt. 1"
+  parts := [words!"the EU (except in so far as it relates to, or could be applied in relation to,"]
+  excerpt := words!"Section 1(2) | “any other treaty entered into by any of the Communities” | “any other treaty entered into by the EU (except in so far as it relates to, or could be applied in relation to, the Common Foreign and Security Policy)”"
+
+theorem q15_found : q15.found = true := by decide +kernel
+
+/-- ECA1972 section-1, 2009-12-01: European Union (Amendment) Act 2008, Sch. Pt. 1. Found in schedule-part-1-text of its enacted text. -/
+def q16 : Quotation where
+  into := "ECA1972 section-1"
+  source := "ukpga/2008/7"
+  via := "Sch. Pt. 1"
+  parts := [words!"Common Foreign and Security Policy) "]
+  excerpt := words!"Section 1(2) | “any other treaty entered into by any of the Communities” | “any other treaty entered into by the EU (except in so far as it relates to, or could be applied in relation to, the Common Foreign and Security Policy)”"
+
+theorem q16_found : q16.found = true := by decide +kernel
+
+/-- ECA1972 section-1, 2011-07-19: European Union Act 2011, ss. 15(2). Found in section-15 of its enacted text. -/
+def q17 : Quotation where
+  into := "ECA1972 section-1"
+  source := "ukpga/2011/12"
+  via := "ss. 15(2)"
+  parts := [words!" and\n(t) the Protocol amending the Protocol ( No. 36) on transitional provisions annexed to the Treaty on European Union, to the Treaty on the Functioning of the European Union and to the Treaty establishing the European Atomic Energy Community, signed at Brussels on 23 June 2010;"]
+  excerpt := words!"and\n(t) the Protocol amending the Protocol (No. 36) on transitional provisions annexed to the Treaty on European Union, to the Treaty on the Functioning of the European Union and to the Treaty establishing the European Atomic Energy Community, signed at Brussels on 23 June 2010;"
+
+theorem q17_found : q17.found = true := by decide +kernel
+
+/-- ECA1972 section-1, 2013-01-31: European Union (Croatian Accession and Irish Protocol) Act 2013, ss. 3. Found in section-3 of its enacted text. -/
+def q18 : Quotation where
+  into := "ECA1972 section-1"
+  source := "ukpga/2013/5"
+  via := "ss. 3"
+  parts := [words!" and\n(u) the treaty concerning the accession of the Republic of Croatia to the European Union, signed at Brussels on 9 December 2011; and\n(v) the Protocol on the concerns of the Irish people on the Treaty of Lisbon, adopted at Brussels on 16 May 2012;"]
+  excerpt := words!"and—\n(u) the treaty concerning the accession of the Republic of Croatia to the European Union, signed at Brussels on 9 December 2011; and\n(v) the Protocol on the concerns of the Irish people on the Treaty of Lisbon, adopted at Brussels on 16 May 2012;"
+
+theorem q18_found : q18.found = true := by decide +kernel
+
+/-- ECA1972 section-1, 2015-09-21: European Union (Finance) Act 2015, ss. 1(2). Found in section-1 of its enacted text. -/
+def q19 : Quotation where
+  into := "ECA1972 section-1"
+  source := "ukpga/2015/32"
+  via := "ss. 1(2)"
+  parts := [words!" the decision of the Council of 26 May 2014 on the EU 's system of own resources;"]
+  excerpt := words!"the decisions of the Council of 7 May 1985, 24 June 1988, 31 October 1994, 29 September 2000 and 7 June 2007 on the Communities’ system of own resources, and the decision of the Council of 26 May 2014 on the EU’s system of own resources;"
+
+theorem q19_found : q19.found = true := by decide +kernel
+
+/-- ECA1972 section-2, 2007-01-08: Legislative and Regulatory Reform Act 2006, ss. 27(1)(a). Found in section-27 of its enacted text. -/
+def q20 : Quotation where
+  into := "ECA1972 section-2"
+  source := "ukpga/2006/51"
+  via := "ss. 27(1)(a)"
+  parts := [words!"order, rules, "]
+  excerpt := words!"(a) in subsection (2), for “by regulations” substitute “by order, rules, regulations or scheme”;"
+
+theorem q20_found : q20.found = true := by decide +kernel
+
+/-- ECA1972 section-2, 2007-01-08: Legislative and Regulatory Reform Act 2006, ss. 27(1)(a). Found in section-27 of its enacted text. -/
+def q21 : Quotation where
+  into := "ECA1972 section-2"
+  source := "ukpga/2006/51"
+  via := "ss. 27(1)(a)"
+  parts := [words!" or scheme "]
+  excerpt := words!"(a) in subsection (2), for “by regulations” substitute “by order, rules, regulations or scheme”;"
+
+theorem q21_found : q21.found = true := by decide +kernel
+
+/-- ECA1972 section-2, 2007-01-08: Legislative and Regulatory Reform Act 2006, ss. 27(1)(b). Found in section-27 of its enacted text. -/
+def q22 : Quotation where
+  into := "ECA1972 section-2"
+  source := "ukpga/2006/51"
+  via := "ss. 27(1)(b)"
+  parts := [words!"or orders, rules,"]
+  excerpt := words!"(b) in subsection (4), for “and regulations” substitute “or orders, rules, regulations or schemes”."
+
+theorem q22_found : q22.found = true := by decide +kernel
+
+/-- ECA1972 section-2, 2007-01-08: Legislative and Regulatory Reform Act 2006, ss. 27(1)(b). Found in section-27 of its enacted text. -/
+def q23 : Quotation where
+  into := "ECA1972 section-2"
+  source := "ukpga/2006/51"
+  via := "ss. 27(1)(b)"
+  parts := [words!" or schemes "]
+  excerpt := words!"(b) in subsection (4), for “and regulations” substitute “or orders, rules, regulations or schemes”."
+
+theorem q23_found : q23.found = true := by decide +kernel
+
+/-- ECA1972 section-3, 1986-11-07: European Communities (Amendment) Act 1986, s. 2(a). Found in section-2 of its enacted text. -/
+def q24 : Quotation where
+  into := "ECA1972 section-3"
+  source := "ukpga/1986/58"
+  via := "s. 2(a)"
+  parts := [words!" or any court attached thereto"]
+  excerpt := words!"(a) in section 3(1) (which requires certain questions, if not referred to the European Court, to be determined in accordance with the principles laid down by and any relevant decision of the European Court), for \" decision of the European Court) \" there shall be substituted \" decision of the European Court or any court attached thereto) \" ; and"
+
+theorem q24_found : q24.found = true := by decide +kernel
+
+/-- ECA1972 section-3, 1986-11-07: European Communities (Amendment) Act 1986, s. 2(b). Found in section-2 of its enacted text. -/
+def q25 : Quotation where
+  into := "ECA1972 section-3"
+  source := "ukpga/1986/58"
+  via := "s. 2(b)"
+  parts := [words!" or any court attached thereto"]
+  excerpt := words!"(a) in section 3(1) (which requires certain questions, if not referred to the European Court, to be determined in accordance with the principles laid down by and any relevant decision of the European Court), for \" decision of the European Court) \" there shall be substituted \" decision of the European Court or any court attached thereto) \" ; and"
+
+theorem q25_found : q25.found = true := by decide +kernel
+
+/-- ECA1972 section-3, 1986-11-07: European Communities (Amendment) Act 1986, s. 2(b). Found in section-2 of its enacted text. -/
+def q26 : Quotation where
+  into := "ECA1972 section-3"
+  source := "ukpga/1986/58"
+  via := "s. 2(b)"
+  parts := [words!" or any court attached thereto"]
+  excerpt := words!"(a) in section 3(1) (which requires certain questions, if not referred to the European Court, to be determined in accordance with the principles laid down by and any relevant decision of the European Court), for \" decision of the European Court) \" there shall be substituted \" decision of the European Court or any court attached thereto) \" ; and"
+
+theorem q26_found : q26.found = true := by decide +kernel
+
+/-- ECA1972 section-3, 2009-12-01: European Union (Amendment) Act 2008, Sch. Pt. 1. Found in schedule-part-1-text of its enacted text. -/
+def q27 : Quotation where
+  into := "ECA1972 section-3"
+  source := "ukpga/2008/7"
+  via := "Sch. Pt. 1"
+  parts := [words!"European Union"]
+  excerpt := words!"Section 3(2) | “Official Journal of the Communities” | “Official Journal of the European Union”"
+
+theorem q27_found : q27.found = true := by decide +kernel
+
+/-- ECA1972 section-5, 1979-02-22: Customs and Excise Duties (General Reliefs) Act 1979, Sch. 2 para. 3. Found in schedule-2-paragraph-3 of its enacted text. -/
+def q28 : Quotation where
+  into := "ECA1972 section-5"
+  source := "ukpga/1979/3"
+  via := "Sch. 2 para. 3"
+  parts := [words!"Schedule 2 to this Act shall also have effect"]
+  excerpt := words!"(3) Schedule 2 to this Act shall also have effect in connection with the powers to make orders conferred by subsections (1) and (2) above."
+
+theorem q28_found : q28.found = true := by decide +kernel
+
+/-- ECA1972 section-5, 1979-02-22: Customs and Excise Duties (General Reliefs) Act 1979, Sch. 2 para. 3. Found in schedule-2-paragraph-3 of its enacted text. -/
+def q29 : Quotation where
+  into := "ECA1972 section-5"
+  source := "ukpga/1979/3"
+  via := "Sch. 2 para. 3"
+  parts := [words!" the powers to make orders conferred by"]
+  excerpt := words!"(3) Schedule 2 to this Act shall also have effect in connection with the powers to make orders conferred by subsections (1) and (2) above."
+
+theorem q29_found : q29.found = true := by decide +kernel
+
+/-- ECA1972 section-6, 1979-02-22: Customs and Excise Management Act 1979, Sch. 4 para. 12. Found in schedule-4-paragraph-12 of its enacted text. -/
+def q30 : Quotation where
+  into := "ECA1972 section-6"
+  source := "ukpga/1979/2"
+  via := "Sch. 4 para. 12"
+  parts := [words!"relating generally"]
+  excerpt := words!"Section 6(5). | Paragraph (a). | \" (a) the Customs and Excise Management Act 1979 (as for the time being amended by any later Act) and any other statutory provisions for the time being in force relating generally to customs or excise duties an imported goods; and \"."
+
+theorem q30_found : q30.found = true := by decide +kernel
+
+/-- ECA1972 section-6, 1979-02-22: Customs and Excise Management Act 1979, Sch. 4 para. 12. Found in schedule-4-paragraph-12 of its enacted text. -/
+def q31 : Quotation where
+  into := "ECA1972 section-6"
+  source := "ukpga/1979/2"
+  via := "Sch. 4 para. 12"
+  parts := [words!"or excise duties on imported goods"]
+  excerpt := words!"\" to customs generally \". | \" generally to customs or excise duties on imported goods \"."
+
+theorem q31_found : q31.found = true := by decide +kernel
+
+/-- ECA1972 section-6, 1979-02-22: Customs and Excise Duties (General Reliefs) Act 1979, Sch. 2 para. 4. Found in schedule-2-paragraph-4 of its enacted text. -/
+def q32 : Quotation where
+  into := "ECA1972 section-6"
+  source := "ukpga/1979/3"
+  via := "Sch. 2 para. 4"
+  parts := [words!" (including Schedule 1)"]
+  excerpt := words!"(b) sections 1, 3, 4, 5, 6 (including Schedule 1), 7, 8, 9, 12, 13, 15, 17 and 18 of the Customs and Excise Duties (General Reliefs) Act 1979 but so that—"
+
+theorem q32_found : q32.found = true := by decide +kernel
+
+/-- ECA1972 section-6, 1979-02-22: Customs and Excise Duties (General Reliefs) Act 1979, Sch. 2 para. 4. Found in schedule-2-paragraph-4 of its enacted text. -/
+def q33 : Quotation where
+  into := "ECA1972 section-6"
+  source := "ukpga/1979/3"
+  via := "Sch. 2 para. 4"
+  parts := [words!"8, 9, 12, 13, 15, 17"]
+  excerpt := words!"(b) sections 1, 3, 4, 5, 6 (including Schedule 1), 7, 8, 9, 12, 13, 15, 17 and 18 of the Customs and Excise Duties (General Reliefs) Act 1979 but so that—"
+
+theorem q33_found : q33.found = true := by decide +kernel
+
+/-- ECA1972 section-6, 1979-02-22: Customs and Excise Duties (General Reliefs) Act 1979, Sch. 2 para. 4. Found in schedule-2-paragraph-4 of its enacted text. -/
+def q34 : Quotation where
+  into := "ECA1972 section-6"
+  source := "ukpga/1979/3"
+  via := "Sch. 2 para. 4"
+  parts := [words!"Customs and Excise"]
+  excerpt := words!"(b) sections 1, 3, 4, 5, 6 (including Schedule 1), 7, 8, 9, 12, 13, 15, 17 and 18 of the Customs and Excise Duties (General Reliefs) Act 1979 but so that—"
+
+theorem q34_found : q34.found = true := by decide +kernel
+
+/-- ECA1972 section-6, 1979-02-22: Customs and Excise Duties (General Reliefs) Act 1979, Sch. 2 para. 4. Found in schedule-2-paragraph-4 of its enacted text. -/
+def q35 : Quotation where
+  into := "ECA1972 section-6"
+  source := "ukpga/1979/3"
+  via := "Sch. 2 para. 4"
+  parts := [words!"(General Reliefs) "]
+  excerpt := words!"(b) sections 1, 3, 4, 5, 6 (including Schedule 1), 7, 8, 9, 12, 13, 15, 17 and 18 of the Customs and Excise Duties (General Reliefs) Act 1979 but so that—"
+
+theorem q35_found : q35.found = true := by decide +kernel
+
+/-- ECA1972 section-6, 1979-02-22: Customs and Excise Duties (General Reliefs) Act 1979, Sch. 2 para. 4. Found in schedule-2-paragraph-4 of its enacted text. -/
+def q36 : Quotation where
+  into := "ECA1972 section-6"
+  source := "ukpga/1979/3"
+  via := "Sch. 2 para. 4"
+  parts := [words!"—\n(i) any references"]
+  excerpt := words!"(i) any references in sections 1, 3 and 4 to the Secretary of State shall include the Ministers; and"
+
+theorem q36_found : q36.found = true := by decide +kernel
+
+/-- ECA1972 section-6, 1979-02-22: Customs and Excise Duties (General Reliefs) Act 1979, Sch. 2 para. 4. Found in schedule-2-paragraph-4 of its enacted text. -/
+def q37 : Quotation where
+  into := "ECA1972 section-6"
+  source := "ukpga/1979/3"
+  via := "Sch. 2 para. 4"
+  parts := [words!" and\n(ii) the reference in section 15 to an application for an authorisation under regulations made under section 2 of that Act shall be read as a reference to an application for an authorisation under regulations made under section 2(2) of this Act;"]
+  excerpt := words!"(i) any references in sections 1, 3 and 4 to the Secretary of State shall include the Ministers; and\n(ii) the reference in section 15 to an application for an authorisation under regulations made under section 2 of that Act shall be read as a reference to an application for an authorisation under regulations made under section 2(2) of this Act;"
+
+theorem q37_found : q37.found = true := by decide +kernel
+
+/-- ECA1972 section-6, 1979-02-22: Customs and Excise Management Act 1979, Sch. 4 para. 12. Found in schedule-4-paragraph-12 of its enacted text. -/
+def q38 : Quotation where
+  into := "ECA1972 section-6"
+  source := "ukpga/1979/2"
+  via := "Sch. 4 para. 12"
+  parts := [words!"3) and the reference to that subsection in subsection ("]
+  excerpt := words!"From \" section 267 \" to \" customs duties \". | \" section 133 (except subsection (3) and the reference to that subsection in subsection (2)) and section 159 of the Customs and Excise Management Act 1979 shall apply as they apply in relation to a drawback of excise duties \"."
+
+theorem q38_found : q38.found = true := by decide +kernel
+
+/-- ECA1972 section-11, 1986-11-07: European Communities (Amendment) Act 1986, s. 2(b). Found in section-2 of its enacted text. -/
+def q39 : Quotation where
+  into := "ECA1972 section-11"
+  source := "ukpga/1986/58"
+  via := "s. 2(b)"
+  parts := [words!" or any court attached thereto"]
+  excerpt := words!"(a) in section 3(1) (which requires certain questions, if not referred to the European Court, to be determined in accordance with the principles laid down by and any relevant decision of the European Court), for \" decision of the European Court) \" there shall be substituted \" decision of the European Court or any court attached thereto) \" ; and"
+
+theorem q39_found : q39.found = true := by decide +kernel
+
+/-- ECA1972 section-11, 1986-11-07: European Communities (Amendment) Act 1986, s. 2(b). Found in section-2 of its enacted text. -/
+def q40 : Quotation where
+  into := "ECA1972 section-11"
+  source := "ukpga/1986/58"
+  via := "s. 2(b)"
+  parts := [words!" or any court attached thereto"]
+  excerpt := words!"(a) in section 3(1) (which requires certain questions, if not referred to the European Court, to be determined in accordance with the principles laid down by and any relevant decision of the European Court), for \" decision of the European Court) \" there shall be substituted \" decision of the European Court or any court attached thereto) \" ; and"
+
+theorem q40_found : q40.found = true := by decide +kernel
+
+/-- ECA1972 section-11, 1996-04-01: Criminal Procedure (Consequential Provisions) (Scotland) Act 1995, Sch. 4 para. 8. Found in schedule-4-paragraph-8 of its enacted text. -/
+def q41 : Quotation where
+  into := "ECA1972 section-11"
+  source := "ukpga/1995/40"
+  via := "Sch. 4 para. 8"
+  parts := [words!"Criminal Law (Consolidation)"]
+  excerpt := words!"In subsection (1) of section 11 of the European Communities Act 1972 (making a false statement before the European Court) for the words “section 1 of the False Oaths (Scotland) Act 1933” there shall be substituted the words “section 44(1) of the Criminal Law (Consolidation) (Scotland) Act 1995”."
+
+theorem q41_found : q41.found = true := by decide +kernel
+
+/-- ECA1972 section-12, 1979-03-22: Agricultural Statistics Act 1979, Sch. 1 para. 4. Found in schedule-1-paragraph-4 of its enacted text. -/
+def q42 : Quotation where
+  into := "ECA1972 section-12"
+  source := "ukpga/1979/13"
+  via := "Sch. 1 para. 4"
+  parts := [words!"Agricultural Statistics"]
+  excerpt := words!"In section 12 of the European Communities Act 1972 (furnishing of information to Communities) for the words \" 80 of the Agriculture Act 1947 \" there shall be substituted the words \" 3 of the Agricultural Statistics Act 1979 \"."
+
+theorem q42_found : q42.found = true := by decide +kernel
+
+/-- ECA1972 section-12, 1999-07-01: The Scotland Act 1998 (Consequential Modifications) (No.2) Order 1999, Sch. 2 Pt. I para. 52(3). Found in schedule-2-paragraph-52 of its made text. -/
+def q43 : Quotation where
+  into := "ECA1972 section-12"
+  source := "uksi/1999/1820"
+  via := "Sch. 2 Pt. I para. 52(3)"
+  parts := [words!", the Scottish Ministers "]
+  excerpt := words!"(2) The functions mentioned in sub-paragraph (1) above are not transferred to the Scottish Ministers by virtue of section 53 of the Scotland Act 1998."
+
+theorem q43_found : q43.found = true := by decide +kernel
+
+/-- ECA1972 schedule-1-part-2-text, 2002-02-26: European Communities (Amendment) Act 2002 (repealed), s. 2. Found in section-2 of its enacted text. -/
+def q44 : Quotation where
+  into := "ECA1972 schedule-1-part-2-text"
+  source := "ukpga/2002/3"
+  via := "s. 2"
+  parts := [words!" or the Court of First Instance, and any reference to a court attached to the European Court is a reference to a judicial panel attached to the Court of First Instance"]
+  excerpt := words!"In Part 2 of Schedule 1 to the European Communities Act 1972 (c. 68) (definitions relating to Communities), at the end of the definition of “European Court” there shall be added “or the Court of First Instance, and any reference to a court attached to the European Court is a reference to a judicial panel attached to the Court of First Instance”."
+
+theorem q44_found : q44.found = true := by decide +kernel
+
+/-- ECA1972 schedule-2-paragraph-1A, 2007-05-01: The Government of Wales Act 2006 (Consequential Modifications and Transitional Provisions) Order 2007, Sch. 1 para. 1. Found in schedule-1-paragraph-1 of its made text. -/
+def q45 : Quotation where
+  into := "ECA1972 schedule-2-paragraph-1A"
+  source := "uksi/2007/1388"
+  via := "Sch. 1 para. 1"
+  parts := [words!", Measure or Act of the National Assembly for Wales "]
+  excerpt := words!"In paragraph 1A(2) of Schedule 2 to the European Communities Act 1972 (provisions as to subordinate legislation) after “Act of the Scottish Parliament” insert “, Measure or Act of the National Assembly for Wales”."
+
+theorem q45_found : q45.found = true := by decide +kernel
+
+/-- ECA1972 schedule-2-paragraph-2, 2007-01-08: Legislative and Regulatory Reform Act 2006, ss. 27(2)(a). Found in section-27 of its enacted text. -/
+def q46 : Quotation where
+  into := "ECA1972 schedule-2-paragraph-2"
+  source := "ukpga/2006/51"
+  via := "ss. 27(2)(a)"
+  parts := [words!"any order, rules, "]
+  excerpt := words!"(a) in paragraph 2, in sub-paragraphs (1) and (2), for “regulations” substitute “any order, rules, regulations or scheme”;"
+
+theorem q46_found : q46.found = true := by decide +kernel
+
+/-- ECA1972 schedule-2-paragraph-2, 2007-01-08: Legislative and Regulatory Reform Act 2006, ss. 27(2)(a). Found in section-27 of its enacted text. -/
+def q47 : Quotation where
+  into := "ECA1972 schedule-2-paragraph-2"
+  source := "ukpga/2006/51"
+  via := "ss. 27(2)(a)"
+  parts := [words!"or scheme"]
+  excerpt := words!"(a) in subsection (2), for “by regulations” substitute “by order, rules, regulations or scheme”;"
+
+theorem q47_found : q47.found = true := by decide +kernel
+
+/-- ECA1972 schedule-2-paragraph-2, 2007-01-08: Legislative and Regulatory Reform Act 2006, ss. 27(2)(a). Found in section-27 of its enacted text. -/
+def q48 : Quotation where
+  into := "ECA1972 schedule-2-paragraph-2"
+  source := "ukpga/2006/51"
+  via := "ss. 27(2)(a)"
+  parts := [words!"any order, rules, "]
+  excerpt := words!"(a) in paragraph 2, in sub-paragraphs (1) and (2), for “regulations” substitute “any order, rules, regulations or scheme”;"
+
+theorem q48_found : q48.found = true := by decide +kernel
+
+/-- ECA1972 schedule-2-paragraph-2, 2007-01-08: Legislative and Regulatory Reform Act 2006, ss. 27(2)(a). Found in section-27 of its enacted text. -/
+def q49 : Quotation where
+  into := "ECA1972 schedule-2-paragraph-2"
+  source := "ukpga/2006/51"
+  via := "ss. 27(2)(a)"
+  parts := [words!" or scheme"]
+  excerpt := words!"(a) in subsection (2), for “by regulations” substitute “by order, rules, regulations or scheme”;"
+
+theorem q49_found : q49.found = true := by decide +kernel
+
+/-- ECA1972 schedule-2-paragraph-2A, 2007-01-08: Legislative and Regulatory Reform Act 2006, ss. 29. Found in section-29 of its enacted text. -/
+def q50 : Quotation where
+  into := "ECA1972 schedule-2-paragraph-2A"
+  source := "ukpga/2006/51"
+  via := "ss. 29"
+  parts := [words!"(1) This paragraph applies where, pursuant to paragraph 2(2) above, a draft of a statutory instrument containing provision made in exercise of the power conferred by section 2(2) of this Act is laid before Parliament for approval by resolution of each House of Parliament and—\n(a) the instrument also contains provision made in exercise of a power conferred by any other enactment; and\n(b) apart from this paragraph, any of the conditions in sub-paragraph (2) below applies in relation to the instrument so far as containing that provision.\n(2) The conditions referred to in sub-paragraph (1)(b) above are that—\n(a) the instrument, so far as containing the provision referred to in sub-paragraph (1)(a) above, is by virtue of any enactment subject to annulment in pursuance of a resolution of either House of Parliament;\n(b) the instrument so far as containing that provision is by virtue of any enactment required to be laid before Parliament after being made and to be approved by resolution of each House of Parliament in order to come into or remain in force;\n(c) in a case not falling within paragraph (a) or (b) above, the instrument so far as containing that provision is by virtue of any enactment required to be laid before Parliament after being made;\n(d) the instrument or a draft of the instrument so far as containing that provision is not by virtue of any enactment required at any time to be laid before Parliament.\n(3) Where this paragraph applies in relation to the draft of a statutory instrument—\n(a) the instrument, so far as containing the provision referred to in sub-paragraph (1)(a) above, may not be made unless the draft is approved by a resolution of each House of Parliament;\n(b) in a case where the condition in sub-paragraph (2)(a) above is satisfied, the instrument so far as containing that provision is not subject to annulment in pursuance of a resolution of either House of Parliament;\n(c) in a case where the condition in sub-paragraph (2)(b) above is satisfied, the instrument is not required to be laid before Parliament after being made (and accordingly any requirement that the instrument be approved by each House of Parliament in order for it to come into or remain in force does not apply); and\n(d) in a case where the condition in sub-paragraph (2)(c) above is satisfied, the instrument so far as containing that provision is not required to be laid before Parliament after being made.\n(4) In this paragraph, references to an enactment are to an enactment passed or made before or after the coming into force of this paragraph."]
+  excerpt := words!"(1) This paragraph applies where, pursuant to paragraph 2(2) above, a draft of a statutory instrument containing provision made in exercise of the power conferred by section 2(2) of this Act is laid before Parliament for approval by resolution of each House of Parliament and—\n(a) the instrument also contains provision made in exercise of a power conferred by any other enactment; and\n(b) apart from this paragraph, any of the conditions in sub-paragraph (2) below applies in relation to the instrument so far as containing that provision.\n(2) The conditions referred to in sub-paragraph (1)(b) above are that—\n(a) the instrument, so far as containing the provision referred to in sub-paragraph (1)(a) above, is by virtue of any enactment subject to annulment in pursuance of a resolution of either House of Parliament;\n(b) the instrument so far as containing that provision is by virtue of any enactment required to be laid before Parliament after being made and to be approved by resolution of each House of Parliament in order to come into or remain in force;\n(c) in a case not falling within paragraph (a) or (b) above, the instrument so far as containing that provision is by virtue of any enactment required to be laid before Parliament after being made;\n(d) the instrument or a draft of the instrument so far as containing that provision is not by virtue of any enactment required at any time to be laid before Parliament.\n(3) Where this paragraph applies in relation to the draft of a statutory instrument—\n(a) the instrument, so far as containing the provision referred to in sub-paragraph (1)(a) above, may not be made unless the draft is approved by a resolution of each House of Parliament;\n(b) in a case where the condition in sub-paragraph (2)(a) above is satisfied, the instrument so far as containing that provision is not subject to annulment in pursuance of a resolution of either House of Parliament;\n(c) in a case where the condition in sub-paragraph (2)(b) above is satisfied, the instrument is not required to be laid before Parliament after being made (and accordingly any requirement that the instrument be approved by each House of Parliament in order for it to come into or remain in force does not apply); and\n(d) in a case where the condition in sub-paragraph (2)(c) above is satisfied, the instrument so far as containing that provision is not required to be laid before Parliament after being made.\n(4) In this paragraph, references to an enactment are to an enactment passed or made before or after the coming into force of this paragraph."
+
+theorem q50_found : q50.found = true := by decide +kernel
+
+/-- ECA1972 schedule-2-paragraph-2B, 2007-01-08: Legislative and Regulatory Reform Act 2006, ss. 29. Found in section-29 of its enacted text. -/
+def q51 : Quotation where
+  into := "ECA1972 schedule-2-paragraph-2B"
+  source := "ukpga/2006/51"
+  via := "ss. 29"
+  parts := [words!"(1) This paragraph applies where, pursuant to paragraph 2(2) above, a statutory instrument containing provision made in exercise of the power conferred by section 2(2) of this Act is laid before Parliament under section 5 of the Statutory Instruments Act 1946 (instruments subject to annulment) and—\n(a) the instrument also contains provision made in exercise of a power conferred by any other enactment; and\n(b) apart from this paragraph, either of the conditions in sub-paragraph (2) below applies in relation to the instrument so far as containing that provision.\n(2) The conditions referred to in sub-paragraph (1)(b) above are that—\n(a) the instrument so far as containing the provision referred to in sub-paragraph (1)(a) above is by virtue of any enactment required to be laid before Parliament after being made but—\n(i) is not subject to annulment in pursuance of a resolution of either House of Parliament; and\n(ii) is not by virtue of any enactment required to be approved by resolution of each House of Parliament in order to come into or remain in force;\n(b) the instrument or a draft of the instrument so far as containing that provision is not by virtue of any enactment required at any time to be laid before Parliament.\n(3) Where this paragraph applies in relation to a statutory instrument, the instrument, so far as containing the provision referred to in sub-paragraph (1)(a) above, is subject to annulment in pursuance of a resolution of either House of Parliament.\n(4) In this paragraph, references to an enactment are to an enactment passed or made before or after the coming into force of this paragraph."]
+  excerpt := words!"(1) This paragraph applies where, pursuant to paragraph 2(2) above, a statutory instrument containing provision made in exercise of the power conferred by section 2(2) of this Act is laid before Parliament under section 5 of the Statutory Instruments Act 1946 (instruments subject to annulment) and—\n(a) the instrument also contains provision made in exercise of a power conferred by any other enactment; and\n(b) apart from this paragraph, either of the conditions in sub-paragraph (2) below applies in relation to the instrument so far as containing that provision.\n(2) The conditions referred to in sub-paragraph (1)(b) above are that—\n(a) the instrument so far as containing the provision referred to in sub-paragraph (1)(a) above is by virtue of any enactment required to be laid before Parliament after being made but—\n(i) is not subject to annulment in pursuance of a resolution of either House of Parliament; and\n(ii) is not by virtue of any enactment required to be approved by resolution of each House of Parliament in order to come into or remain in force;\n(b) the instrument or a draft of the instrument so far as containing that provision is not by virtue of any enactment required at any time to be laid before Parliament.\n(3) Where this paragraph applies in relation to a statutory instrument, the instrument, so far as containing the provision referred to in sub-paragraph (1)(a) above, is subject to annulment in pursuance of a resolution of either House of Parliament.\n(4) In this paragraph, references to an enactment are to an enactment passed or made before or after the coming into force of this paragraph."
+
+theorem q51_found : q51.found = true := by decide +kernel
+
+/-- ECA1972 schedule-2-paragraph-2C, 2007-01-08: Legislative and Regulatory Reform Act 2006, ss. 29. Found in section-29 of its enacted text. -/
+def q52 : Quotation where
+  into := "ECA1972 schedule-2-paragraph-2C"
+  source := "ukpga/2006/51"
+  via := "ss. 29"
+  parts := [words!"Paragraphs 2A and 2B above apply to a Scottish statutory instrument containing provision made in the exercise of the power conferred by section 2(2) of this Act (and a draft of any such instrument) as they apply to any other statutory instrument containing such provision (or, as the case may be, any draft of such an instrument), but subject to the following modifications—\n(a) references to Parliament and to each or either House of Parliament are to be read as references to the Scottish Parliament;\n(b) references to an enactment include an enactment comprised in, or in an instrument made under, an Act of the Scottish Parliament; and\n(c) the reference in paragraph 2B(1) to section 5 of the Statutory Instruments Act 1946 is to be read as a reference to article 11 of the Scotland Act 1998 (Transitory and Transitional Provisions) (Statutory Instruments) Order 1999 (S.I. 1999/1096)."]
+  excerpt := words!"2C Paragraphs 2A and 2B above apply to a Scottish statutory instrument containing provision made in the exercise of the power conferred by section 2(2) of this Act (and a draft of any such instrument) as they apply to any other statutory instrument containing such provision (or, as the case may be, any draft of such an instrument), but subject to the following modifications—\n(a) references to Parliament and to each or either House of Parliament are to be read as references to the Scottish Parliament;\n(b) references to an enactment include an enactment comprised in, or in an instrument made under, an Act of the Scottish Parliament; and\n(c) the reference in paragraph 2B(1) to section 5 of the Statutory Instruments Act 1946 is to be read as a reference to article 11 of the Scotland Act 1998 (Transitory and Transitional Provisions) (Statutory Instruments) Order 1999 (S.I. 1999/1096)."
+
+theorem q52_found : q52.found = true := by decide +kernel
+
+/-- ECA1972 schedule-2-paragraph-2C, 2011-11-11: The Interpretation and Legislative Reform (Scotland) Act 2010 (Consequential, Savings and Transitional Provisions) Order 2011, 11. Found in article-11 of its made text. -/
+def q53 : Quotation where
+  into := "ECA1972 schedule-2-paragraph-2C"
+  source := "ssi/2011/396"
+  via := "11"
+  parts := [words!"section 28"]
+  excerpt := words!"In paragraph 2C(c) of Schedule 2 to the European Communities Act 1972, for “article 11 of the Scotland Act 1998 (Transitory and Transitional Provisions) (Statutory Instruments) Order 1999 (S.I. 1999/1096)” substitute “section 28 of the Interpretation and Legislative Reform (Scotland) Act 2010 (asp 10)”."
+
+theorem q53_found : q53.found = true := by decide +kernel
+
+/-- ECA1972 schedule-2-paragraph-2C, 2011-11-11: The Interpretation and Legislative Reform (Scotland) Act 2010 (Consequential, Savings and Transitional Provisions) Order 2011, 11. Found in article-11 of its made text. -/
+def q54 : Quotation where
+  into := "ECA1972 schedule-2-paragraph-2C"
+  source := "ssi/2011/396"
+  via := "11"
+  parts := [words!"Interpretation and Legislative Reform ("]
+  excerpt := words!"In paragraph 2C(c) of Schedule 2 to the European Communities Act 1972, for “article 11 of the Scotland Act 1998 (Transitory and Transitional Provisions) (Statutory Instruments) Order 1999 (S.I. 1999/1096)” substitute “section 28 of the Interpretation and Legislative Reform (Scotland) Act 2010 (asp 10)”."
+
+theorem q54_found : q54.found = true := by decide +kernel
+
+/-- ECA1972 schedule-2-paragraph-3, 2007-01-08: Legislative and Regulatory Reform Act 2006, ss. 27(2)(b). Found in section-27 of its enacted text. -/
+def q55 : Quotation where
+  into := "ECA1972 schedule-2-paragraph-3"
+  source := "ukpga/2006/51"
+  via := "ss. 27(2)(b)"
+  parts := [words!"order, rules, "]
+  excerpt := words!"(a) in subsection (2), for “by regulations” substitute “by order, rules, regulations or scheme”;"
+
+theorem q55_found : q55.found = true := by decide +kernel
+
+/-- ECA1972 schedule-2-paragraph-3, 2007-01-08: Legislative and Regulatory Reform Act 2006, ss. 27(2)(b). Found in section-27 of its enacted text. -/
+def q56 : Quotation where
+  into := "ECA1972 schedule-2-paragraph-3"
+  source := "ukpga/2006/51"
+  via := "ss. 27(2)(b)"
+  parts := [words!" or scheme "]
+  excerpt := words!"(a) in subsection (2), for “by regulations” substitute “by order, rules, regulations or scheme”;"
+
+theorem q56_found : q56.found = true := by decide +kernel
+
+/-- ECA1972 schedule-2-paragraph-3, 2007-01-08: Legislative and Regulatory Reform Act 2006, ss. 27(2)(b). Found in section-27 of its enacted text. -/
+def q57 : Quotation where
+  into := "ECA1972 schedule-2-paragraph-3"
+  source := "ukpga/2006/51"
+  via := "ss. 27(2)(b)"
+  parts := [words!"order, rules, "]
+  excerpt := words!"(a) in subsection (2), for “by regulations” substitute “by order, rules, regulations or scheme”;"
+
+theorem q57_found : q57.found = true := by decide +kernel
+
+/-- ECA1972 schedule-2-paragraph-3, 2007-01-08: Legislative and Regulatory Reform Act 2006, ss. 27(2)(b). Found in section-27 of its enacted text. -/
+def q58 : Quotation where
+  into := "ECA1972 schedule-2-paragraph-3"
+  source := "ukpga/2006/51"
+  via := "ss. 27(2)(b)"
+  parts := [words!" or scheme"]
+  excerpt := words!"(a) in subsection (2), for “by regulations” substitute “by order, rules, regulations or scheme”;"
+
+theorem q58_found : q58.found = true := by decide +kernel
+
+/-- ECA1972 schedule-2-paragraph-3, 2007-01-08: Legislative and Regulatory Reform Act 2006, ss. 27(2)(b). Found in section-27 of its enacted text. -/
+def q59 : Quotation where
+  into := "ECA1972 schedule-2-paragraph-3"
+  source := "ukpga/2006/51"
+  via := "ss. 27(2)(b)"
+  parts := [words!"order, rules, "]
+  excerpt := words!"(a) in subsection (2), for “by regulations” substitute “by order, rules, regulations or scheme”;"
+
+theorem q59_found : q59.found = true := by decide +kernel
+
+/-- ECA1972 schedule-2-paragraph-3, 2007-01-08: Legislative and Regulatory Reform Act 2006, ss. 27(2)(b). Found in section-27 of its enacted text. -/
+def q60 : Quotation where
+  into := "ECA1972 schedule-2-paragraph-3"
+  source := "ukpga/2006/51"
+  via := "ss. 27(2)(b)"
+  parts := [words!" or scheme"]
+  excerpt := words!"(a) in subsection (2), for “by regulations” substitute “by order, rules, regulations or scheme”;"
+
+theorem q60_found : q60.found = true := by decide +kernel
+
+/-- HRA1998 section-1, 2001-11-26: The Transfer of Functions (Miscellaneous) Order 2001, Sch. 2 Pt. I para. 7(a). Found in schedule-2-paragraph-7 of its made text. -/
+def q61 : Quotation where
   into := "HRA1998 section-1"
   source := "uksi/2001/3500"
   via := "Sch. 2 Pt. I para. 7(a)"
   parts := [words!"Lord Chancellor"]
   excerpt := words!"In the following provisions of the Human Rights Act 1998 for the words “Secretary of State” there shall be substituted the words “Lord Chancellor”—"
 
+theorem q61_found : q61.found = true := by decide +kernel
+
 /-- HRA1998 section-1, 2003-08-19: The Secretary of State for Constitutional Affairs Order 2003, Sch. 2 para. 10(1). Found in schedule-2-paragraph-10 of its made text. -/
-def q4 : Quotation where
+def q62 : Quotation where
   into := "HRA1998 section-1"
   source := "uksi/2003/1887"
   via := "Sch. 2 para. 10(1)"
   parts := [words!"Secretary of State"]
   excerpt := words!"(1) In sections 1 and 14 to 16 of the Human Rights Act 1998, for “Lord Chancellor” in each place substitute “Secretary of State”."
 
+theorem q62_found : q62.found = true := by decide +kernel
+
 /-- HRA1998 section-2, 2006-01-12: The Transfer of Functions (Lord Chancellor and Secretary of State) Order 2005, Sch. para. 3 (read one place over). Found in schedule-paragraph-3 of its made text. -/
-def q5 : Quotation where
+def q63 : Quotation where
   into := "HRA1998 section-2"
   source := "uksi/2005/3429"
   via := "Sch. para. 3"
   parts := [words!"the Lord Chancellor or "]
   excerpt := words!"In sections 2(3)(a), 7(9)(a), and 20(2) and (4) of the Human Rights Act 1998 (rules), before “the Secretary of State” insert “the Lord Chancellor or”."
 
+theorem q63_found : q63.found = true := by decide +kernel
+
 /-- HRA1998 section-4, 2007-10-01: Mental Capacity Act 2005, Sch. 6 para. 43. Found in schedule-6-paragraph-43 of its enacted text. -/
-def q6 : Quotation where
+def q64 : Quotation where
   into := "HRA1998 section-4"
   source := "ukpga/2005/9"
   via := "Sch. 6 para. 43"
   parts := [words!".\n(f) the Court of Protection, in any matter being dealt with by the President of the Family Division, the Vice-Chancellor or a puisne judge of the High Court"]
   excerpt := words!"(f) the Court of Protection, in any matter being dealt with by the President of the Family Division, the Vice-Chancellor or a puisne judge of the High Court."
 
+theorem q64_found : q64.found = true := by decide +kernel
+
 /-- HRA1998 section-4, 2009-10-01: Constitutional Reform Act 2005, Sch. 9 para. 66(2). Found in schedule-9-paragraph-66 of its enacted text. -/
-def q7 : Quotation where
+def q65 : Quotation where
   into := "HRA1998 section-4"
   source := "ukpga/2005/4"
   via := "Sch. 9 para. 66(2)"
   parts := [words!"Supreme Court"]
   excerpt := words!"(a) the Supreme Court;"
 
+theorem q65_found : q65.found = true := by decide +kernel
+
 /-- HRA1998 section-4, 2013-10-01: Crime and Courts Act 2013, Sch. 14 para. 5(5). Found in schedule-14-paragraph-5 of its enacted text. -/
-def q8 : Quotation where
+def q66 : Quotation where
   into := "HRA1998 section-4"
   source := "ukpga/2013/22"
   via := "Sch. 14 para. 5(5)"
   parts := [words!" of the High Court"]
   excerpt := words!"(r) a deputy judge of the High Court,"
 
+theorem q66_found : q66.found = true := by decide +kernel
+
 /-- HRA1998 section-4, 2026-10-01: The Senior Courts (Transfer, Amendment and Consequential Provision) Order 2026, Sch. 1 para. 19. Found in schedule-1-paragraph-19 of its made text. -/
-def q9 : Quotation where
+def q67 : Quotation where
   into := "HRA1998 section-4"
   source := "uksi/2026/723"
   via := "Sch. 1 para. 19"
   parts := [words!"Business and Property Division"]
   excerpt := words!"In section 4 of the Human Rights Act 1998 (declaration of incompatibility), in subsection (5)(f), for “Chancellor of the High Court” substitute “President of the Business and Property Division”."
 
+theorem q67_found : q67.found = true := by decide +kernel
+
 /-- HRA1998 section-5, 2009-10-01: Constitutional Reform Act 2005, Sch. 9 para. 66(3). Found in schedule-9-paragraph-66 of its enacted text. -/
-def q10 : Quotation where
+def q68 : Quotation where
   into := "HRA1998 section-5"
   source := "ukpga/2005/4"
   via := "Sch. 9 para. 66(3)"
   parts := [words!"Supreme Court"]
   excerpt := words!"(a) the Supreme Court;"
 
+theorem q68_found : q68.found = true := by decide +kernel
+
 /-- HRA1998 section-5, 2009-10-01: Constitutional Reform Act 2005, Sch. 9 para. 66(3). Found in schedule-9-paragraph-66 of its enacted text. -/
-def q11 : Quotation where
+def q69 : Quotation where
   into := "HRA1998 section-5"
   source := "ukpga/2005/4"
   via := "Sch. 9 para. 66(3)"
   parts := [words!"Supreme Court"]
   excerpt := words!"(a) the Supreme Court;"
+
+theorem q69_found : q69.found = true := by decide +kernel
 
 /-- HRA1998 section-7, 2006-01-12: The Transfer of Functions (Lord Chancellor and Secretary of State) Order 2005, Sch. para. 3 (read one place over). Found in schedule-paragraph-3 of its made text. -/
-def q12 : Quotation where
+def q70 : Quotation where
   into := "HRA1998 section-7"
   source := "uksi/2005/3429"
   via := "Sch. para. 3"
   parts := [words!"the Lord Chancellor or "]
   excerpt := words!"In sections 2(3)(a), 7(9)(a), and 20(2) and (4) of the Human Rights Act 1998 (rules), before “the Secretary of State” insert “the Lord Chancellor or”."
 
+theorem q70_found : q70.found = true := by decide +kernel
+
 /-- HRA1998 section-7A, 2021-06-30: Overseas Operations (Service Personnel and Veterans) Act 2021, ss. 11(2). Found in section-11 of its enacted text. -/
-def q13 : Quotation where
+def q71 : Quotation where
   into := "HRA1998 section-7A"
   source := "ukpga/2021/23"
   via := "ss. 11(2)"
   parts := [words!"(1) A court or tribunal exercising its discretion under section 7(5)(b) in respect of overseas armed forces proceedings must do so—\n(a) in accordance with subsection (2), and\n(b) subject to the rule in subsection (4).\n(2) The court or tribunal must have particular regard to—\n(a) the effect of the delay in bringing proceedings on the cogency of evidence adduced or likely to be adduced by the parties, with particular reference to—\n(i) the likely impact of the operational context on the ability of individuals who are (or, at the time of the events to which the proceedings relate, were) members of Her Majesty's forces to remember relevant events or actions fully or accurately, and\n(ii) the extent of dependence on the memories of such individuals, taking into account the effect of the operational context on the ability of such individuals to record, or to retain records of, relevant events or actions;\n(b) the likely impact of the proceedings on the mental health of any witness or potential witness who is (or, at the time of the events to which the proceedings relate, was) a member of Her Majesty's forces.\n(3) In subsection (2) references to “the operational context” are to the fact that the events to which the proceedings relate took place in the context of overseas operations, and include references to the exceptional demands and stresses to which members of Her Majesty's forces are subject.\n(4) The rule referred to in subsection (1)(b) is that overseas armed forces proceedings must be brought before the later of—\n(a) the end of the period of 6 years beginning with the date on which the act complained of took place;\n(b) the end of the period of 12 months beginning with the date of knowledge.\n(5) In subsection (4), the “date of knowledge” means the date on which the person bringing the proceedings first knew, or first ought to have known, both—\n(a) of the act complained of, and\n(b) that it was an act of the Ministry of Defence or the Secretary of State for Defence.\n(6) “Overseas armed forces proceedings” means proceedings—\n(a) against the Ministry of Defence or the Secretary of State for Defence, and\n(b) in connection with overseas operations.\n(7) “Overseas operations” means any operations outside the British Islands, including peacekeeping operations and operations for dealing with terrorism, civil unrest or serious public disorder, in the course of which members of Her Majesty's forces come under attack or face the threat of attack or violent resistance.\n(8) In this section the reference to the British Islands includes the territorial sea adjacent to the United Kingdom and the territorial sea adjacent to any of the Channel Islands or the Isle of Man.\n(9) In this section “Her Majesty's forces” has the same meaning as in the Armed Forces Act 2006 (see section 374 of that Act)."]
   excerpt := words!"(1) A court or tribunal exercising its discretion under section 7(5)(b) in respect of overseas armed forces proceedings must do so—\n(a) in accordance with subsection (2), and\n(b) subject to the rule in subsection (4).\n(2) The court or tribunal must have particular regard to—\n(a) the effect of the delay in bringing proceedings on the cogency of evidence adduced or likely to be adduced by the parties, with particular reference to—\n(i) the likely impact of the operational context on the ability of individuals who are (or, at the time of the events to which the proceedings relate, were) members of Her Majesty’s forces to remember relevant events or actions fully or accurately, and\n(ii) the extent of dependence on the memories of such individuals, taking into account the effect of the operational context on the ability of such individuals to record, or to retain records of, relevant events or actions;\n(b) the likely impact of the proceedings on the mental health of any witness or potential witness who is (or, at the time of the events to which the proceedings relate, was) a member of Her Majesty’s forces.\n(3) In subsection (2) references to “the operational context” are to the fact that the events to which the proceedings relate took place in the context of overseas operations, and include references to the exceptional demands and stresses to which members of Her Majesty’s forces are subject.\n(4) The rule referred to in subsection (1)(b) is that overseas armed forces proceedings must be brought before the later of—\n(a) the end of the period of 6 years beginning with the date on which the act complained of took place;\n(b) the end of the period of 12 months beginning with the date of knowledge.\n(5) In subsection (4), the “date of knowledge” means the date on which the person bringing the proceedings first knew, or first ought to have known, both—\n(a) of the act complained of, and\n(b) that it was an act of the Ministry of Defence or the Secretary of State for Defence.\n(6) “Overseas armed forces proceedings” means proceedings—\n(a) against the Ministry of Defence or the Secretary of State for Defence, and\n(b) in connection with overseas operations.\n(7) “Overseas operations” means any operations outside the British Islands, including peacekeeping operations and operations for dealing with terrorism, civil unrest or serious public disorder, in the course of which members of Her Majesty’s forces come under attack or face the threat of attack or violent resistance.\n(8) In this section the reference to the British Islands includes the territorial sea adjacent to the United Kingdom and the territorial sea adjacent to any of the Channel Islands or the Isle of Man.\n(9) In this section “Her Majesty’s forces” has the same meaning as in the Armed Forces Act 2006 (see section 374 of that Act)."
 
+theorem q71_found : q71.found = true := by decide +kernel
+
 /-- HRA1998 section-9, 2005-04-01: Justice (Northern Ireland) Act 2002, Sch. 4 para. 39. Found in schedule-4-paragraph-39 of its enacted text. -/
-def q14 : Quotation where
+def q72 : Quotation where
   into := "HRA1998 section-9"
   source := "ukpga/2002/26"
   via := "Sch. 4 para. 39"
   parts := [words!"(or, in Northern Ireland, a lay magistrate) "]
   excerpt := words!"In section 9(5) of the Human Rights Act 1998 (c. 42) (judicial acts), in the definition of “judge”, after “a justice of the peace” insert “(or, in Northern Ireland, a lay magistrate)”."
 
+theorem q72_found : q72.found = true := by decide +kernel
+
 /-- HRA1998 section-9, 2020-10-21: The Human Rights Act 1998 (Remedial) Order 2020, 2(1). Found in article-2 of its made text. -/
-def q15 : Quotation where
+def q73 : Quotation where
   into := "HRA1998 section-9"
   source := "uksi/2020/1160"
   via := "2(1)"
   parts := [words!", or\n(b) to compensate a person for a judicial act that is incompatible with Article 6 of the Convention in circumstances where the person is detained and, but for the incompatibility, the person would not have been detained or would not have been detained for so long"]
   excerpt := words!"(a) to compensate a person to the extent required by Article 5(5) of the Convention, or\n(b) to compensate a person for a judicial act that is incompatible with Article 6 of the Convention in circumstances where the person is detained and, but for the incompatibility, the person would not have been detained or would not have been detained for so long."
 
+theorem q73_found : q73.found = true := by decide +kernel
+
 /-- HRA1998 section-9, 2026-11-16: The Human Rights Act 1998 (Remedial) Order 2026, 2(1)(b). Found in article-2 of its made text. -/
-def q16 : Quotation where
+def q74 : Quotation where
   into := "HRA1998 section-9"
   source := "uksi/2026/1205"
   via := "2(1)(b)"
   parts := [words!" , or\n(c) to compensate a person for a judicial act that is incompatible with Article 8 of the Convention on the ground that the act was done in such a procedurally defective way as to amount to a breach of the requirements of procedural fairness under that Article"]
   excerpt := words!", or\n(c) to compensate a person for a judicial act that is incompatible with Article 8 of the Convention on the ground that the act was done in such a procedurally defective way as to amount to a breach of the requirements of procedural fairness under that Article."
 
+theorem q74_found : q74.found = true := by decide +kernel
+
 /-- HRA1998 section-14, 2001-11-26: The Transfer of Functions (Miscellaneous) Order 2001, Sch. 2 Pt. I para. 7(b). Found in schedule-2-paragraph-7 of its made text. -/
-def q17 : Quotation where
+def q75 : Quotation where
   into := "HRA1998 section-14"
   source := "uksi/2001/3500"
   via := "Sch. 2 Pt. I para. 7(b)"
   parts := [words!"Lord Chancellor"]
   excerpt := words!"In the following provisions of the Human Rights Act 1998 for the words “Secretary of State” there shall be substituted the words “Lord Chancellor”—"
 
+theorem q75_found : q75.found = true := by decide +kernel
+
 /-- HRA1998 section-14, 2001-11-26: The Transfer of Functions (Miscellaneous) Order 2001, Sch. 2 Pt. I para. 7(b). Found in schedule-2-paragraph-7 of its made text. -/
-def q18 : Quotation where
+def q76 : Quotation where
   into := "HRA1998 section-14"
   source := "uksi/2001/3500"
   via := "Sch. 2 Pt. I para. 7(b)"
   parts := [words!"Lord Chancellor"]
   excerpt := words!"In the following provisions of the Human Rights Act 1998 for the words “Secretary of State” there shall be substituted the words “Lord Chancellor”—"
 
+theorem q76_found : q76.found = true := by decide +kernel
+
 /-- HRA1998 section-14, 2001-11-26: The Transfer of Functions (Miscellaneous) Order 2001, Sch. 2 Pt. I para. 7(b). Found in schedule-2-paragraph-7 of its made text. -/
-def q19 : Quotation where
+def q77 : Quotation where
   into := "HRA1998 section-14"
   source := "uksi/2001/3500"
   via := "Sch. 2 Pt. I para. 7(b)"
   parts := [words!"Lord Chancellor"]
   excerpt := words!"In the following provisions of the Human Rights Act 1998 for the words “Secretary of State” there shall be substituted the words “Lord Chancellor”—"
 
+theorem q77_found : q77.found = true := by decide +kernel
+
 /-- HRA1998 section-14, 2003-08-19: The Secretary of State for Constitutional Affairs Order 2003, Sch. 2 para. 10(1). Found in schedule-2-paragraph-10 of its made text. -/
-def q20 : Quotation where
+def q78 : Quotation where
   into := "HRA1998 section-14"
   source := "uksi/2003/1887"
   via := "Sch. 2 para. 10(1)"
   parts := [words!"Secretary of State"]
   excerpt := words!"(1) In sections 1 and 14 to 16 of the Human Rights Act 1998, for “Lord Chancellor” in each place substitute “Secretary of State”."
 
+theorem q78_found : q78.found = true := by decide +kernel
+
 /-- HRA1998 section-14, 2003-08-19: The Secretary of State for Constitutional Affairs Order 2003, Sch. 2 para. 10(1). Found in schedule-2-paragraph-10 of its made text. -/
-def q21 : Quotation where
+def q79 : Quotation where
   into := "HRA1998 section-14"
   source := "uksi/2003/1887"
   via := "Sch. 2 para. 10(1)"
   parts := [words!"Secretary of State"]
   excerpt := words!"(1) In sections 1 and 14 to 16 of the Human Rights Act 1998, for “Lord Chancellor” in each place substitute “Secretary of State”."
 
+theorem q79_found : q79.found = true := by decide +kernel
+
 /-- HRA1998 section-14, 2003-08-19: The Secretary of State for Constitutional Affairs Order 2003, Sch. 2 para. 10(1). Found in schedule-2-paragraph-10 of its made text. -/
-def q22 : Quotation where
+def q80 : Quotation where
   into := "HRA1998 section-14"
   source := "uksi/2003/1887"
   via := "Sch. 2 para. 10(1)"
   parts := [words!"Secretary of State"]
   excerpt := words!"(1) In sections 1 and 14 to 16 of the Human Rights Act 1998, for “Lord Chancellor” in each place substitute “Secretary of State”."
 
+theorem q80_found : q80.found = true := by decide +kernel
+
 /-- HRA1998 section-15, 2001-11-26: The Transfer of Functions (Miscellaneous) Order 2001, Sch. 2 Pt. I para. 7(c). Found in schedule-2-paragraph-7 of its made text. -/
-def q23 : Quotation where
+def q81 : Quotation where
   into := "HRA1998 section-15"
   source := "uksi/2001/3500"
   via := "Sch. 2 Pt. I para. 7(c)"
   parts := [words!"Lord Chancellor"]
   excerpt := words!"In the following provisions of the Human Rights Act 1998 for the words “Secretary of State” there shall be substituted the words “Lord Chancellor”—"
 
+theorem q81_found : q81.found = true := by decide +kernel
+
 /-- HRA1998 section-15, 2001-11-26: The Transfer of Functions (Miscellaneous) Order 2001, Sch. 2 Pt. I para. 7(c). Found in schedule-2-paragraph-7 of its made text. -/
-def q24 : Quotation where
+def q82 : Quotation where
   into := "HRA1998 section-15"
   source := "uksi/2001/3500"
   via := "Sch. 2 Pt. I para. 7(c)"
   parts := [words!"Lord Chancellor"]
   excerpt := words!"In the following provisions of the Human Rights Act 1998 for the words “Secretary of State” there shall be substituted the words “Lord Chancellor”—"
 
+theorem q82_found : q82.found = true := by decide +kernel
+
 /-- HRA1998 section-15, 2001-11-26: The Transfer of Functions (Miscellaneous) Order 2001, Sch. 2 Pt. I para. 7(c). Found in schedule-2-paragraph-7 of its made text. -/
-def q25 : Quotation where
+def q83 : Quotation where
   into := "HRA1998 section-15"
   source := "uksi/2001/3500"
   via := "Sch. 2 Pt. I para. 7(c)"
   parts := [words!"Lord Chancellor"]
   excerpt := words!"In the following provisions of the Human Rights Act 1998 for the words “Secretary of State” there shall be substituted the words “Lord Chancellor”—"
+
+theorem q83_found : q83.found = true := by decide +kernel
 
 /-- HRA1998 section-15, 2003-08-19: The Secretary of State for Constitutional Affairs Order 2003, Sch. 2 para. 10(1). Found in schedule-2-paragraph-10 of its made text. -/
-def q26 : Quotation where
+def q84 : Quotation where
   into := "HRA1998 section-15"
   source := "uksi/2003/1887"
   via := "Sch. 2 para. 10(1)"
   parts := [words!"Secretary of State "]
   excerpt := words!"(1) In sections 1 and 14 to 16 of the Human Rights Act 1998, for “Lord Chancellor” in each place substitute “Secretary of State”."
 
+theorem q84_found : q84.found = true := by decide +kernel
+
 /-- HRA1998 section-15, 2003-08-19: The Secretary of State for Constitutional Affairs Order 2003, Sch. 2 para. 10(1). Found in schedule-2-paragraph-10 of its made text. -/
-def q27 : Quotation where
+def q85 : Quotation where
   into := "HRA1998 section-15"
   source := "uksi/2003/1887"
   via := "Sch. 2 para. 10(1)"
   parts := [words!"Secretary of State"]
   excerpt := words!"(1) In sections 1 and 14 to 16 of the Human Rights Act 1998, for “Lord Chancellor” in each place substitute “Secretary of State”."
 
+theorem q85_found : q85.found = true := by decide +kernel
+
 /-- HRA1998 section-15, 2003-08-19: The Secretary of State for Constitutional Affairs Order 2003, Sch. 2 para. 10(1). Found in schedule-2-paragraph-10 of its made text. -/
-def q28 : Quotation where
+def q86 : Quotation where
   into := "HRA1998 section-15"
   source := "uksi/2003/1887"
   via := "Sch. 2 para. 10(1)"
   parts := [words!"Secretary of State"]
   excerpt := words!"(1) In sections 1 and 14 to 16 of the Human Rights Act 1998, for “Lord Chancellor” in each place substitute “Secretary of State”."
 
+theorem q86_found : q86.found = true := by decide +kernel
+
 /-- HRA1998 section-16, 2001-11-26: The Transfer of Functions (Miscellaneous) Order 2001, Sch. 2 Pt. I para. 7(d). Found in schedule-2-paragraph-7 of its made text. -/
-def q29 : Quotation where
+def q87 : Quotation where
   into := "HRA1998 section-16"
   source := "uksi/2001/3500"
   via := "Sch. 2 Pt. I para. 7(d)"
   parts := [words!"Lord Chancellor"]
   excerpt := words!"In the following provisions of the Human Rights Act 1998 for the words “Secretary of State” there shall be substituted the words “Lord Chancellor”—"
 
+theorem q87_found : q87.found = true := by decide +kernel
+
 /-- HRA1998 section-16, 2001-11-26: The Transfer of Functions (Miscellaneous) Order 2001, Sch. 2 Pt. I para. 7(d). Found in schedule-2-paragraph-7 of its made text. -/
-def q30 : Quotation where
+def q88 : Quotation where
   into := "HRA1998 section-16"
   source := "uksi/2001/3500"
   via := "Sch. 2 Pt. I para. 7(d)"
   parts := [words!"Lord Chancellor"]
   excerpt := words!"In the following provisions of the Human Rights Act 1998 for the words “Secretary of State” there shall be substituted the words “Lord Chancellor”—"
 
+theorem q88_found : q88.found = true := by decide +kernel
+
 /-- HRA1998 section-16, 2003-08-19: The Secretary of State for Constitutional Affairs Order 2003, Sch. 2 para. 10(1). Found in schedule-2-paragraph-10 of its made text. -/
-def q31 : Quotation where
+def q89 : Quotation where
   into := "HRA1998 section-16"
   source := "uksi/2003/1887"
   via := "Sch. 2 para. 10(1)"
   parts := [words!"Secretary of State"]
   excerpt := words!"(1) In sections 1 and 14 to 16 of the Human Rights Act 1998, for “Lord Chancellor” in each place substitute “Secretary of State”."
 
+theorem q89_found : q89.found = true := by decide +kernel
+
 /-- HRA1998 section-16, 2003-08-19: The Secretary of State for Constitutional Affairs Order 2003, Sch. 2 para. 10(1). Found in schedule-2-paragraph-10 of its made text. -/
-def q32 : Quotation where
+def q90 : Quotation where
   into := "HRA1998 section-16"
   source := "uksi/2003/1887"
   via := "Sch. 2 para. 10(1)"
   parts := [words!"Secretary of State"]
   excerpt := words!"(1) In sections 1 and 14 to 16 of the Human Rights Act 1998, for “Lord Chancellor” in each place substitute “Secretary of State”."
+
+theorem q90_found : q90.found = true := by decide +kernel
 
 /-- HRA1998 section-18, 2006-04-03: Constitutional Reform Act 2005, Sch. 4 para. 278. Found in schedule-4-paragraph-278 of its enacted text. -/
-def q33 : Quotation where
+def q91 : Quotation where
   into := "HRA1998 section-18"
   source := "ukpga/2005/4"
   via := "Sch. 4 para. 278"
   parts := [words!"\n(7A) The following paragraphs apply to the making of an order under subsection (7) in relation to any holder of a judicial office listed in subsection (1)(a)—\n(a) before deciding what transitional provision it is appropriate to make, the person making the order must consult the Lord Chief Justice of England and Wales;\n(b) before making the order, that person must consult the Lord Chief Justice of England and Wales.\n(7B) The following paragraphs apply to the making of an order under subsection (7) in relation to any holder of a judicial office listed in subsection (1)(c)—\n(a) before deciding what transitional provision it is appropriate to make, the person making the order must consult the Lord Chief Justice of Northern Ireland;\n(b) before making the order, that person must consult the Lord Chief Justice of Northern Ireland.\n(7C) The Lord Chief Justice of England and Wales may nominate a judicial office holder (within the meaning of section 109(4) of the Constitutional Reform Act 2005) to exercise his functions under this section.\n(7D) The Lord Chief Justice of Northern Ireland may nominate any of the following to exercise his functions under this section—\n(a) the holder of one of the offices listed in Schedule 1 to the Justice (Northern Ireland) Act 2002;\n(b) a Lord Justice of Appeal (as defined in section 88 of that Act)."]
   excerpt := words!"(7A) The following paragraphs apply to the making of an order under subsection (7) in relation to any holder of a judicial office listed in subsection (1)(a)—\n(a) before deciding what transitional provision it is appropriate to make, the person making the order must consult the Lord Chief Justice of England and Wales;\n(b) before making the order, that person must consult the Lord Chief Justice of England and Wales.\n(7B) The following paragraphs apply to the making of an order under subsection (7) in relation to any holder of a judicial office listed in subsection (1)(c)—\n(a) before deciding what transitional provision it is appropriate to make, the person making the order must consult the Lord Chief Justice of Northern Ireland;\n(b) before making the order, that person must consult the Lord Chief Justice of Northern Ireland.\n(7C) The Lord Chief Justice of England and Wales may nominate a judicial office holder (within the meaning of section 109(4) of the Constitutional Reform Act 2005) to exercise his functions under this section.\n(7D) The Lord Chief Justice of Northern Ireland may nominate any of the following to exercise his functions under this section—\n(a) the holder of one of the offices listed in Schedule 1 to the Justice (Northern Ireland) Act 2002;\n(b) a Lord Justice of Appeal (as defined in section 88 of that Act)."
 
+theorem q91_found : q91.found = true := by decide +kernel
+
 /-- HRA1998 section-18, 2009-10-01: Constitutional Reform Act 2005, Sch. 11 para. 4. Found in schedule-11-paragraph-4 of its enacted text. -/
-def q34 : Quotation where
+def q92 : Quotation where
   into := "HRA1998 section-18"
   source := "ukpga/2005/4"
   via := "Sch. 11 para. 4"
   parts := [words!"Senior Courts"]
   excerpt := words!"(1) In each of the enactments listed in sub-paragraph (3) for “Supreme Court” or “Supreme Court of Judicature” in each place substitute “Senior Courts”."
 
+theorem q92_found : q92.found = true := by decide +kernel
+
 /-- HRA1998 section-18, 2009-10-01: Constitutional Reform Act 2005, Sch. 11 para. 4. Found in schedule-11-paragraph-4 of its enacted text. -/
-def q35 : Quotation where
+def q93 : Quotation where
   into := "HRA1998 section-18"
   source := "ukpga/2005/4"
   via := "Sch. 11 para. 4"
   parts := [words!"Senior Courts"]
   excerpt := words!"(1) In each of the enactments listed in sub-paragraph (3) for “Supreme Court” or “Supreme Court of Judicature” in each place substitute “Senior Courts”."
+
+theorem q93_found : q93.found = true := by decide +kernel
 
 /-- HRA1998 section-18, 2009-10-01: Constitutional Reform Act 2005, Sch. 11 para. 6. Found in schedule-11-paragraph-6 of its enacted text. -/
-def q36 : Quotation where
+def q94 : Quotation where
   into := "HRA1998 section-18"
   source := "ukpga/2005/4"
   via := "Sch. 11 para. 6"
   parts := [words!"Court of Judicature"]
   excerpt := words!"(1) In each of the enactments listed in sub-paragraph (3) for “Supreme Court” or “Supreme Court of Judicature” in each place substitute “Court of Judicature”."
 
+theorem q94_found : q94.found = true := by decide +kernel
+
 /-- HRA1998 section-20, 2006-01-12: The Transfer of Functions (Lord Chancellor and Secretary of State) Order 2005, Sch. para. 3. Found in schedule-paragraph-3 of its made text. -/
-def q37 : Quotation where
+def q95 : Quotation where
   into := "HRA1998 section-20"
   source := "uksi/2005/3429"
   via := "Sch. para. 3"
   parts := [words!" the Lord Chancellor or"]
   excerpt := words!"In sections 2(3)(a), 7(9)(a), and 20(2) and (4) of the Human Rights Act 1998 (rules), before “the Secretary of State” insert “the Lord Chancellor or”."
 
+theorem q95_found : q95.found = true := by decide +kernel
+
 /-- HRA1998 section-20, 2006-01-12: The Transfer of Functions (Lord Chancellor and Secretary of State) Order 2005, Sch. para. 3. Found in schedule-paragraph-3 of its made text. -/
-def q38 : Quotation where
+def q96 : Quotation where
   into := "HRA1998 section-20"
   source := "uksi/2005/3429"
   via := "Sch. para. 3"
   parts := [words!" the Lord Chancellor or"]
   excerpt := words!"In sections 2(3)(a), 7(9)(a), and 20(2) and (4) of the Human Rights Act 1998 (rules), before “the Secretary of State” insert “the Lord Chancellor or”."
+
+theorem q96_found : q96.found = true := by decide +kernel
 
 /-- HRA1998 section-21, 2004-06-22: The Human Rights Act 1998 (Amendment) Order 2004, art. 2(2). Found in article-2 of its made text. -/
-def q39 : Quotation where
+def q97 : Quotation where
   into := "HRA1998 section-21"
   source := "uksi/2004/1574"
   via := "art. 2(2)"
   parts := [words!";\n“the Thirteenth Protocol” means the protocol to the Convention (concerning the abolition of the death penalty in all circumstances) agreed at Vilnius on 3rd May 2002"]
   excerpt := words!"“the Thirteenth Protocol” means the protocol to the Convention (concerning the abolition of the death penalty in all circumstances) agreed at Vilnius on 3rd May 2002;"
 
+theorem q97_found : q97.found = true := by decide +kernel
+
 /-- HRA1998 section-21, 2006-07-25: Government of Wales Act 2006, Sch. 10 para.56(2). Found in schedule-10-paragraph-56 of its enacted text. -/
-def q40 : Quotation where
+def q98 : Quotation where
   into := "HRA1998 section-21"
   source := "ukpga/2006/32"
   via := "Sch. 10 para.56(2)"
   parts := [words!"Welsh Ministers, the First Minister"]
   excerpt := words!"(2) In the definition of “primary legislation”, for “National Assembly for Wales” substitute “Welsh Ministers, the First Minister for Wales, the Counsel General to the Welsh Assembly Government,”."
 
+theorem q98_found : q98.found = true := by decide +kernel
+
 /-- HRA1998 section-21, 2006-07-25: Government of Wales Act 2006, Sch. 10 para.56(2). Found in schedule-10-paragraph-56 of its enacted text. -/
-def q41 : Quotation where
+def q99 : Quotation where
   into := "HRA1998 section-21"
   source := "ukpga/2006/32"
   via := "Sch. 10 para.56(2)"
   parts := [words!", the Counsel General to the Welsh Assembly Government"]
   excerpt := words!"(2) In the definition of “primary legislation”, for “National Assembly for Wales” substitute “Welsh Ministers, the First Minister for Wales, the Counsel General to the Welsh Assembly Government,”."
 
+theorem q99_found : q99.found = true := by decide +kernel
+
 /-- HRA1998 section-21, 2006-07-25: Government of Wales Act 2006, Sch. 10 para.56(3) (in parts). Found in schedule-10-paragraph-56 of its enacted text. -/
-def q42 : Quotation where
+def q100 : Quotation where
   into := "HRA1998 section-21"
   source := "ukpga/2006/32"
   via := "Sch. 10 para.56(3)"
   parts := [words!"Measure of the National Assembly for Wales;", words!"Act of the National Assembly for Wales;"]
   excerpt := words!"(ba) Measure of the National Assembly for Wales;\n(bb) Act of the National Assembly for Wales;"
 
+theorem q100_found : q100.found = true := by decide +kernel
+
 /-- HRA1998 section-21, 2006-07-25: Government of Wales Act 2006, Sch. 10 para.56(4). Found in schedule-10-paragraph-56 of its enacted text. -/
-def q43 : Quotation where
+def q101 : Quotation where
   into := "HRA1998 section-21"
   source := "ukpga/2006/32"
   via := "Sch. 10 para.56(4)"
   parts := [words!" , Welsh Ministers, the First Minister for Wales, the Counsel General to the Welsh Assembly Government"]
   excerpt := words!"(2) In the definition of “primary legislation”, for “National Assembly for Wales” substitute “Welsh Ministers, the First Minister for Wales, the Counsel General to the Welsh Assembly Government,”."
 
+theorem q101_found : q101.found = true := by decide +kernel
+
 /-- HRA1998 section-22, 2021-06-30: Overseas Operations (Service Personnel and Veterans) Act 2021, ss. 11(3) (read one place over). Found in section-11 of its enacted text. -/
-def q44 : Quotation where
+def q102 : Quotation where
   into := "HRA1998 section-22"
   source := "ukpga/2021/23"
   via := "ss. 11(3)"
   parts := [words!"(4A) Section 7A (limitation: overseas armed forces proceedings) applies to proceedings brought under section 7(1)(a) on or after the date on which section 7A comes into force, whenever the act in question took place.\n"]
   excerpt := words!"(4A) Section 7A (limitation: overseas armed forces proceedings) applies to proceedings brought under section 7(1)(a) on or after the date on which section 7A comes into force, whenever the act in question took place."
 
+theorem q102_found : q102.found = true := by decide +kernel
+
 /-- HRA1998 schedule-2-paragraph-7, 2000-07-27: The Scotland Act 1998 (Consequential Modifications) Order 2000, Sch. Pt. I para. 21. Found in schedule-paragraph-21 of its made text. -/
-def q45 : Quotation where
+def q103 : Quotation where
   into := "HRA1998 schedule-2-paragraph-7"
   source := "uksi/2000/2040"
   via := "Sch. Pt. I para. 21"
   parts := [words!"(1) This paragraph applies in relation to–\n(a) any remedial order made, and any draft of such an order proposed to be made,–\n(i) by the Scottish Ministers; or\n(ii) within devolved competence (within the meaning of the Scotland Act 1998) by Her Majesty in Council; and\n(b) any document or statement to be laid in connection with such an order (or proposed order).\n(2) This Schedule has effect in relation to any such order (or proposed order), document or statement subject to the following modifications.\n(3) Any reference to Parliament, each House of Parliament or both Houses of Parliament shall be construed as a reference to the Scottish Parliament.\n(4) Paragraph 6 does not apply and instead, in calculating any period for the purposes of this Schedule, no account is to be taken of any time during which the Scottish Parliament is dissolved or is in recess for more than four days."]
   excerpt := words!"(1) This paragraph applies in relation to–\n(a) any remedial order made, and any draft of such an order proposed to be made,–\n(i) by the Scottish Ministers; or\n(ii) within devolved competence (within the meaning of the Scotland Act 1998) by Her Majesty in Council; and\n(b) any document or statement to be laid in connection with such an order (or proposed order).\n(2) This Schedule has effect in relation to any such order (or proposed order), document or statement subject to the following modifications.\n(3) Any reference to Parliament, each House of Parliament or both Houses of Parliament shall be construed as a reference to the Scottish Parliament.\n(4) Paragraph 6 does not apply and instead, in calculating any period for the purposes of this Schedule, no account is to be taken of any time during which the Scottish Parliament is dissolved or is in recess for more than four days."
 
+theorem q103_found : q103.found = true := by decide +kernel
+
 /-- HRA1998 schedule-3-part-1-text, 2001-12-20: The Human Rights Act 1998 (Amendment No. 2)Order 2001, Sch.. Found in schedule-part-1-text of its made text. -/
-def q46 : Quotation where
+def q104 : Quotation where
   into := "HRA1998 schedule-3-part-1-text"
   source := "uksi/2001/4032"
   via := "Sch."
   parts := [words!"The United Kingdom Permanent Representative to the Council of Europe presents his compliments to the Secretary General of the Council, and has the honour to convey the following information in order to ensure compliance with the obligations of Her Majesty’s Government in the United Kingdom under Article 15(3) of the Convention for the Protection of Human Rights and Fundamental Freedoms signed at Rome on 4 November 1950.\nThe terrorist attacks in New York, Washington, D.C. and Pennsylvania on 11th September 2001 resulted in several thousand deaths, including many British victims and others from 70 different countries. In its resolutions 1368 (2001) and 1373 (2001), the United Nations Security Council recognised the attacks as a threat to international peace and security.\nThe threat from international terrorism is a continuing one. In its resolution 1373 (2001), the Security Council, acting under Chapter VII of the United Nations Charter, required all States to take measures to prevent the commission of terrorist attacks, including by denying safe haven to those who finance, plan, support or commit terrorist attacks.\nThere exists a terrorist threat to the United Kingdom from persons suspected of involvement in international terrorism. In particular, there are foreign nationals present in the United Kingdom who are suspected of being concerned in the commission, preparation or instigation of acts of international terrorism, of being members of organisations or groups which are so concerned or of having links with members of such organisations or groups, and who are a threat to the national security of the United Kingdom.\nAs a result, a public emergency, within the meaning of Article 15(1) of the Convention, exists in the United Kingdom.\nAs a result of the public emergency, provision is made in the Anti-terrorism, Crime and Security Act 2001, inter alia, for an extended power to arrest and detain a foreign national which will apply where it is intended to remove or deport the person from the United Kingdom but where removal or deportation is not for the time being possible, with the consequence that the detention would be unlawful under existing domestic law powers. The extended power to arrest and detain will apply where the Secretary of State issues a certificate indicating his belief that the person’s presence in the United Kingdom is a risk to national security and that he suspects the person of being an international terrorist. That certificate will be subject to an appeal to the Special Immigration Appeals Commission (“SIAC”), established under the Special Immigration Appeals Commission Act 1997, which will have power to cancel it if it considers that the certificate should not have been issued. There will be an appeal on a point of law from a ruling by SIAC. In addition, the certificate will be reviewed by SIAC at regular intervals. SIAC will also be able to grant bail, where appropriate, subject to conditions. It will be open to a detainee to end his detention at any time by agreeing to leave the United Kingdom.\nThe extended power of arrest and detention in the Anti-terrorism, Crime and Security Act 2001 is a measure which is strictly required by the exigencies of the situation. It is a temporary provision which comes into force for an initial period of 15 months and then expires unless renewed by Parliament. Thereafter, it is subject to annual renewal by Parliament. If, at any time, in the Government’s assessment, the public emergency no longer exists or the extended power is no longer strictly required by the exigencies of the situation, then the Secretary of State will, by Order, repeal the provision.\nThe Government has powers under the Immigration Act 1971 (“the 1971 Act”) to remove or deport persons on the ground that their presence in the United Kingdom is not conducive to the public good on national security grounds. Persons can also be arrested and detained under Schedules 2 and 3 to the 1971 Act pending their removal or deportation. The courts in the United Kingdom have ruled that this power of detention can only be exercised during the period necessary, in all the circumstances of the particular case, to effect removal and that, if it becomes clear that removal is not going to be possible within a reasonable time, detention will be unlawful (R v Governor of Durham Prison, ex parte Singh [1984] 1A11 ER 983).\nIt is well established that Article 5(1)(f) permits the detention of a person with a view to deportation only in circumstance where “action is being taken with a view to deportation” (Chahal v United Kingdom (1996) 23 EHRR 413 at paragraph 112). In that case the European Court of Human Rights indicated that detention will cease to be permissible under Article 5(1)(f) if deportation proceedings are not prosecuted with due diligence and that it was necessary in such cases to determine whether the duration of the deportation proceedings was excessive (paragraph 113).\nIn some cases, where the intention remains to remove or deport a person on national security grounds, continued detention may not be consistent with Article 5(1)(f) as interpreted by the Court in the Chahal case. This may be the case, for example, if the person has established that removal to their own country might result in treatment contrary to Article 3 of the Convention. In such circumstances, irrespective of the gravity of the threat to national security posed by the person concerned, it is well established that Article 3 prevents removal or deportation to a place where there is a real risk that the person will suffer treatment contrary to that article. If no alternative destination is immediately available then removal or deportation may not, for the time being, be possible even though the ultimate intention remains to remove or deport the person once satisfactory arrangements can be made. In addition, it may not be possible to prosecute the person for a criminal offence given the strict rules on the admissibility of evidence in the criminal justice system of the United Kingdom and the high standard of proof required.\nThe Government has considered whether the exercise of the extended power to detain contained in the Anti-terrorism, Crime and Security Act 2001 may be inconsistent with the obligations under Article 5(1) of the Convention. As indicated above, there may be cases where, notwithstanding a continuing intention to remove or deport a person who is being detained, it is not possible to say that “action is being taken with a view to deportation” within the meaning of Article 5(1)(f) as interpreted by the Court in the Chahal case. To the extent, therefore, that the exercise of the extended power may be inconsistent with the United Kingdom’s obligations under Article 5(1), the Government has decided to avail itself of the right of derogation conferred by Article 15(1) of the Convention and will continue to do so until further notice."]
   excerpt := words!"The United Kingdom Permanent Representative to the Council of Europe presents his compliments to the Secretary General of the Council, and has the honour to convey the following information in order to ensure compliance with the obligations of Her Majesty’s Government in the United Kingdom under Article 15(3) of the Convention for the Protection of Human Rights and Fundamental Freedoms signed at Rome on 4 November 1950.\nThe terrorist attacks in New York, Washington, D.C. and Pennsylvania on 11th September 2001 resulted in several thousand deaths, including many British victims and others from 70 different countries. In its resolutions 1368 (2001) and 1373 (2001), the United Nations Security Council recognised the attacks as a threat to international peace and security.\nThe threat from international terrorism is a continuing one. In its resolution 1373 (2001), the Security Council, acting under Chapter VII of the United Nations Charter, required all States to take measures to prevent the commission of terrorist attacks, including by denying safe haven to those who finance, plan, support or commit terrorist attacks.\nThere exists a terrorist threat to the United Kingdom from persons suspected of involvement in international terrorism. In particular, there are foreign nationals present in the United Kingdom who are suspected of being concerned in the commission, preparation or instigation of acts of international terrorism, of being members of organisations or groups which are so concerned or of having links with members of such organisations or groups, and who are a threat to the national security of the United Kingdom.\nAs a result, a public emergency, within the meaning of Article 15(1) of the Convention, exists in the United Kingdom.\nAs a result of the public emergency, provision is made in the Anti-terrorism, Crime and Security Act 2001, inter alia, for an extended power to arrest and detain a foreign national which will apply where it is intended to remove or deport the person from the United Kingdom but where removal or deportation is not for the time being possible, with the consequence that the detention would be unlawful under existing domestic law powers. The extended power to arrest and detain will apply where the Secretary of State issues a certificate indicating his belief that the person’s presence in the United Kingdom is a risk to national security and that he suspects the person of being an international terrorist. That certificate will be subject to an appeal to the Special Immigration Appeals Commission (“SIAC”), established under the Special Immigration Appeals Commission Act 1997, which will have power to cancel it if it considers that the certificate should not have been issued. There will be an appeal on a point of law from a ruling by SIAC. In addition, the certificate will be reviewed by SIAC at regular intervals. SIAC will also be able to grant bail, where appropriate, subject to conditions. It will be open to a detainee to end his detention at any time by agreeing to leave the United Kingdom.\nThe extended power of arrest and detention in the Anti-terrorism, Crime and Security Act 2001 is a measure which is strictly required by the exigencies of the situation. It is a temporary provision which comes into force for an initial period of 15 months and then expires unless renewed by Parliament. Thereafter, it is subject to annual renewal by Parliament. If, at any time, in the Government’s assessment, the public emergency no longer exists or the extended power is no longer strictly required by the exigencies of the situation, then the Secretary of State will, by Order, repeal the provision.\nThe Government has powers under the Immigration Act 1971 (“the 1971 Act”) to remove or deport persons on the ground that their presence in the United Kingdom is not conducive to the public good on national security grounds. Persons can also be arrested and detained under Schedules 2 and 3 to the 1971 Act pending their removal or deportation. The courts in the United Kingdom have ruled that this power of detention can only be exercised during the period necessary, in all the circumstances of the particular case, to effect removal and that, if it becomes clear that removal is not going to be possible within a reasonable time, detention will be unlawful (R v Governor of Durham Prison, ex parte Singh [1984] 1A11 ER 983).\nIt is well established that Article 5(1)(f) permits the detention of a person with a view to deportation only in circumstance where “action is being taken with a view to deportation” (Chahal v United Kingdom (1996) 23 EHRR 413 at paragraph 112). In that case the European Court of Human Rights indicated that detention will cease to be permissible under Article 5(1)(f) if deportation proceedings are not prosecuted with due diligence and that it was necessary in such cases to determine whether the duration of the deportation proceedings was excessive (paragraph 113).\nIn some cases, where the intention remains to remove or deport a person on national security grounds, continued detention may not be consistent with Article 5(1)(f) as interpreted by the Court in the Chahal case. This may be the case, for example, if the person has established that removal to their own country might result in treatment contrary to Article 3 of the Convention. In such circumstances, irrespective of the gravity of the threat to national security posed by the person concerned, it is well established that Article 3 prevents removal or deportation to a place where there is a real risk that the person will suffer treatment contrary to that article. If no alternative destination is immediately available then removal or deportation may not, for the time being, be possible even though the ultimate intention remains to remove or deport the person once satisfactory arrangements can be made. In addition, it may not be possible to prosecute the person for a criminal offence given the strict rules on the admissibility of evidence in the criminal justice system of the United Kingdom and the high standard of proof required.\nThe Government has considered whether the exercise of the extended power to detain contained in the Anti-terrorism, Crime and Security Act 2001 may be inconsistent with the obligations under Article 5(1) of the Convention. As indicated above, there may be cases where, notwithstanding a continuing intention to remove or deport a person who is being detained, it is not possible to say that “action is being taken with a view to deportation” within the meaning of Article 5(1)(f) as interpreted by the Court in the Chahal case. To the extent, therefore, that the exercise of the extended power may be inconsistent with the United Kingdom’s obligations under Article 5(1), the Government has decided to avail itself of the right of derogation conferred by Article 15(1) of the Convention and will continue to do so until further notice."
 
+theorem q104_found : q104.found = true := by decide +kernel
+
 /-- HRA1998 schedule-4-paragraph-4, 2014-04-01: Public Service Pensions Act 2013, Sch. 8 para. 26. Found in schedule-8-paragraph-26 of its enacted text. -/
-def q47 : Quotation where
+def q105 : Quotation where
   into := "HRA1998 schedule-4-paragraph-4"
   source := "ukpga/2013/25"
   via := "Sch. 8 para. 26"
   parts := [words!"\nthe Public Service Pensions Act 2013;"]
   excerpt := words!"(e) the Public Service Pensions Act 2013;"
 
-def all : List Quotation := [q1, q2, q3, q4, q5, q6, q7, q8, q9, q10, q11, q12, q13, q14, q15, q16, q17, q18, q19, q20, q21, q22, q23, q24, q25, q26, q27, q28, q29, q30, q31, q32, q33, q34, q35, q36, q37, q38, q39, q40, q41, q42, q43, q44, q45, q46, q47]
+theorem q105_found : q105.found = true := by decide +kernel
+
+/-- EUWA2018 section-1A, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, ss. 1. Found in section-1 of its enacted text. -/
+def q106 : Quotation where
+  into := "EUWA2018 section-1A"
+  source := "ukpga/2020/1"
+  via := "ss. 1"
+  parts := [words!"(1) Subsections (2) to (4) have effect despite the repeal of the European Communities Act 1972 on exit day by section 1.\n(2) The European Communities Act 1972, as it has effect in domestic law or the law of a relevant territory immediately before exit day, continues to have effect in domestic law or the law of the relevant territory on and after exit day so far as provided by subsections (3) to (5).\n(3) The Act of 1972 has effect on and after exit day as if —\n(a) the definitions of “the Treaties” and “the EU Treaties” given by section 1(2) to (4) (interpretation)—\n(i) included Part 4 of the withdrawal agreement (implementation period), other than that Part so far as it relates to, or could be applied in relation to, the Common Foreign and Security Policy, but\n(ii) were otherwise limited to anything which falls within those definitions as at immediately before exit day so far as it is not excluded by regulations made on or after exit day by a Minister of the Crown under this sub-paragraph,\n(b) the reference in section 2(2) to the objects of the EU were a reference to those objects so far as they are applicable to and in the United Kingdom by virtue of Part 4 of the withdrawal agreement,\n(c) section 2(3) (payment of EU costs etc.) were omitted,\n(d) in section 3 (decisions on, and proof of, EU Treaties and EU instruments etc.)—\n(i) the references to the Treaties in subsections (1) and (2) included the withdrawal agreement, and\n(ii) the words in brackets in subsection (1) only applied so far as they are in accordance with Part 4 of the withdrawal agreement,\n(e) references in sections 5 and 6 (customs duties and common agricultural policy) to the common customs tariff of the EU, directly applicable EU provision, the exclusion of customs duties, EU arrangements and agricultural levies of the EU were to such things so far as they are applicable to and in the United Kingdom by virtue of Part 4 of the withdrawal agreement, and\n(f) in Part 2 of Schedule 1 (general definitions in relation to the EU)—\n(i) in the definition of “EU customs duty”, the reference to directly applicable EU provision were to such provision so far as it is applicable to and in the United Kingdom by virtue of Part 4 of the withdrawal agreement, and\n(ii) in the definition of “Member” in the expression “member State”, after “EU” there were inserted “ and for the purposes of this expression the United Kingdom is to be treated as if it were a member of the EU during the implementation period (within the meaning given by section 1A(6) of the European Union (Withdrawal) Act 2018) ”.\n(4) In this section “relevant territory” means the Isle of Man, any of the Channel Islands or Gibraltar.\n(5) Subsections (1) to (4) are repealed on IP completion day.\n(6) In this Act—\n“the implementation period” means the transition or implementation period provided for by Part 4 of the withdrawal agreement and beginning with exit day and ending on IP completion day;\n“IP completion day” (and related expressions) have the same meaning as in the European Union (Withdrawal Agreement) Act 2020 (see section 39(1) to (5) of that Act);\n“withdrawal agreement” has the same meaning as in that Act (see section 39(1) and (6) of that Act).\n(7) In this Act—\n(a) references to the European Communities Act 1972 are to be read, so far as the context permits or requires, as being or (as the case may be) including references to that Act as it continues to have effect by virtue of subsections (2) to (4) above, and\n(b) references to any Part of the withdrawal agreement or the EEA EFTA separation agreement include references to any other provisions of that agreement so far as applying to that Part."]
+  excerpt := words!"(1) Subsections (2) to (4) have effect despite the repeal of the European Communities Act 1972 on exit day by section 1.\n(2) The European Communities Act 1972, as it has effect in domestic law or the law of a relevant territory immediately before exit day, continues to have effect in domestic law or the law of the relevant territory on and after exit day so far as provided by subsections (3) to (5).\n(3) The Act of 1972 has effect on and after exit day as if —\n(a) the definitions of “the Treaties” and “the EU Treaties” given by section 1(2) to (4) (interpretation)—\n(i) included Part 4 of the withdrawal agreement (implementation period), other than that Part so far as it relates to, or could be applied in relation to, the Common Foreign and Security Policy, but\n(ii) were otherwise limited to anything which falls within those definitions as at immediately before exit day so far as it is not excluded by regulations made on or after exit day by a Minister of the Crown under this sub-paragraph,\n(b) the reference in section 2(2) to the objects of the EU were a reference to those objects so far as they are applicable to and in the United Kingdom by virtue of Part 4 of the withdrawal agreement,\n(c) section 2(3) (payment of EU costs etc.) were omitted,\n(d) in section 3 (decisions on, and proof of, EU Treaties and EU instruments etc.)—\n(i) the references to the Treaties in subsections (1) and (2) included the withdrawal agreement, and\n(ii) the words in brackets in subsection (1) only applied so far as they are in accordance with Part 4 of the withdrawal agreement,\n(e) references in sections 5 and 6 (customs duties and common agricultural policy) to the common customs tariff of the EU, directly applicable EU provision, the exclusion of customs duties, EU arrangements and agricultural levies of the EU were to such things so far as they are applicable to and in the United Kingdom by virtue of Part 4 of the withdrawal agreement, and\n(f) in Part 2 of Schedule 1 (general definitions in relation to the EU)—\n(i) in the definition of “EU customs duty”, the reference to directly applicable EU provision were to such provision so far as it is applicable to and in the United Kingdom by virtue of Part 4 of the withdrawal agreement, and\n(ii) in the definition of “Member” in the expression “member State”, after “EU” there were inserted “and for the purposes of this expression the United Kingdom is to be treated as if it were a member of the EU during the implementation period (within the meaning given by section 1A(6) of the European Union (Withdrawal) Act 2018)”.\n(4) In this section “relevant territory” means the Isle of Man, any of the Channel Islands or Gibraltar.\n(5) Subsections (1) to (4) are repealed on IP completion day.\n(6) In this Act—\n“the implementation period” means the transition or implementation period provided for by Part 4 of the withdrawal agreement and beginning with exit day and ending on IP completion day;\n“IP completion day” (and related expressions) have the same meaning as in the European Union (Withdrawal Agreement) Act 2020 (see section 39(1) to (5) of that Act);\n“withdrawal agreement” has the same meaning as in that Act (see section 39(1) and (6) of that Act).\n(7) In this Act—\n(a) references to the European Communities Act 1972 are to be read, so far as the context permits or requires, as being or (as the case may be) including references to that Act as it continues to have effect by virtue of subsections (2) to (4) above, and\n(b) references to any Part of the withdrawal agreement or the EEA EFTA separation agreement include references to any other provisions of that agreement so far as applying to that Part."
+
+theorem q106_found : q106.found = true := by decide +kernel
+
+/-- EUWA2018 section-1B, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, ss. 2. Found in section-2 of its enacted text. -/
+def q107 : Quotation where
+  into := "EUWA2018 section-1B"
+  source := "ukpga/2020/1"
+  via := "ss. 2"
+  parts := [words!"(1) Subsections (2) to (5) have effect despite the repeal of the European Communities Act 1972 on exit day by section 1.\n(2) EU-derived domestic legislation, as it has effect in domestic law immediately before exit day, continues to have effect in domestic law on and after exit day, subject as follows.\n(3) Any enactment which continues to have effect by virtue of subsection (2) is to be read, on and after exit day and so far as the context permits or requires, as if—\n(a) any reference to an expression which is to be read in accordance with Schedule 1 to the Interpretation Act 1978 and is an expression defined by section 1 of, or Part 2 of Schedule 1 to, the European Communities Act 1972 were a reference to that expression as defined by that section or that Part of that Schedule as it continues to have effect by virtue of section 1A(2) to (4) of this Act,\n(b) any reference (however expressed and subject to paragraph (a) above) to—\n(i) EU law,\n(ii) any particular EU Treaty or any part of it,\n(iii) any EU instrument, or other document of an EU entity or of the EU, or any part of any such instrument or document,\n(iv) any part of EU law not falling within sub-paragraph (ii) or (iii),\n(v) any tax, duty, levy or interests of the EU, or\n(vi) any arrangement involving, or otherwise relating to, the EU of a kind not falling within sub-paragraph (i), (ii), (iii), (iv) or (v),\nwere a reference to any such thing so far as it is applicable to and in the United Kingdom by virtue of Part 4 of the withdrawal agreement,\n(c) any reference (however expressed and subject to paragraph (a) above) to the European Communities Act 1972 were or (as the case may be) included a reference to the Act of 1972 as it continues to have effect by virtue of section 1A(2) to (4) of this Act,\n(d) any reference (however expressed) to the area of the EU or of the EEA included the United Kingdom,\n(e) any reference (however expressed) to a citizen of the EU or a national of the EEA included a United Kingdom national (within the meaning given by Article 2(d) of the withdrawal agreement), and\n(f) such other modifications were made as—\n(i) are provided for by regulations under section 8A or Part 1A of Schedule 2, or\n(ii) so far as not so provided, are necessary for any purpose of Part 4 of the withdrawal agreement and are capable of being ascertained from any such purpose or otherwise from that Part of that agreement.\n(4) Any EU-derived domestic legislation which is an enactment passed or made on or after exit day and before IP completion day is, unless the contrary intention appears, to be read in accordance with subsection (3) (and anything done or omitted to be done in connection with any such enactment is to be understood, and has effect, accordingly).\n(5) Subsections (2) to (4) are subject to any regulations made under section 8A or 23 or Part 1A of Schedule 2 or otherwise under this Act or under the European Union (Withdrawal Agreement) Act 2020.\n(6) Subsections (1) to (5) are repealed on IP completion day.\n(7) In this Act “EU-derived domestic legislation” means any enactment so far as—\n(a) made under section 2(2) of, or paragraph 1A of Schedule 2 to, the European Communities Act 1972,\n(b) passed or made, or operating, for a purpose mentioned in section 2(2)(a) or (b) of that Act,\n(c) relating to—\n(i) anything which falls within paragraph (a) or (b), or\n(ii) any rights, powers, liabilities, obligations, restrictions, remedies or procedures which are recognised and available in domestic law by virtue of section 2(1) of the European Communities Act 1972, or\n(d) relating otherwise to the EU or the EEA,\nbut does not include any enactment contained in the European Communities Act 1972 or any enactment contained in this Act or the European Union (Withdrawal Agreement) Act 2020 or in regulations made under this Act or the Act of 2020."]
+  excerpt := words!"(1) Subsections (2) to (5) have effect despite the repeal of the European Communities Act 1972 on exit day by section 1.\n(2) EU-derived domestic legislation, as it has effect in domestic law immediately before exit day, continues to have effect in domestic law on and after exit day, subject as follows.\n(3) Any enactment which continues to have effect by virtue of subsection (2) is to be read, on and after exit day and so far as the context permits or requires, as if—\n(a) any reference to an expression which is to be read in accordance with Schedule 1 to the Interpretation Act 1978 and is an expression defined by section 1 of, or Part 2 of Schedule 1 to, the European Communities Act 1972 were a reference to that expression as defined by that section or that Part of that Schedule as it continues to have effect by virtue of section 1A(2) to (4) of this Act,\n(b) any reference (however expressed and subject to paragraph (a) above) to—\n(i) EU law,\n(ii) any particular EU Treaty or any part of it,\n(iii) any EU instrument, or other document of an EU entity or of the EU, or any part of any such instrument or document,\n(iv) any part of EU law not falling within sub-paragraph (ii) or (iii),\n(v) any tax, duty, levy or interests of the EU, or\n(vi) any arrangement involving, or otherwise relating to, the EU of a kind not falling within sub-paragraph (i), (ii), (iii), (iv) or (v),\nwere a reference to any such thing so far as it is applicable to and in the United Kingdom by virtue of Part 4 of the withdrawal agreement,\n(c) any reference (however expressed and subject to paragraph (a) above) to the European Communities Act 1972 were or (as the case may be) included a reference to the Act of 1972 as it continues to have effect by virtue of section 1A(2) to (4) of this Act,\n(d) any reference (however expressed) to the area of the EU or of the EEA included the United Kingdom,\n(e) any reference (however expressed) to a citizen of the EU or a national of the EEA included a United Kingdom national (within the meaning given by Article 2(d) of the withdrawal agreement), and\n(f) such other modifications were made as—\n(i) are provided for by regulations under section 8A or Part 1A of Schedule 2, or\n(ii) so far as not so provided, are necessary for any purpose of Part 4 of the withdrawal agreement and are capable of being ascertained from any such purpose or otherwise from that Part of that agreement.\n(4) Any EU-derived domestic legislation which is an enactment passed or made on or after exit day and before IP completion day is, unless the contrary intention appears, to be read in accordance with subsection (3) (and anything done or omitted to be done in connection with any such enactment is to be understood, and has effect, accordingly).\n(5) Subsections (2) to (4) are subject to any regulations made under section 8A or 23 or Part 1A of Schedule 2 or otherwise under this Act or under the European Union (Withdrawal Agreement) Act 2020.\n(6) Subsections (1) to (5) are repealed on IP completion day.\n(7) In this Act “EU-derived domestic legislation” means any enactment so far as—\n(a) made under section 2(2) of, or paragraph 1A of Schedule 2 to, the European Communities Act 1972,\n(b) passed or made, or operating, for a purpose mentioned in section 2(2)(a) or (b) of that Act,\n(c) relating to—\n(i) anything which falls within paragraph (a) or (b), or\n(ii) any rights, powers, liabilities, obligations, restrictions, remedies or procedures which are recognised and available in domestic law by virtue of section 2(1) of the European Communities Act 1972, or\n(d) relating otherwise to the EU or the EEA,\nbut does not include any enactment contained in the European Communities Act 1972 or any enactment contained in this Act or the European Union (Withdrawal Agreement) Act 2020 or in regulations made under this Act or the Act of 2020."
+
+theorem q107_found : q107.found = true := by decide +kernel
+
+/-- EUWA2018 section-2, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, ss. 25(1)(a). Found in section-25 of its enacted text. -/
+def q108 : Quotation where
+  into := "EUWA2018 section-2"
+  source := "ukpga/2020/1"
+  via := "ss. 25(1)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) in subsection (1) for “exit day”, in both places where it appears, substitute “IP completion day”,"
+
+theorem q108_found : q108.found = true := by decide +kernel
+
+/-- EUWA2018 section-2, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, ss. 25(1)(a). Found in section-25 of its enacted text. -/
+def q109 : Quotation where
+  into := "EUWA2018 section-2"
+  source := "ukpga/2020/1"
+  via := "ss. 25(1)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) in subsection (1) for “exit day”, in both places where it appears, substitute “IP completion day”,"
+
+theorem q109_found : q109.found = true := by decide +kernel
+
+/-- EUWA2018 section-2, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, ss. 25(1)(c). Found in section-25 of its enacted text. -/
+def q110 : Quotation where
+  into := "EUWA2018 section-2"
+  source := "ukpga/2020/1"
+  via := "ss. 25(1)(c)"
+  parts := [words!" and section 5A (savings and incorporation: supplementary)"]
+  excerpt := words!"(c) in subsection (3) after “incorporation)” insert “and section 5A (savings and incorporation: supplementary)”."
+
+theorem q110_found : q110.found = true := by decide +kernel
+
+/-- EUWA2018 section-3, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, ss. 25(2)(a). Found in section-25 of its enacted text. -/
+def q111 : Quotation where
+  into := "EUWA2018 section-3"
+  source := "ukpga/2020/1"
+  via := "ss. 25(2)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) in subsection (1) for “exit day”, in both places where it appears, substitute “IP completion day”,"
+
+theorem q111_found : q111.found = true := by decide +kernel
+
+/-- EUWA2018 section-3, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, ss. 25(2)(a). Found in section-25 of its enacted text. -/
+def q112 : Quotation where
+  into := "EUWA2018 section-3"
+  source := "ukpga/2020/1"
+  via := "ss. 25(2)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) in subsection (1) for “exit day”, in both places where it appears, substitute “IP completion day”,"
+
+theorem q112_found : q112.found = true := by decide +kernel
+
+/-- EUWA2018 section-3, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, ss. 25(2)(b)(i). Found in section-25 of its enacted text. -/
+def q113 : Quotation where
+  into := "EUWA2018 section-3"
+  source := "ukpga/2020/1"
+  via := "ss. 25(2)(b)(i)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) in subsection (1) for “exit day”, in both places where it appears, substitute “IP completion day”,"
+
+theorem q113_found : q113.found = true := by decide +kernel
+
+/-- EUWA2018 section-3, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, ss. 25(2)(b)(ii). Found in section-25 of its enacted text. -/
+def q114 : Quotation where
+  into := "EUWA2018 section-3"
+  source := "ukpga/2020/1"
+  via := "ss. 25(2)(b)(ii)"
+  parts := [words!"\n(ai) it is applicable to and in the United Kingdom by virtue of Part 4 of the withdrawal agreement,\n(bi) it neither has effect nor is to have effect by virtue of section 7A or 7B,"]
+  excerpt := words!"(ai) it is applicable to and in the United Kingdom by virtue of Part 4 of the withdrawal agreement,\n(bi) it neither has effect nor is to have effect by virtue of section 7A or 7B,"
+
+theorem q114_found : q114.found = true := by decide +kernel
+
+/-- EUWA2018 section-3, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, ss. 25(2)(c)(i). Found in section-25 of its enacted text. -/
+def q115 : Quotation where
+  into := "EUWA2018 section-3"
+  source := "ukpga/2020/1"
+  via := "ss. 25(2)(c)(i)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) in subsection (1) for “exit day”, in both places where it appears, substitute “IP completion day”,"
+
+theorem q115_found : q115.found = true := by decide +kernel
+
+/-- EUWA2018 section-3, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, ss. 25(2)(c)(ii). Found in section-25 of its enacted text. -/
+def q116 : Quotation where
+  into := "EUWA2018 section-3"
+  source := "ukpga/2020/1"
+  via := "ss. 25(2)(c)(ii)"
+  parts := [words!"\n(ai) it is applicable to and in the United Kingdom by virtue of Part 4 of the withdrawal agreement,\n(bi) it neither has effect nor is to have effect by virtue of section 7A or 7B,"]
+  excerpt := words!"(ai) it is applicable to and in the United Kingdom by virtue of Part 4 of the withdrawal agreement,\n(bi) it neither has effect nor is to have effect by virtue of section 7A or 7B,"
+
+theorem q116_found : q116.found = true := by decide +kernel
+
+/-- EUWA2018 section-3, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, ss. 25(2)(d). Found in section-25 of its enacted text. -/
+def q117 : Quotation where
+  into := "EUWA2018 section-3"
+  source := "ukpga/2020/1"
+  via := "ss. 25(2)(d)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) in subsection (1) for “exit day”, in both places where it appears, substitute “IP completion day”,"
+
+theorem q117_found : q117.found = true := by decide +kernel
+
+/-- EUWA2018 section-3, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, ss. 25(2)(d). Found in section-25 of its enacted text. -/
+def q118 : Quotation where
+  into := "EUWA2018 section-3"
+  source := "ukpga/2020/1"
+  via := "ss. 25(2)(d)"
+  parts := [words!" and so far as—\n(i) it is applicable to and in the United Kingdom by virtue of Part 4 of the withdrawal agreement, and\n(ii) it neither has effect nor is to have effect by virtue of section 7A or 7B"]
+  excerpt := words!"IP completion day and so far as—\n(i) it is applicable to and in the United Kingdom by virtue of Part 4 of the withdrawal agreement, and\n(ii) it neither has effect nor is to have effect by virtue of section 7A or 7B"
+
+theorem q118_found : q118.found = true := by decide +kernel
+
+/-- EUWA2018 section-3, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, ss. 25(2)(e). Found in section-25 of its enacted text. -/
+def q119 : Quotation where
+  into := "EUWA2018 section-3"
+  source := "ukpga/2020/1"
+  via := "ss. 25(2)(e)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) in subsection (1) for “exit day”, in both places where it appears, substitute “IP completion day”,"
+
+theorem q119_found : q119.found = true := by decide +kernel
+
+/-- EUWA2018 section-3, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, ss. 25(2)(e). Found in section-25 of its enacted text. -/
+def q120 : Quotation where
+  into := "EUWA2018 section-3"
+  source := "ukpga/2020/1"
+  via := "ss. 25(2)(e)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) in subsection (1) for “exit day”, in both places where it appears, substitute “IP completion day”,"
+
+theorem q120_found : q120.found = true := by decide +kernel
+
+/-- EUWA2018 section-3, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, ss. 25(2)(e). Found in section-25 of its enacted text. -/
+def q121 : Quotation where
+  into := "EUWA2018 section-3"
+  source := "ukpga/2020/1"
+  via := "ss. 25(2)(e)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) in subsection (1) for “exit day”, in both places where it appears, substitute “IP completion day”,"
+
+theorem q121_found : q121.found = true := by decide +kernel
+
+/-- EUWA2018 section-3, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, ss. 25(2)(e). Found in section-25 of its enacted text. -/
+def q122 : Quotation where
+  into := "EUWA2018 section-3"
+  source := "ukpga/2020/1"
+  via := "ss. 25(2)(e)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) in subsection (1) for “exit day”, in both places where it appears, substitute “IP completion day”,"
+
+theorem q122_found : q122.found = true := by decide +kernel
+
+/-- EUWA2018 section-3, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, ss. 25(2)(f). Found in section-25 of its enacted text. -/
+def q123 : Quotation where
+  into := "EUWA2018 section-3"
+  source := "ukpga/2020/1"
+  via := "ss. 25(2)(f)"
+  parts := [words!" and section 5A (savings and incorporation: supplementary)"]
+  excerpt := words!"(c) in subsection (3) after “incorporation)” insert “and section 5A (savings and incorporation: supplementary)”."
+
+theorem q123_found : q123.found = true := by decide +kernel
+
+/-- EUWA2018 section-4, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, ss. 25(3)(a). Found in section-25 of its enacted text. -/
+def q124 : Quotation where
+  into := "EUWA2018 section-4"
+  source := "ukpga/2020/1"
+  via := "ss. 25(3)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) in subsection (1) for “exit day”, in both places where it appears, substitute “IP completion day”,"
+
+theorem q124_found : q124.found = true := by decide +kernel
+
+/-- EUWA2018 section-4, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, ss. 25(3)(a). Found in section-25 of its enacted text. -/
+def q125 : Quotation where
+  into := "EUWA2018 section-4"
+  source := "ukpga/2020/1"
+  via := "ss. 25(3)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) in subsection (1) for “exit day”, in both places where it appears, substitute “IP completion day”,"
+
+theorem q125_found : q125.found = true := by decide +kernel
+
+/-- EUWA2018 section-4, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, ss. 25(3)(b)(i). Found in section-25 of its enacted text. -/
+def q126 : Quotation where
+  into := "EUWA2018 section-4"
+  source := "ukpga/2020/1"
+  via := "ss. 25(3)(b)(i)"
+  parts := [words!"\n(aa) are, or are to be, recognised and available in domestic law (and enforced, allowed and followed accordingly) by virtue of section 7A or 7B,"]
+  excerpt := words!"(aa) are, or are to be, recognised and available in domestic law (and enforced, allowed and followed accordingly) by virtue of section 7A or 7B,"
+
+theorem q126_found : q126.found = true := by decide +kernel
+
+/-- EUWA2018 section-4, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, ss. 25(3)(b)(ii). Found in section-25 of its enacted text. -/
+def q127 : Quotation where
+  into := "EUWA2018 section-4"
+  source := "ukpga/2020/1"
+  via := "ss. 25(3)(b)(ii)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) in subsection (1) for “exit day”, in both places where it appears, substitute “IP completion day”,"
+
+theorem q127_found : q127.found = true := by decide +kernel
+
+/-- EUWA2018 section-4, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, ss. 25(3)(c). Found in section-25 of its enacted text. -/
+def q128 : Quotation where
+  into := "EUWA2018 section-4"
+  source := "ukpga/2020/1"
+  via := "ss. 25(3)(c)"
+  parts := [words!" and section 5A (savings and incorporation: supplementary)"]
+  excerpt := words!"(c) in subsection (3) after “incorporation)” insert “and section 5A (savings and incorporation: supplementary)”."
+
+theorem q128_found : q128.found = true := by decide +kernel
+
+/-- EUWA2018 section-5, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, ss. 25(4)(b). Found in section-25 of its enacted text. -/
+def q129 : Quotation where
+  into := "EUWA2018 section-5"
+  source := "ukpga/2020/1"
+  via := "ss. 25(4)(b)"
+  parts := [words!"\n(7) Subsections (1) to (6) and Schedule 1 are subject to relevant separation agreement law (for which see section 7C)."]
+  excerpt := words!"(7) Subsections (1) to (6) and Schedule 1 are subject to relevant separation agreement law (for which see section 7C)."
+
+theorem q129_found : q129.found = true := by decide +kernel
+
+/-- EUWA2018 section-5, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, ss. 25(4)(a). Found in section-25 of its enacted text. -/
+def q130 : Quotation where
+  into := "EUWA2018 section-5"
+  source := "ukpga/2020/1"
+  via := "ss. 25(4)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) in subsection (1) for “exit day”, in both places where it appears, substitute “IP completion day”,"
+
+theorem q130_found : q130.found = true := by decide +kernel
+
+/-- EUWA2018 section-5, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, ss. 25(4)(a). Found in section-25 of its enacted text. -/
+def q131 : Quotation where
+  into := "EUWA2018 section-5"
+  source := "ukpga/2020/1"
+  via := "ss. 25(4)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) in subsection (1) for “exit day”, in both places where it appears, substitute “IP completion day”,"
+
+theorem q131_found : q131.found = true := by decide +kernel
+
+/-- EUWA2018 section-5, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, ss. 25(4)(a). Found in section-25 of its enacted text. -/
+def q132 : Quotation where
+  into := "EUWA2018 section-5"
+  source := "ukpga/2020/1"
+  via := "ss. 25(4)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) in subsection (1) for “exit day”, in both places where it appears, substitute “IP completion day”,"
+
+theorem q132_found : q132.found = true := by decide +kernel
+
+/-- EUWA2018 section-5, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, ss. 25(4)(a). Found in section-25 of its enacted text. -/
+def q133 : Quotation where
+  into := "EUWA2018 section-5"
+  source := "ukpga/2020/1"
+  via := "ss. 25(4)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) in subsection (1) for “exit day”, in both places where it appears, substitute “IP completion day”,"
+
+theorem q133_found : q133.found = true := by decide +kernel
+
+/-- EUWA2018 section-5, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, ss. 25(4)(a). Found in section-25 of its enacted text. -/
+def q134 : Quotation where
+  into := "EUWA2018 section-5"
+  source := "ukpga/2020/1"
+  via := "ss. 25(4)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) in subsection (1) for “exit day”, in both places where it appears, substitute “IP completion day”,"
+
+theorem q134_found : q134.found = true := by decide +kernel
+
+/-- EUWA2018 section-5, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, ss. 25(4)(a). Found in section-25 of its enacted text. -/
+def q135 : Quotation where
+  into := "EUWA2018 section-5"
+  source := "ukpga/2020/1"
+  via := "ss. 25(4)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) in subsection (1) for “exit day”, in both places where it appears, substitute “IP completion day”,"
+
+theorem q135_found : q135.found = true := by decide +kernel
+
+/-- EUWA2018 section-5, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, ss. 25(4)(a). Found in section-25 of its enacted text. -/
+def q136 : Quotation where
+  into := "EUWA2018 section-5"
+  source := "ukpga/2020/1"
+  via := "ss. 25(4)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) in subsection (1) for “exit day”, in both places where it appears, substitute “IP completion day”,"
+
+theorem q136_found : q136.found = true := by decide +kernel
+
+/-- EUWA2018 section-5, 2024-01-01: Retained EU Law (Revocation and Reform) Act 2023, ss. 3(1). Found in section-3 of its enacted text. -/
+def q137 : Quotation where
+  into := "EUWA2018 section-5"
+  source := "ukpga/2023/28"
+  via := "ss. 3(1)"
+  parts := [words!"part of domestic law.\nThis applies after the end of 2023, in relation"]
+  excerpt := words!"(A1) The principle of the supremacy of EU law is not part of domestic law.\nThis applies after the end of 2023, in relation to any enactment or rule of law (whenever passed or made)."
+
+theorem q137_found : q137.found = true := by decide +kernel
+
+/-- EUWA2018 section-5, 2024-01-01: Retained EU Law (Revocation and Reform) Act 2023, ss. 3(1). Found in section-3 of its enacted text. -/
+def q138 : Quotation where
+  into := "EUWA2018 section-5"
+  source := "ukpga/2023/28"
+  via := "ss. 3(1)"
+  parts := [words!"so far as possible, be read and given effect in a way which is compatible with all domestic enactments, and\n(b) is subject to all domestic enactments, so far as it is incompatible with them.\n(A3) Subsection (A2) is subject to—\n(a) section 186"]
+  excerpt := words!"(a) must, so far as possible, be read and given effect in a way which is compatible with all domestic enactments, and\n(b) is subject to all domestic enactments, so far as it is incompatible with them.\n(A3) Subsection (A2) is subject to—\n(a) section 186 of the Data Protection Act 2018 (data subject’s rights and other prohibitions and restrictions);"
+
+theorem q138_found : q138.found = true := by decide +kernel
+
+/-- EUWA2018 section-5, 2024-01-01: Retained EU Law (Revocation and Reform) Act 2023, ss. 4(2)(a). Found in section-4 of its enacted text. -/
+def q139 : Quotation where
+  into := "EUWA2018 section-5"
+  source := "ukpga/2023/28"
+  via := "ss. 4(2)(a)"
+  parts := [words!"is part of domestic law"]
+  excerpt := words!"(A4) No general principle of EU law is part of domestic law after the end of 2023."
+
+theorem q139_found : q139.found = true := by decide +kernel
+
+/-- EUWA2018 section-5, 2025-08-20: Data (Use and Access) Act 2025, ss. 106(6)(a). Found in section-106 of its enacted text. -/
+def q140 : Quotation where
+  into := "EUWA2018 section-5"
+  source := "ukpga/2025/18"
+  via := "ss. 106(6)(a)"
+  parts := [words!"sections 183A and"]
+  excerpt := words!"(a) for “section” substitute “sections 183A and”,"
+
+theorem q140_found : q140.found = true := by decide +kernel
+
+/-- EUWA2018 section-5, 2025-08-20: Data (Use and Access) Act 2025, ss. 106(6)(b). Found in section-106 of its enacted text. -/
+def q141 : Quotation where
+  into := "EUWA2018 section-5"
+  source := "ukpga/2025/18"
+  via := "ss. 106(6)(b)"
+  parts := [words!"protection of prohibitions, restrictions and "]
+  excerpt := words!"(b) for “(data subject’s rights and other prohibitions and restrictions)” substitute “(protection of prohibitions, restrictions and data subject’s rights)”, and"
+
+theorem q141_found : q141.found = true := by decide +kernel
+
+/-- EUWA2018 section-5A, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, ss. 25(5). Found in section-25 of its enacted text. -/
+def q142 : Quotation where
+  into := "EUWA2018 section-5A"
+  source := "ukpga/2020/1"
+  via := "ss. 25(5)"
+  parts := [words!"The fact that anything which continues to be, or forms part of, domestic law on or after IP completion day by virtue of section 2, 3 or 4 has an effect immediately before IP completion day which is time-limited by reference to the implementation period does not prevent it from having an indefinite effect on and after IP completion day by virtue of section 2, 3 or 4."]
+  excerpt := words!"5A The fact that anything which continues to be, or forms part of, domestic law on or after IP completion day by virtue of section 2, 3 or 4 has an effect immediately before IP completion day which is time-limited by reference to the implementation period does not prevent it from having an indefinite effect on and after IP completion day by virtue of section 2, 3 or 4."
+
+theorem q142_found : q142.found = true := by decide +kernel
+
+/-- EUWA2018 section-6, 2020-01-30: European Union (Withdrawal Agreement) Act 2020, ss. 26(1)(a). Found in section-26 of its enacted text. -/
+def q143 : Quotation where
+  into := "EUWA2018 section-6"
+  source := "ukpga/2020/1"
+  via := "ss. 26(1)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) for “exit day”, wherever it appears, substitute “IP completion day”,"
+
+theorem q143_found : q143.found = true := by decide +kernel
+
+/-- EUWA2018 section-6, 2020-01-30: European Union (Withdrawal Agreement) Act 2020, ss. 26(1)(a). Found in section-26 of its enacted text. -/
+def q144 : Quotation where
+  into := "EUWA2018 section-6"
+  source := "ukpga/2020/1"
+  via := "ss. 26(1)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) for “exit day”, wherever it appears, substitute “IP completion day”,"
+
+theorem q144_found : q144.found = true := by decide +kernel
+
+/-- EUWA2018 section-6, 2020-01-30: European Union (Withdrawal Agreement) Act 2020, ss. 26(1)(a). Found in section-26 of its enacted text. -/
+def q145 : Quotation where
+  into := "EUWA2018 section-6"
+  source := "ukpga/2020/1"
+  via := "ss. 26(1)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) for “exit day”, wherever it appears, substitute “IP completion day”,"
+
+theorem q145_found : q145.found = true := by decide +kernel
+
+/-- EUWA2018 section-6, 2020-01-30: European Union (Withdrawal Agreement) Act 2020, ss. 26(1)(a). Found in section-26 of its enacted text. -/
+def q146 : Quotation where
+  into := "EUWA2018 section-6"
+  source := "ukpga/2020/1"
+  via := "ss. 26(1)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) for “exit day”, wherever it appears, substitute “IP completion day”,"
+
+theorem q146_found : q146.found = true := by decide +kernel
+
+/-- EUWA2018 section-6, 2020-01-30: European Union (Withdrawal Agreement) Act 2020, ss. 26(1)(a). Found in section-26 of its enacted text. -/
+def q147 : Quotation where
+  into := "EUWA2018 section-6"
+  source := "ukpga/2020/1"
+  via := "ss. 26(1)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) for “exit day”, wherever it appears, substitute “IP completion day”,"
+
+theorem q147_found : q147.found = true := by decide +kernel
+
+/-- EUWA2018 section-6, 2020-01-30: European Union (Withdrawal Agreement) Act 2020, ss. 26(1)(b). Found in section-26 of its enacted text. -/
+def q148 : Quotation where
+  into := "EUWA2018 section-6"
+  source := "ukpga/2020/1"
+  via := "ss. 26(1)(b)"
+  parts := [words!"\n(ba) a relevant court or relevant tribunal is not bound by any retained EU case law so far as is provided for by regulations under subsection (5A),"]
+  excerpt := words!"(ba) a relevant court or relevant tribunal is not bound by any retained EU case law so far as is provided for by regulations under subsection (5A),"
+
+theorem q148_found : q148.found = true := by decide +kernel
+
+/-- EUWA2018 section-6, 2020-01-30: European Union (Withdrawal Agreement) Act 2020, ss. 26(1)(c). Found in section-26 of its enacted text. -/
+def q149 : Quotation where
+  into := "EUWA2018 section-6"
+  source := "ukpga/2020/1"
+  via := "ss. 26(1)(c)"
+  parts := [words!" by virtue of subsection (4)(a) or (b)"]
+  excerpt := words!"(c) in subsection (5) after “EU case law” insert “by virtue of subsection (4)(a) or (b)”,"
+
+theorem q149_found : q149.found = true := by decide +kernel
+
+/-- EUWA2018 section-6, 2020-01-30: European Union (Withdrawal Agreement) Act 2020, ss. 26(1)(d) (read one place over). Found in section-26 of its enacted text. -/
+def q150 : Quotation where
+  into := "EUWA2018 section-6"
+  source := "ukpga/2020/1"
+  via := "ss. 26(1)(d)"
+  parts := [words!"(5A) A Minister of the Crown may by regulations provide for—\n(a) a court or tribunal to be a relevant court or (as the case may be) a relevant tribunal for the purposes of this section,\n(b) the extent to which, or circumstances in which, a relevant court or relevant tribunal is not to be bound by retained EU case law,\n(c) the test which a relevant court or relevant tribunal must apply in deciding whether to depart from any retained EU case law, or\n(d) considerations which are to be relevant to—\n(i) the Supreme Court or the High Court of Justiciary in applying the test mentioned in subsection (5), or\n(ii) a relevant court or relevant tribunal in applying any test provided for by virtue of paragraph (c) above.\n(5B) Regulations under subsection (5A) may (among other things) provide for—\n(a) the High Court of Justiciary to be a relevant court when sitting otherwise than as mentioned in subsection (4)(b)(i) and (ii),\n(b) the extent to which, or circumstances in which, a relevant court or relevant tribunal not being bound by retained EU case law includes (or does not include) that court or tribunal not being bound by retained domestic case law which relates to retained EU case law,\n(c) other matters arising in relation to retained domestic case law which relates to retained EU case law (including by making provision of a kind which could be made in relation to retained EU case law), or\n(d) the test mentioned in paragraph (c) of subsection (5A) or the considerations mentioned in paragraph (d) of that subsection to be determined (whether with or without the consent of a Minister of the Crown) by a person mentioned in subsection (5C)(a) to (e) or by more than one of those persons acting jointly.\n(5C) Before making regulations under subsection (5A), a Minister of the Crown must consult—\n(a) the President of the Supreme Court,\n(b) the Lord Chief Justice of England and Wales,\n(c) the Lord President of the Court of Session,\n(d) the Lord Chief Justice of Northern Ireland,\n(e) the Senior President of Tribunals, and\n(f) such other persons as the Minister of the Crown considers appropriate.\n(5D) No regulations may be made under subsection (5A) after IP completion day.\n"]
+  excerpt := words!"(5A) A Minister of the Crown may by regulations provide for—\n(a) a court or tribunal to be a relevant court or (as the case may be) a relevant tribunal for the purposes of this section,\n(b) the extent to which, or circumstances in which, a relevant court or relevant tribunal is not to be bound by retained EU case law,\n(c) the test which a relevant court or relevant tribunal must apply in deciding whether to depart from any retained EU case law, or\n(d) considerations which are to be relevant to—\n(i) the Supreme Court or the High Court of Justiciary in applying the test mentioned in subsection (5), or\n(ii) a relevant court or relevant tribunal in applying any test provided for by virtue of paragraph (c) above.\n(5B) Regulations under subsection (5A) may (among other things) provide for—\n(a) the High Court of Justiciary to be a relevant court when sitting otherwise than as mentioned in subsection (4)(b)(i) and (ii),\n(b) the extent to which, or circumstances in which, a relevant court or relevant tribunal not being bound by retained EU case law includes (or does not include) that court or tribunal not being bound by retained domestic case law which relates to retained EU case law,\n(c) other matters arising in relation to retained domestic case law which relates to retained EU case law (including by making provision of a kind which could be made in relation to retained EU case law), or\n(d) the test mentioned in paragraph (c) of subsection (5A) or the considerations mentioned in paragraph (d) of that subsection to be determined (whether with or without the consent of a Minister of the Crown) by a person mentioned in subsection (5C)(a) to (e) or by more than one of those persons acting jointly.\n(5C) Before making regulations under subsection (5A), a Minister of the Crown must consult—\n(a) the President of the Supreme Court,\n(b) the Lord Chief Justice of England and Wales,\n(c) the Lord President of the Court of Session,\n(d) the Lord Chief Justice of Northern Ireland,\n(e) the Senior President of Tribunals, and\n(f) such other persons as the Minister of the Crown considers appropriate.\n(5D) No regulations may be made under subsection (5A) after IP completion day."
+
+theorem q150_found : q150.found = true := by decide +kernel
+
+/-- EUWA2018 section-6, 2020-01-30: European Union (Withdrawal Agreement) Act 2020, ss. 26(1)(a). Found in section-26 of its enacted text. -/
+def q151 : Quotation where
+  into := "EUWA2018 section-6"
+  source := "ukpga/2020/1"
+  via := "ss. 26(1)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) for “exit day”, wherever it appears, substitute “IP completion day”,"
+
+theorem q151_found : q151.found = true := by decide +kernel
+
+/-- EUWA2018 section-6, 2020-01-30: European Union (Withdrawal Agreement) Act 2020, ss. 26(1)(e). Found in section-26 of its enacted text. -/
+def q152 : Quotation where
+  into := "EUWA2018 section-6"
+  source := "ukpga/2020/1"
+  via := "ss. 26(1)(e)"
+  parts := [words!".\n(6A) Subsections (1) to (6) are subject to relevant separation agreement law (for which see section 7C)"]
+  excerpt := words!"(6A) Subsections (1) to (6) are subject to relevant separation agreement law (for which see section 7C)."
+
+theorem q152_found : q152.found = true := by decide +kernel
+
+/-- EUWA2018 section-6, 2020-01-30: European Union (Withdrawal Agreement) Act 2020, ss. 26(1)(a). Found in section-26 of its enacted text. -/
+def q153 : Quotation where
+  into := "EUWA2018 section-6"
+  source := "ukpga/2020/1"
+  via := "ss. 26(1)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) for “exit day”, wherever it appears, substitute “IP completion day”,"
+
+theorem q153_found : q153.found = true := by decide +kernel
+
+/-- EUWA2018 section-6, 2020-01-30: European Union (Withdrawal Agreement) Act 2020, ss. 26(1)(a). Found in section-26 of its enacted text. -/
+def q154 : Quotation where
+  into := "EUWA2018 section-6"
+  source := "ukpga/2020/1"
+  via := "ss. 26(1)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) for “exit day”, wherever it appears, substitute “IP completion day”,"
+
+theorem q154_found : q154.found = true := by decide +kernel
+
+/-- EUWA2018 section-6, 2020-01-30: European Union (Withdrawal Agreement) Act 2020, ss. 26(1)(a). Found in section-26 of its enacted text. -/
+def q155 : Quotation where
+  into := "EUWA2018 section-6"
+  source := "ukpga/2020/1"
+  via := "ss. 26(1)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) for “exit day”, wherever it appears, substitute “IP completion day”,"
+
+theorem q155_found : q155.found = true := by decide +kernel
+
+/-- EUWA2018 section-6, 2020-01-30: European Union (Withdrawal Agreement) Act 2020, ss. 26(1)(a). Found in section-26 of its enacted text. -/
+def q156 : Quotation where
+  into := "EUWA2018 section-6"
+  source := "ukpga/2020/1"
+  via := "ss. 26(1)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) for “exit day”, wherever it appears, substitute “IP completion day”,"
+
+theorem q156_found : q156.found = true := by decide +kernel
+
+/-- EUWA2018 section-7, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 40(2). Found in schedule-5-paragraph-40 of its enacted text. -/
+def q157 : Quotation where
+  into := "EUWA2018 section-7"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 40(2)"
+  parts := [words!") or 1B(2)"]
+  excerpt := words!"(2) In subsection (1)(b) for “section 2” substitute “section 1A(2) or 1B(2)”."
+
+theorem q157_found : q157.found = true := by decide +kernel
+
+/-- EUWA2018 section-7, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 40(5). Found in schedule-5-paragraph-40 of its enacted text. -/
+def q158 : Quotation where
+  into := "EUWA2018 section-7"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 40(5)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) was, immediately before IP completion day, primary legislation of a particular kind, subordinate legislation of a particular kind or another enactment of a particular kind, and"
+
+theorem q158_found : q158.found = true := by decide +kernel
+
+/-- EUWA2018 section-7, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 40(5). Found in schedule-5-paragraph-40 of its enacted text. -/
+def q159 : Quotation where
+  into := "EUWA2018 section-7"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 40(5)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) was, immediately before IP completion day, primary legislation of a particular kind, subordinate legislation of a particular kind or another enactment of a particular kind, and"
+
+theorem q159_found : q159.found = true := by decide +kernel
+
+/-- EUWA2018 section-7, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 40(5). Found in schedule-5-paragraph-40 of its enacted text. -/
+def q160 : Quotation where
+  into := "EUWA2018 section-7"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 40(5)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) was, immediately before IP completion day, primary legislation of a particular kind, subordinate legislation of a particular kind or another enactment of a particular kind, and"
+
+theorem q160_found : q160.found = true := by decide +kernel
+
+/-- EUWA2018 section-7, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 40(2). Found in schedule-5-paragraph-40 of its enacted text. -/
+def q161 : Quotation where
+  into := "EUWA2018 section-7"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 40(2)"
+  parts := [words!") or 1B(2)"]
+  excerpt := words!"(2) In subsection (1)(b) for “section 2” substitute “section 1A(2) or 1B(2)”."
+
+theorem q161_found : q161.found = true := by decide +kernel
+
+/-- EUWA2018 section-7, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 40(5). Found in schedule-5-paragraph-40 of its enacted text. -/
+def q162 : Quotation where
+  into := "EUWA2018 section-7"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 40(5)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) was, immediately before IP completion day, primary legislation of a particular kind, subordinate legislation of a particular kind or another enactment of a particular kind, and"
+
+theorem q162_found : q162.found = true := by decide +kernel
+
+/-- EUWA2018 section-7, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 40(5). Found in schedule-5-paragraph-40 of its enacted text. -/
+def q163 : Quotation where
+  into := "EUWA2018 section-7"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 40(5)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) was, immediately before IP completion day, primary legislation of a particular kind, subordinate legislation of a particular kind or another enactment of a particular kind, and"
+
+theorem q163_found : q163.found = true := by decide +kernel
+
+/-- EUWA2018 section-7, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 40(5). Found in schedule-5-paragraph-40 of its enacted text. -/
+def q164 : Quotation where
+  into := "EUWA2018 section-7"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 40(5)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) was, immediately before IP completion day, primary legislation of a particular kind, subordinate legislation of a particular kind or another enactment of a particular kind, and"
+
+theorem q164_found : q164.found = true := by decide +kernel
+
+/-- EUWA2018 section-7, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 40(3) (read one place over). Found in schedule-5-paragraph-40 of its enacted text. -/
+def q165 : Quotation where
+  into := "EUWA2018 section-7"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 40(3)"
+  parts := [words!".\n(1A) Anything which—\n(a) was, immediately before IP completion day, primary legislation of a particular kind, subordinate legislation of a particular kind or another enactment of a particular kind, and\n(b) continues to be domestic law on and after IP completion day by virtue of section 2,\ncontinues to be domestic law as an enactment of the same kind"]
+  excerpt := words!"(1A) Anything which—\n(a) was, immediately before IP completion day, primary legislation of a particular kind, subordinate legislation of a particular kind or another enactment of a particular kind, and\n(b) continues to be domestic law on and after IP completion day by virtue of section 2,\ncontinues to be domestic law as an enactment of the same kind."
+
+theorem q165_found : q165.found = true := by decide +kernel
+
+/-- EUWA2018 section-7, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 40(4)(b) (read one place over). Found in schedule-5-paragraph-40 of its enacted text. -/
+def q166 : Quotation where
+  into := "EUWA2018 section-7"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 40(4)(b)"
+  parts := [words!",\n(ba) section 7C (status of case law of European Court etc. in relation to retained EU law which is relevant separation agreement law)"]
+  excerpt := words!"(ba) section 7C (status of case law of European Court etc. in relation to retained EU law which is relevant separation agreement law),"
+
+theorem q166_found : q166.found = true := by decide +kernel
+
+/-- EUWA2018 section-7, 2023-06-29: Retained EU Law (Revocation and Reform) Act 2023, Sch. 3 para. 13. Found in schedule-3-paragraph-13 of its enacted text. -/
+def q167 : Quotation where
+  into := "EUWA2018 section-7"
+  source := "ukpga/2023/28"
+  via := "Sch. 3 para. 13"
+  parts := [words!"EU legislation, and anything which is retained"]
+  excerpt := words!"(4A) Retained direct EU legislation, and anything which is retained EU law by virtue of section 4, may only be modified by—"
+
+theorem q167_found : q167.found = true := by decide +kernel
+
+/-- EUWA2018 section-7, 2023-06-29: Retained EU Law (Revocation and Reform) Act 2023, Sch. 3 para. 13. Found in schedule-3-paragraph-13 of its enacted text. -/
+def q168 : Quotation where
+  into := "EUWA2018 section-7"
+  source := "ukpga/2023/28"
+  via := "Sch. 3 para. 13"
+  parts := [words!"law by virtue of section 4, may only"]
+  excerpt := words!"(4A) Retained direct EU legislation, and anything which is retained EU law by virtue of section 4, may only be modified by—"
+
+theorem q168_found : q168.found = true := by decide +kernel
+
+/-- EUWA2018 section-7A, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, ss. 5. Found in section-5 of its enacted text. -/
+def q169 : Quotation where
+  into := "EUWA2018 section-7A"
+  source := "ukpga/2020/1"
+  via := "ss. 5"
+  parts := [words!"(1) Subsection (2) applies to—\n(a) all such rights, powers, liabilities, obligations and restrictions from time to time created or arising by or under the withdrawal agreement, and\n(b) all such remedies and procedures from time to time provided for by or under the withdrawal agreement,\nas in accordance with the withdrawal agreement are without further enactment to be given legal effect or used in the United Kingdom.\n(2) The rights, powers, liabilities, obligations, restrictions, remedies and procedures concerned are to be—\n(a) recognised and available in domestic law, and\n(b) enforced, allowed and followed accordingly.\n(3) Every enactment (including an enactment contained in this Act) is to be read and has effect subject to subsection (2).\n(4) This section does not apply in relation to Part 4 of the withdrawal agreement so far as section 2(1) of the European Communities Act 1972 applies in relation to that Part.\n(5) See also (among other things)—\n(a) Part 3 of the European Union (Withdrawal Agreement) Act 2020 (further provision about citizens' rights),\n(b) section 20 of that Act (financial provision),\n(c) section 7C of this Act (interpretation of law relating to withdrawal agreement etc.),\n(d) section 8B of this Act (power in connection with certain other separation issues),\n(e) section 8C of this Act (power in connection with the Protocol on Ireland/Northern Ireland in withdrawal agreement), and\n(f) Parts 1B and 1C of Schedule 2 to this Act (powers involving devolved authorities in connection with certain other separation issues and the Ireland/Northern Ireland Protocol)."]
+  excerpt := words!"(1) Subsection (2) applies to—\n(a) all such rights, powers, liabilities, obligations and restrictions from time to time created or arising by or under the withdrawal agreement, and\n(b) all such remedies and procedures from time to time provided for by or under the withdrawal agreement,\nas in accordance with the withdrawal agreement are without further enactment to be given legal effect or used in the United Kingdom.\n(2) The rights, powers, liabilities, obligations, restrictions, remedies and procedures concerned are to be—\n(a) recognised and available in domestic law, and\n(b) enforced, allowed and followed accordingly.\n(3) Every enactment (including an enactment contained in this Act) is to be read and has effect subject to subsection (2).\n(4) This section does not apply in relation to Part 4 of the withdrawal agreement so far as section 2(1) of the European Communities Act 1972 applies in relation to that Part.\n(5) See also (among other things)—\n(a) Part 3 of the European Union (Withdrawal Agreement) Act 2020 (further provision about citizens’ rights),\n(b) section 20 of that Act (financial provision),\n(c) section 7C of this Act (interpretation of law relating to withdrawal agreement etc.),\n(d) section 8B of this Act (power in connection with certain other separation issues),\n(e) section 8C of this Act (power in connection with the Protocol on Ireland/Northern Ireland in withdrawal agreement), and\n(f) Parts 1B and 1C of Schedule 2 to this Act (powers involving devolved authorities in connection with certain other separation issues and the Ireland/Northern Ireland Protocol)."
+
+theorem q169_found : q169.found = true := by decide +kernel
+
+/-- EUWA2018 section-7A, 2024-02-20: The Windsor Framework (Constitutional Status of Northern Ireland) Regulations 2024, 3(2). Found in regulation-3 of its made text. -/
+def q170 : Quotation where
+  into := "EUWA2018 section-7A"
+  source := "uksi/2024/164"
+  via := "3(2)"
+  parts := [words!".\n(3A) The following provide for the application in Northern Ireland of EU law relating to the trade in goods necessary for the functioning of the Windsor Framework in the withdrawal agreement to be subject to democratic consent and scrutiny—\n(a) Articles 13 and 18 of that Framework, and\n(b) Part 5A of the Northern Ireland Act 1998"]
+  excerpt := words!"(3A) The following provide for the application in Northern Ireland of EU law relating to the trade in goods necessary for the functioning of the Windsor Framework in the withdrawal agreement to be subject to democratic consent and scrutiny—\n(a) Articles 13 and 18 of that Framework, and\n(b) Part 5A of the Northern Ireland Act 1998."
+
+theorem q170_found : q170.found = true := by decide +kernel
+
+/-- EUWA2018 section-7A, 2026-11-12: The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026, 2(2)(a). Found in regulation-2 of its made text. -/
+def q171 : Quotation where
+  into := "EUWA2018 section-7A"
+  source := "uksi/2026/1186"
+  via := "2(2)(a)"
+  parts := [words!"Windsor Framework"]
+  excerpt := words!"(a) in paragraph (e), for “Protocol on Ireland/Northern Ireland” substitute “Windsor Framework”;"
+
+theorem q171_found : q171.found = true := by decide +kernel
+
+/-- EUWA2018 section-7A, 2026-11-12: The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026, 2(2)(b). Found in regulation-2 of its made text. -/
+def q172 : Quotation where
+  into := "EUWA2018 section-7A"
+  source := "uksi/2026/1186"
+  via := "2(2)(b)"
+  parts := [words!"Windsor Framework"]
+  excerpt := words!"(a) in paragraph (e), for “Protocol on Ireland/Northern Ireland” substitute “Windsor Framework”;"
+
+theorem q172_found : q172.found = true := by decide +kernel
+
+/-- EUWA2018 section-7B, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, ss. 6. Found in section-6 of its enacted text. -/
+def q173 : Quotation where
+  into := "EUWA2018 section-7B"
+  source := "ukpga/2020/1"
+  via := "ss. 6"
+  parts := [words!"(1) Subsection (2) applies to all such rights, powers, liabilities, obligations, restrictions, remedies and procedures as—\n(a) would from time to time be created or arise, or (in the case of remedies or procedures) be provided for, by or under the EEA EFTA separation agreement or the Swiss citizens' rights agreement, and\n(b) would, in accordance with Article 4(1) of the withdrawal agreement, be required to be given legal effect or used in the United Kingdom without further enactment,\nif that Article were to apply in relation to the EEA EFTA separation agreement and the Swiss citizens' rights agreement, those agreements were part of EU law and the relevant EEA states and Switzerland were member States.\n(2) The rights, powers, liabilities, obligations, restrictions, remedies and procedures concerned are to be—\n(a) recognised and available in domestic law, and\n(b) enforced, allowed and followed accordingly.\n(3) Every enactment (other than section 7A but otherwise including an enactment contained in this Act) is to be read and has effect subject to subsection (2).\n(4) See also (among other things)—\n(a) Part 3 of the European Union (Withdrawal Agreement) Act 2020 (further provision about citizens' rights),\n(b) section 7C of this Act (interpretation of law relating to the EEA EFTA separation agreement and the Swiss citizens' rights agreement etc.),\n(c) section 8B of this Act (power in connection with certain other separation issues), and\n(d) Part 1B of Schedule 2 to this Act (powers involving devolved authorities in connection with certain other separation issues).\n(5) In this section “the relevant EEA states” means Norway, Iceland and Liechtenstein.\n(6) In this Act “EEA EFTA separation agreement” and “Swiss citizens' rights agreement” have the same meanings as in the European Union (Withdrawal Agreement) Act 2020 (see section 39(1) of that Act)."]
+  excerpt := words!"(1) Subsection (2) applies to all such rights, powers, liabilities, obligations, restrictions, remedies and procedures as—\n(a) would from time to time be created or arise, or (in the case of remedies or procedures) be provided for, by or under the EEA EFTA separation agreement or the Swiss citizens’ rights agreement, and\n(b) would, in accordance with Article 4(1) of the withdrawal agreement, be required to be given legal effect or used in the United Kingdom without further enactment,\nif that Article were to apply in relation to the EEA EFTA separation agreement and the Swiss citizens’ rights agreement, those agreements were part of EU law and the relevant EEA states and Switzerland were member States.\n(2) The rights, powers, liabilities, obligations, restrictions, remedies and procedures concerned are to be—\n(a) recognised and available in domestic law, and\n(b) enforced, allowed and followed accordingly.\n(3) Every enactment (other than section 7A but otherwise including an enactment contained in this Act) is to be read and has effect subject to subsection (2).\n(4) See also (among other things)—\n(a) Part 3 of the European Union (Withdrawal Agreement) Act 2020 (further provision about citizens’ rights),\n(b) section 7C of this Act (interpretation of law relating to the EEA EFTA separation agreement and the Swiss citizens’ rights agreement etc.),\n(c) section 8B of this Act (power in connection with certain other separation issues), and\n(d) Part 1B of Schedule 2 to this Act (powers involving devolved authorities in connection with certain other separation issues).\n(5) In this section “the relevant EEA states” means Norway, Iceland and Liechtenstein.\n(6) In this Act “EEA EFTA separation agreement” and “Swiss citizens’ rights agreement” have the same meanings as in the European Union (Withdrawal Agreement) Act 2020 (see section 39(1) of that Act)."
+
+theorem q173_found : q173.found = true := by decide +kernel
+
+/-- EUWA2018 section-7C, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, ss. 26(2). Found in section-26 of its enacted text. -/
+def q174 : Quotation where
+  into := "EUWA2018 section-7C"
+  source := "ukpga/2020/1"
+  via := "ss. 26(2)"
+  parts := [words!"(1) Any question as to the validity, meaning or effect of any relevant separation agreement law is to be decided, so far as they are applicable—\n(a) in accordance with the withdrawal agreement, the EEA EFTA separation agreement and the Swiss citizens' rights agreement, and\n(b) having regard (among other things) to the desirability of ensuring that, where one of those agreements makes provision which corresponds to provision made by another of those agreements, the effect of relevant separation agreement law in relation to the matters dealt with by the corresponding provision in each agreement is consistent.\n(2) See (among other things)—\n(a) Article 4 of the withdrawal agreement (methods and principles relating to the effect, the implementation and the application of the agreement),\n(b) Articles 158 and 160 of the withdrawal agreement (jurisdiction of the European Court in relation to Part 2 and certain provisions of Part 5 of the agreement),\n(c) Articles 12 and 13 of the Protocol on Ireland/Northern Ireland in the withdrawal agreement (implementation, application, supervision and enforcement of the Protocol and common provisions),\n(d) Article 4 of the EEA EFTA separation agreement (methods and principles relating to the effect, the implementation and the application of the agreement), and\n(e) Article 4 of the Swiss citizens' rights agreement (methods and principles relating to the effect, the implementation and the application of the agreement).\n(3) In this Act “relevant separation agreement law” means—\n(a) any of the following provisions or anything which is domestic law by virtue of any of them—\n(i) section 7A, 7B, 8B or 8C or Part 1B or 1C of Schedule 2 or this section, or\n(ii) Part 3, or section 20, of the European Union (Withdrawal Agreement) Act 2020 (citizens' rights and financial provision), or\n(b) anything not falling within paragraph (a) so far as it is domestic law for the purposes of, or otherwise within the scope of—\n(i) the withdrawal agreement (other than Part 4 of that agreement),\n(ii) the EEA EFTA separation agreement, or\n(iii) the Swiss citizens' rights agreement,\nas that body of law is added to or otherwise modified by or under this Act or by other domestic law from time to time."]
+  excerpt := words!"(1) Any question as to the validity, meaning or effect of any relevant separation agreement law is to be decided, so far as they are applicable—\n(a) in accordance with the withdrawal agreement, the EEA EFTA separation agreement and the Swiss citizens’ rights agreement, and\n(b) having regard (among other things) to the desirability of ensuring that, where one of those agreements makes provision which corresponds to provision made by another of those agreements, the effect of relevant separation agreement law in relation to the matters dealt with by the corresponding provision in each agreement is consistent.\n(2) See (among other things)—\n(a) Article 4 of the withdrawal agreement (methods and principles relating to the effect, the implementation and the application of the agreement),\n(b) Articles 158 and 160 of the withdrawal agreement (jurisdiction of the European Court in relation to Part 2 and certain provisions of Part 5 of the agreement),\n(c) Articles 12 and 13 of the Protocol on Ireland/Northern Ireland in the withdrawal agreement (implementation, application, supervision and enforcement of the Protocol and common provisions),\n(d) Article 4 of the EEA EFTA separation agreement (methods and principles relating to the effect, the implementation and the application of the agreement), and\n(e) Article 4 of the Swiss citizens’ rights agreement (methods and principles relating to the effect, the implementation and the application of the agreement).\n(3) In this Act “relevant separation agreement law” means—\n(a) any of the following provisions or anything which is domestic law by virtue of any of them—\n(i) section 7A, 7B, 8B or 8C or Part 1B or 1C of Schedule 2 or this section, or\n(ii) Part 3, or section 20, of the European Union (Withdrawal Agreement) Act 2020 (citizens’ rights and financial provision), or\n(b) anything not falling within paragraph (a) so far as it is domestic law for the purposes of, or otherwise within the scope of—\n(i) the withdrawal agreement (other than Part 4 of that agreement),\n(ii) the EEA EFTA separation agreement, or\n(iii) the Swiss citizens’ rights agreement,\nas that body of law is added to or otherwise modified by or under this Act or by other domestic law from time to time."
+
+theorem q174_found : q174.found = true := by decide +kernel
+
+/-- EUWA2018 section-7C, 2026-11-12: The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026, 2(3)(a). Found in regulation-2 of its made text. -/
+def q175 : Quotation where
+  into := "EUWA2018 section-7C"
+  source := "uksi/2026/1186"
+  via := "2(3)(a)"
+  parts := [words!"Windsor Framework"]
+  excerpt := words!"(a) in paragraph (e), for “Protocol on Ireland/Northern Ireland” substitute “Windsor Framework”;"
+
+theorem q175_found : q175.found = true := by decide +kernel
+
+/-- EUWA2018 section-8, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, ss. 27(2)(a). Found in section-27 of its enacted text. -/
+def q176 : Quotation where
+  into := "EUWA2018 section-8"
+  source := "ukpga/2020/1"
+  via := "ss. 27(2)(a)"
+  parts := [words!" or Part 4 of the withdrawal agreement"]
+  excerpt := words!"(a) in paragraph (d)(ii), after “membership of the EU” insert “or Part 4 of the withdrawal agreement”,"
+
+theorem q176_found : q176.found = true := by decide +kernel
+
+/-- EUWA2018 section-8, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, ss. 27(2)(b) (in parts). Found in section-27 of its enacted text. -/
+def q177 : Quotation where
+  into := "EUWA2018 section-8"
+  source := "ukpga/2020/1"
+  via := "ss. 27(2)(b)"
+  parts := [words!" or as a result of either the end of the implementation period or any other effect of the withdrawal agreement,", words!"(ea) is not clear in its effect as a result of the operation of any provision of sections 2 to 6 or Schedule 1"]
+  excerpt := words!"(b) in paragraph (e), after “Treaties” insert “or as a result of either the end of the implementation period or any other effect of the withdrawal agreement”,\n(c) after paragraph (e) insert—\n(ea) is not clear in its effect as a result of the operation of any provision of sections 2 to 6 or Schedule 1,"
+
+theorem q177_found : q177.found = true := by decide +kernel
+
+/-- EUWA2018 section-8, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, ss. 27(2)(d). Found in section-27 of its enacted text. -/
+def q178 : Quotation where
+  into := "EUWA2018 section-8"
+  source := "ukpga/2020/1"
+  via := "ss. 27(2)(d)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(d) in paragraph (f)(i) for “exit day” substitute “IP completion day”."
+
+theorem q178_found : q178.found = true := by decide +kernel
+
+/-- EUWA2018 section-8, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, ss. 27(3). Found in section-27 of its enacted text. -/
+def q179 : Quotation where
+  into := "EUWA2018 section-8"
+  source := "ukpga/2020/1"
+  via := "ss. 27(3)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(d) in paragraph (f)(i) for “exit day” substitute “IP completion day”."
+
+theorem q179_found : q179.found = true := by decide +kernel
+
+/-- EUWA2018 section-8, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, ss. 27(5). Found in section-27 of its enacted text. -/
+def q180 : Quotation where
+  into := "EUWA2018 section-8"
+  source := "ukpga/2020/1"
+  via := "ss. 27(5)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(d) in paragraph (f)(i) for “exit day” substitute “IP completion day”."
+
+theorem q180_found : q180.found = true := by decide +kernel
+
+/-- EUWA2018 section-8, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, ss. 27(6)(a). Found in section-27 of its enacted text. -/
+def q181 : Quotation where
+  into := "EUWA2018 section-8"
+  source := "ukpga/2020/1"
+  via := "ss. 27(6)(a)"
+  parts := [words!"—\n(a) any aspect of "]
+  excerpt := words!"(a) any aspect of that withdrawal, including (among other things)—"
+
+theorem q181_found : q181.found = true := by decide +kernel
+
+/-- EUWA2018 section-8, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, ss. 27(6)(a). Found in section-27 of its enacted text. -/
+def q182 : Quotation where
+  into := "EUWA2018 section-8"
+  source := "ukpga/2020/1"
+  via := "ss. 27(6)(a)"
+  parts := [words!", including (among other things)—\n(i) the end of the implementation period, or\n(ii) any other effect of the withdrawal agreement, or\n(b) that withdrawal, or any such aspect of it,"]
+  excerpt := words!"(a) any aspect of that withdrawal, including (among other things)—\n(i) the end of the implementation period, or\n(ii) any other effect of the withdrawal agreement, or\n(b) that withdrawal, or any such aspect of it, taken together"
+
+theorem q182_found : q182.found = true := by decide +kernel
+
+/-- EUWA2018 section-8, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, ss. 27(6)(b). Found in section-27 of its enacted text. -/
+def q183 : Quotation where
+  into := "EUWA2018 section-8"
+  source := "ukpga/2020/1"
+  via := "ss. 27(6)(b)"
+  parts := [words!" or the European Union (Withdrawal Agreement) Act 2020"]
+  excerpt := words!"(b) after “Act” insert “or the European Union (Withdrawal Agreement) Act 2020”."
+
+theorem q183_found : q183.found = true := by decide +kernel
+
+/-- EUWA2018 section-8A, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, ss. 3. Found in section-3 of its enacted text. -/
+def q184 : Quotation where
+  into := "EUWA2018 section-8A"
+  source := "ukpga/2020/1"
+  via := "ss. 3"
+  parts := [words!"(1) A Minister of the Crown may by regulations—\n(a) provide for other modifications for the purposes of section 1B(3)(f)(i) (whether applying in all cases or particular cases or descriptions of case),\n(b) provide for subsection (3) or (4) of section 1B not to apply to any extent in particular cases or descriptions of case,\n(c) make different provision in particular cases or descriptions of case to that made by subsection (3) or (4) of that section,\n(d) modify any enactment contained in this Act in consequence of any repeal made by section 1A(5) or 1B(6), or\n(e) make such provision not falling within paragraph (a), (b), (c) or (d) as the Minister considers appropriate for any purpose of, or otherwise in connection with, Part 4 of the withdrawal agreement.\n(2) The power to make regulations under subsection (1) may (among other things) be exercised by modifying any provision made by or under an enactment.\n(3) In subsection (2) “enactment” does not include primary legislation passed or made after IP completion day.\n(4) No regulations may be made under subsection (1) after the end of the period of two years beginning with IP completion day."]
+  excerpt := words!"(1) A Minister of the Crown may by regulations—\n(a) provide for other modifications for the purposes of section 1B(3)(f)(i) (whether applying in all cases or particular cases or descriptions of case),\n(b) provide for subsection (3) or (4) of section 1B not to apply to any extent in particular cases or descriptions of case,\n(c) make different provision in particular cases or descriptions of case to that made by subsection (3) or (4) of that section,\n(d) modify any enactment contained in this Act in consequence of any repeal made by section 1A(5) or 1B(6), or\n(e) make such provision not falling within paragraph (a), (b), (c) or (d) as the Minister considers appropriate for any purpose of, or otherwise in connection with, Part 4 of the withdrawal agreement.\n(2) The power to make regulations under subsection (1) may (among other things) be exercised by modifying any provision made by or under an enactment.\n(3) In subsection (2) “enactment” does not include primary legislation passed or made after IP completion day.\n(4) No regulations may be made under subsection (1) after the end of the period of two years beginning with IP completion day."
+
+theorem q184_found : q184.found = true := by decide +kernel
+
+/-- EUWA2018 section-8B, 2020-05-19: European Union (Withdrawal Agreement) Act 2020, ss. 18. Found in section-18 of its enacted text. -/
+def q185 : Quotation where
+  into := "EUWA2018 section-8B"
+  source := "ukpga/2020/1"
+  via := "ss. 18"
+  parts := [words!"(1) A Minister of the Crown may by regulations make such provision as the Minister considers appropriate—\n(a) to implement Part 3 of the withdrawal agreement (separation provisions),\n(b) to supplement the effect of section 7A in relation to that Part, or\n(c) otherwise for the purposes of dealing with matters arising out of, or related to, that Part (including matters arising by virtue of section 7A and that Part).\n(2) A Minister of the Crown may by regulations make such provision as the Minister considers appropriate—\n(a) to implement Part 3 of the EEA EFTA separation agreement (separation provisions),\n(b) to supplement the effect of section 7B in relation to that Part, or\n(c) otherwise for the purposes of dealing with matters arising out of, or related to, that Part (including matters arising by virtue of section 7B and that Part).\n(3) Regulations under this section may make any provision that could be made by an Act of Parliament.\n(4) Regulations under this section may (among other things) restate, for the purposes of making the law clearer or more accessible, anything that forms part of domestic law by virtue of—\n(a) section 7A above and Part 3 of the withdrawal agreement, or\n(b) section 7B above and Part 3 of the EEA EFTA separation agreement.\n(5) But regulations under this section may not—\n(a) impose or increase taxation or fees,\n(b) make retrospective provision,\n(c) create a relevant criminal offence,\n(d) establish a public authority,\n(e) amend, repeal or revoke the Human Rights Act 1998 or any subordinate legislation made under it, or\n(f) amend or repeal the Scotland Act 1998, the Government of Wales Act 2006 or the Northern Ireland Act 1998 (unless the regulations are made by virtue of paragraph 21(b) of Schedule 7 to this Act or are amending or repealing any provision of those Acts which modifies another enactment).\n(6) In this section references to Part 3 of the withdrawal agreement or of the EEA EFTA separation agreement include references to any provision of EU law which is applied by, or referred to in, that Part (to the extent of the application or reference)."]
+  excerpt := words!"(1) A Minister of the Crown may by regulations make such provision as the Minister considers appropriate—\n(a) to implement Part 3 of the withdrawal agreement (separation provisions),\n(b) to supplement the effect of section 7A in relation to that Part, or\n(c) otherwise for the purposes of dealing with matters arising out of, or related to, that Part (including matters arising by virtue of section 7A and that Part).\n(2) A Minister of the Crown may by regulations make such provision as the Minister considers appropriate—\n(a) to implement Part 3 of the EEA EFTA separation agreement (separation provisions),\n(b) to supplement the effect of section 7B in relation to that Part, or\n(c) otherwise for the purposes of dealing with matters arising out of, or related to, that Part (including matters arising by virtue of section 7B and that Part).\n(3) Regulations under this section may make any provision that could be made by an Act of Parliament.\n(4) Regulations under this section may (among other things) restate, for the purposes of making the law clearer or more accessible, anything that forms part of domestic law by virtue of—\n(a) section 7A above and Part 3 of the withdrawal agreement, or\n(b) section 7B above and Part 3 of the EEA EFTA separation agreement.\n(5) But regulations under this section may not—\n(a) impose or increase taxation or fees,\n(b) make retrospective provision,\n(c) create a relevant criminal offence,\n(d) establish a public authority,\n(e) amend, repeal or revoke the Human Rights Act 1998 or any subordinate legislation made under it, or\n(f) amend or repeal the Scotland Act 1998, the Government of Wales Act 2006 or the Northern Ireland Act 1998 (unless the regulations are made by virtue of paragraph 21(b) of Schedule 7 to this Act or are amending or repealing any provision of those Acts which modifies another enactment).\n(6) In this section references to Part 3 of the withdrawal agreement or of the EEA EFTA separation agreement include references to any provision of EU law which is applied by, or referred to in, that Part (to the extent of the application or reference)."
+
+theorem q185_found : q185.found = true := by decide +kernel
+
+/-- EUWA2018 section-8C, 2020-05-19: European Union (Withdrawal Agreement) Act 2020, ss. 21. Found in section-21 of its enacted text. -/
+def q186 : Quotation where
+  into := "EUWA2018 section-8C"
+  source := "ukpga/2020/1"
+  via := "ss. 21"
+  parts := [words!"(1) A Minister of the Crown may by regulations make such provision as the Minister considers appropriate—\n(a) to implement the Protocol on Ireland/Northern Ireland in the withdrawal agreement,\n(b) to supplement the effect of section 7A in relation to the Protocol, or\n(c) otherwise for the purposes of dealing with matters arising out of, or related to, the Protocol (including matters arising by virtue of section 7A and the Protocol).\n(2) Regulations under subsection (1) may make any provision that could be made by an Act of Parliament (including modifying this Act).\n(3) Regulations under subsection (1) may (among other things) make provision facilitating the access to the market within Great Britain of qualifying Northern Ireland goods.\n(4) Such provision may (among other things) include provision about the recognition within Great Britain of technical regulations, assessments, registrations, certificates, approvals and authorisations issued by—\n(a) the authorities of a member State, or\n(b) bodies established in a member State,\nin respect of qualifying Northern Ireland goods.\n(5) Regulations under subsection (1) may (among other things) restate, for the purposes of making the law clearer or more accessible, anything that forms part of domestic law by virtue of section 7A and the Protocol.\n(6) A Minister of the Crown may by regulations define “qualifying Northern Ireland goods” for the purposes of this Act.\n(7) In this section any reference to the Protocol on Ireland/Northern Ireland includes a reference to—\n(a) any other provision of the withdrawal agreement so far as applying to the Protocol, and\n(b) any provision of EU law which is applied by, or referred to in, the Protocol (to the extent of the application or reference),\nbut does not include the second sentence of Article 11(1) of the Protocol (which provides that the United Kingdom and the Republic of Ireland may continue to make new arrangements that build on the provisions of the Belfast Agreement in other areas of North-South cooperation on the island of Ireland)."]
+  excerpt := words!"(1) A Minister of the Crown may by regulations make such provision as the Minister considers appropriate—\n(a) to implement the Protocol on Ireland/Northern Ireland in the withdrawal agreement,\n(b) to supplement the effect of section 7A in relation to the Protocol, or\n(c) otherwise for the purposes of dealing with matters arising out of, or related to, the Protocol (including matters arising by virtue of section 7A and the Protocol).\n(2) Regulations under subsection (1) may make any provision that could be made by an Act of Parliament (including modifying this Act).\n(3) Regulations under subsection (1) may (among other things) make provision facilitating the access to the market within Great Britain of qualifying Northern Ireland goods.\n(4) Such provision may (among other things) include provision about the recognition within Great Britain of technical regulations, assessments, registrations, certificates, approvals and authorisations issued by—\n(a) the authorities of a member State, or\n(b) bodies established in a member State,\nin respect of qualifying Northern Ireland goods.\n(5) Regulations under subsection (1) may (among other things) restate, for the purposes of making the law clearer or more accessible, anything that forms part of domestic law by virtue of section 7A and the Protocol.\n(6) A Minister of the Crown may by regulations define “qualifying Northern Ireland goods” for the purposes of this Act.\n(7) In this section any reference to the Protocol on Ireland/Northern Ireland includes a reference to—\n(a) any other provision of the withdrawal agreement so far as applying to the Protocol, and\n(b) any provision of EU law which is applied by, or referred to in, the Protocol (to the extent of the application or reference),\nbut does not include the second sentence of Article 11(1) of the Protocol (which provides that the United Kingdom and the Republic of Ireland may continue to make new arrangements that build on the provisions of the Belfast Agreement in other areas of North-South cooperation on the island of Ireland)."
+
+theorem q186_found : q186.found = true := by decide +kernel
+
+/-- EUWA2018 section-8C, 2020-12-31: United Kingdom Internal Market Act 2020, ss. 55(3) (read one place over). Found in section-55 of its enacted text. -/
+def q187 : Quotation where
+  into := "EUWA2018 section-8C"
+  source := "ukpga/2020/27"
+  via := "ss. 55(3)"
+  parts := [words!"(5A) Regulations under subsection (1) may not amend, repeal or otherwise modify the operation of section 47 of the United Kingdom Internal Market Act 2020 (“the 2020 Act”), except by making—\n(a) provision of the sort that is contemplated by section 47(2) of the 2020 Act (permitted checks);\n(b) provision under subsection (6);\n(c) provision of the sort described in paragraph 21(b) of Schedule 7 (supplementary and transitional provision etc) in connection with—\n(i) provision within either of the preceding paragraphs;\n(ii) Articles 5 to 10 of the Northern Ireland Protocol ceasing to apply (and the resulting operation of section 55(1) of the 2020 Act).\n"]
+  excerpt := words!"(5A) Regulations under subsection (1) may not amend, repeal or otherwise modify the operation of section 47 of the United Kingdom Internal Market Act 2020 (“the 2020 Act”), except by making—\n(a) provision of the sort that is contemplated by section 47(2) of the 2020 Act (permitted checks);\n(b) provision under subsection (6);\n(c) provision of the sort described in paragraph 21(b) of Schedule 7 (supplementary and transitional provision etc) in connection with—\n(i) provision within either of the preceding paragraphs;\n(ii) Articles 5 to 10 of the Northern Ireland Protocol ceasing to apply (and the resulting operation of section 55(1) of the 2020 Act)."
+
+theorem q187_found : q187.found = true := by decide +kernel
+
+/-- EUWA2018 section-8C, 2026-11-12: The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026, 2(4)(b)(i). Found in regulation-2 of its made text. -/
+def q188 : Quotation where
+  into := "EUWA2018 section-8C"
+  source := "uksi/2026/1186"
+  via := "2(4)(b)(i)"
+  parts := [words!"Windsor Framework"]
+  excerpt := words!"(a) in paragraph (e), for “Protocol on Ireland/Northern Ireland” substitute “Windsor Framework”;"
+
+theorem q188_found : q188.found = true := by decide +kernel
+
+/-- EUWA2018 section-8C, 2026-11-12: The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026, 2(4)(c). Found in regulation-2 of its made text. -/
+def q189 : Quotation where
+  into := "EUWA2018 section-8C"
+  source := "uksi/2026/1186"
+  via := "2(4)(c)"
+  parts := [words!"Windsor Framework"]
+  excerpt := words!"(a) in paragraph (e), for “Protocol on Ireland/Northern Ireland” substitute “Windsor Framework”;"
+
+theorem q189_found : q189.found = true := by decide +kernel
+
+/-- EUWA2018 section-8C, 2026-11-12: The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026, 2(4)(d). Found in regulation-2 of its made text. -/
+def q190 : Quotation where
+  into := "EUWA2018 section-8C"
+  source := "uksi/2026/1186"
+  via := "2(4)(d)"
+  parts := [words!"Windsor Framework"]
+  excerpt := words!"(a) in paragraph (e), for “Protocol on Ireland/Northern Ireland” substitute “Windsor Framework”;"
+
+theorem q190_found : q190.found = true := by decide +kernel
+
+/-- EUWA2018 section-8C, 2026-11-12: The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026, 2(4)(e)(i). Found in regulation-2 of its made text. -/
+def q191 : Quotation where
+  into := "EUWA2018 section-8C"
+  source := "uksi/2026/1186"
+  via := "2(4)(e)(i)"
+  parts := [words!"Windsor Framework"]
+  excerpt := words!"(a) in paragraph (e), for “Protocol on Ireland/Northern Ireland” substitute “Windsor Framework”;"
+
+theorem q191_found : q191.found = true := by decide +kernel
+
+/-- EUWA2018 section-10, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, ss. 24. Found in section-24 of its enacted text. -/
+def q192 : Quotation where
+  into := "EUWA2018 section-10"
+  source := "ukpga/2020/1"
+  via := "ss. 24"
+  parts := [words!"\n(3) A Minister of the Crown may not agree to the making of a recommendation by the Joint Committee under Article 11(2) of the Protocol on Ireland/Northern Ireland in the withdrawal agreement (recommendations as to North-South cooperation) to—\n(a) alter the arrangements for North-South co-operation as provided for by the Belfast Agreement,\n(b) establish a new implementation body, or\n(c) alter the functions of an existing implementation body.\n(4) In this section—\n“the Belfast Agreement” has the meaning given by section 98 of the Northern Ireland Act 1998;\n“implementation body” has the meaning given by section 55(3) of that Act."]
+  excerpt := words!"(3) A Minister of the Crown may not agree to the making of a recommendation by the Joint Committee under Article 11(2) of the Protocol on Ireland/Northern Ireland in the withdrawal agreement (recommendations as to North-South cooperation) to—\n(a) alter the arrangements for North-South co-operation as provided for by the Belfast Agreement,\n(b) establish a new implementation body, or\n(c) alter the functions of an existing implementation body.\n(4) In this section—\n“the Belfast Agreement” has the meaning given by section 98 of the Northern Ireland Act 1998;\n“implementation body” has the meaning given by section 55(3) of that Act."
+
+theorem q192_found : q192.found = true := by decide +kernel
+
+/-- EUWA2018 section-10, 2026-11-12: The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026, 2(5). Found in regulation-2 of its made text. -/
+def q193 : Quotation where
+  into := "EUWA2018 section-10"
+  source := "uksi/2026/1186"
+  via := "2(5)"
+  parts := [words!"Windsor Framework"]
+  excerpt := words!"(a) in paragraph (e), for “Protocol on Ireland/Northern Ireland” substitute “Windsor Framework”;"
+
+theorem q193_found : q193.found = true := by decide +kernel
+
+/-- EUWA2018 section-13A, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, ss. 29. Found in section-29 of its enacted text. -/
+def q194 : Quotation where
+  into := "EUWA2018 section-13A"
+  source := "ukpga/2020/1"
+  via := "ss. 29"
+  parts := [words!"(1) Subsection (2) applies where the European Scrutiny Select Committee of the House of Commons (“the ESC”) publishes a report in respect of any EU legislation made, or which may be made, during the implementation period and the report—\n(a) states that, in the opinion of the ESC, the EU legislation raises a matter of vital national interest to the United Kingdom,\n(b) confirms that the ESC has taken such evidence as it considers appropriate as to the effect of the EU legislation and has consulted any Departmental Select Committee of the House of Commons which the ESC considers also has an interest in the EU legislation, and\n(c) sets out the wording of a motion to be moved in the House of Commons in accordance with subsection (2).\n(2) A Minister of the Crown must, within the period of 14 Commons sitting days beginning with the day on which the report is published, make arrangements for the motion mentioned in subsection (1)(c) to be debated and voted on by the House of Commons.\n(3) Subsection (4) applies where the EU Select Committee of the House of Lords (“the EUC”) publishes a report in respect of any EU legislation made, or which may be made, during the implementation period and the report—\n(a) states that, in the opinion of the EUC, the EU legislation raises a matter of vital national interest to the United Kingdom,\n(b) confirms that the EUC has taken such evidence as it considers appropriate as to the effect of the EU legislation, and\n(c) sets out the wording of a motion to be moved in the House of Lords in accordance with subsection (4).\n(4) A Minister of the Crown must, within the period of 14 Lords sitting days beginning with the day on which the report is published, make arrangements for the motion mentioned in subsection (3)(c) to be debated and voted on by the House of Lords.\n(5) In this section—\n“EU legislation” means—\nany amendment to the Treaty on European Union, the Treaty on the Functioning of the European Union, the Euratom Treaty or the EEA agreement,\nany EU directive, or\nany EU regulation or EU decision which is not EU tertiary legislation;\n“the European Scrutiny Select Committee of the House of Commons” means the Select Committee of the House of Commons known as the European Scrutiny Select Committee or any successor of that committee;\n“the EU Select Committee of the House of Lords” means the Select Committee of the House of Lords known as the EU Select Committee or any successor of that committee."]
+  excerpt := words!"(1) Subsection (2) applies where the European Scrutiny Select Committee of the House of Commons (“the ESC”) publishes a report in respect of any EU legislation made, or which may be made, during the implementation period and the report—\n(a) states that, in the opinion of the ESC, the EU legislation raises a matter of vital national interest to the United Kingdom,\n(b) confirms that the ESC has taken such evidence as it considers appropriate as to the effect of the EU legislation and has consulted any Departmental Select Committee of the House of Commons which the ESC considers also has an interest in the EU legislation, and\n(c) sets out the wording of a motion to be moved in the House of Commons in accordance with subsection (2).\n(2) A Minister of the Crown must, within the period of 14 Commons sitting days beginning with the day on which the report is published, make arrangements for the motion mentioned in subsection (1)(c) to be debated and voted on by the House of Commons.\n(3) Subsection (4) applies where the EU Select Committee of the House of Lords (“the EUC”) publishes a report in respect of any EU legislation made, or which may be made, during the implementation period and the report—\n(a) states that, in the opinion of the EUC, the EU legislation raises a matter of vital national interest to the United Kingdom,\n(b) confirms that the EUC has taken such evidence as it considers appropriate as to the effect of the EU legislation, and\n(c) sets out the wording of a motion to be moved in the House of Lords in accordance with subsection (4).\n(4) A Minister of the Crown must, within the period of 14 Lords sitting days beginning with the day on which the report is published, make arrangements for the motion mentioned in subsection (3)(c) to be debated and voted on by the House of Lords.\n(5) In this section—\n“EU legislation” means—\nany amendment to the Treaty on European Union, the Treaty on the Functioning of the European Union, the Euratom Treaty or the EEA agreement,\nany EU directive, or\nany EU regulation or EU decision which is not EU tertiary legislation;\n“the European Scrutiny Select Committee of the House of Commons” means the Select Committee of the House of Commons known as the European Scrutiny Select Committee or any successor of that committee;\n“the EU Select Committee of the House of Lords” means the Select Committee of the House of Lords known as the EU Select Committee or any successor of that committee."
+
+theorem q194_found : q194.found = true := by decide +kernel
+
+/-- EUWA2018 section-13B, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, ss. 30. Found in section-30 of its enacted text. -/
+def q195 : Quotation where
+  into := "EUWA2018 section-13B"
+  source := "ukpga/2020/1"
+  via := "ss. 30"
+  parts := [words!"(1) Subsection (2) applies if a request has been made under Article 170 of the withdrawal agreement to the other party in a dispute (request to establish an arbitration panel in relation to a dispute between the EU and the United Kingdom).\n(2) A Minister of the Crown must, within the 14 day period beginning with the day on which the request is made, make a statement in writing to each House of Parliament that the request has been made and setting out the details of it.\n(3) Subsection (4) applies if the European Court has given a ruling in response to a request by an arbitration panel under Article 174(1) of the withdrawal agreement (request for ruling by European Court on certain questions arising in a dispute submitted to arbitration).\n(4) A Minister of the Crown must, within the 14 day period beginning with the publication in the Official Journal of the European Union of the ruling of the European Court, make a statement in writing to each House of Parliament that the ruling has been made and setting out the details of it contained in the Official Journal.\n(5) After the end of each reporting period, a Minister of the Crown must lay before each House of Parliament a report setting out the number of times within the reporting period that the Joint Committee has been provided with notice under Article 169(1) of the withdrawal agreement (notice concerning the commencement of consultations in the Joint Committee to resolve a dispute between the EU and the United Kingdom about the interpretation and application of the withdrawal agreement).\n(6) In this section—\n“reporting period” means—\nthe period of one year beginning with the day on which IP completion day falls, and\neach subsequent year;\n“the 14 day period” means—\nin relation to the House of Commons, the period of 14 Commons sitting days, and\nin relation to the House of Lords, the period of 14 Lords sitting days."]
+  excerpt := words!"(1) Subsection (2) applies if a request has been made under Article 170 of the withdrawal agreement to the other party in a dispute (request to establish an arbitration panel in relation to a dispute between the EU and the United Kingdom).\n(2) A Minister of the Crown must, within the 14 day period beginning with the day on which the request is made, make a statement in writing to each House of Parliament that the request has been made and setting out the details of it.\n(3) Subsection (4) applies if the European Court has given a ruling in response to a request by an arbitration panel under Article 174(1) of the withdrawal agreement (request for ruling by European Court on certain questions arising in a dispute submitted to arbitration).\n(4) A Minister of the Crown must, within the 14 day period beginning with the publication in the Official Journal of the European Union of the ruling of the European Court, make a statement in writing to each House of Parliament that the ruling has been made and setting out the details of it contained in the Official Journal.\n(5) After the end of each reporting period, a Minister of the Crown must lay before each House of Parliament a report setting out the number of times within the reporting period that the Joint Committee has been provided with notice under Article 169(1) of the withdrawal agreement (notice concerning the commencement of consultations in the Joint Committee to resolve a dispute between the EU and the United Kingdom about the interpretation and application of the withdrawal agreement).\n(6) In this section—\n“reporting period” means—\nthe period of one year beginning with the day on which IP completion day falls, and\neach subsequent year;\n“the 14 day period” means—\nin relation to the House of Commons, the period of 14 Commons sitting days, and\nin relation to the House of Lords, the period of 14 Lords sitting days."
+
+theorem q195_found : q195.found = true := by decide +kernel
+
+/-- EUWA2018 section-13C, 2024-02-20: The Windsor Framework (Constitutional Status of Northern Ireland) Regulations 2024, 3(3). Found in regulation-3 of its made text. -/
+def q196 : Quotation where
+  into := "EUWA2018 section-13C"
+  source := "uksi/2024/164"
+  via := "3(3)"
+  parts := [words!"(1) This section applies where a Minister of the Crown in charge of a Bill in either House of Parliament is of the view that the Bill as introduced into that House contains provision which, if enacted, would affect trade between Northern Ireland and other parts of the United Kingdom.\n(2) The Minister in charge of the Bill must, before Second Reading of the Bill in the House in question, make—\n(a) a statement to the effect that in the Minister’s view the Bill does not contain provision which, if enacted, would have a significant adverse effect on trade between Northern Ireland and the rest of the United Kingdom, or\n(b) a statement to the effect that the Minister is unable to make such a statement but His Majesty’s Government nevertheless wishes the House to proceed with the Bill.\n(3) A statement under this section must be in writing and be published in such manner as the Minister considers appropriate."]
+  excerpt := words!"(1) This section applies where a Minister of the Crown in charge of a Bill in either House of Parliament is of the view that the Bill as introduced into that House contains provision which, if enacted, would affect trade between Northern Ireland and other parts of the United Kingdom.\n(2) The Minister in charge of the Bill must, before Second Reading of the Bill in the House in question, make—\n(a) a statement to the effect that in the Minister’s view the Bill does not contain provision which, if enacted, would have a significant adverse effect on trade between Northern Ireland and the rest of the United Kingdom, or\n(b) a statement to the effect that the Minister is unable to make such a statement but His Majesty’s Government nevertheless wishes the House to proceed with the Bill.\n(3) A statement under this section must be in writing and be published in such manner as the Minister considers appropriate."
+
+theorem q196_found : q196.found = true := by decide +kernel
+
+/-- EUWA2018 section-15A, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, ss. 33. Found in section-33 of its enacted text. -/
+def q197 : Quotation where
+  into := "EUWA2018 section-15A"
+  source := "ukpga/2020/1"
+  via := "ss. 33"
+  parts := [words!"A Minister of the Crown may not agree in the Joint Committee to an extension of the implementation period."]
+  excerpt := words!"15A A Minister of the Crown may not agree in the Joint Committee to an extension of the implementation period."
+
+theorem q197_found : q197.found = true := by decide +kernel
+
+/-- EUWA2018 section-15B, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, ss. 34. Found in section-34 of its enacted text. -/
+def q198 : Quotation where
+  into := "EUWA2018 section-15B"
+  source := "ukpga/2020/1"
+  via := "ss. 34"
+  parts := [words!"The functions of the United Kingdom’s co-chair of the Joint Committee, under Annex VIII of the withdrawal agreement (rules of procedure of the Joint Committee and specialised committees), are to be exercised personally by a Minister of the Crown (and, accordingly, only a Minister of the Crown may be designated as a replacement under Rule 1(3))."]
+  excerpt := words!"15B The functions of the United Kingdom’s co-chair of the Joint Committee, under Annex VIII of the withdrawal agreement (rules of procedure of the Joint Committee and specialised committees), are to be exercised personally by a Minister of the Crown (and, accordingly, only a Minister of the Crown may be designated as a replacement under Rule 1(3))."
+
+theorem q198_found : q198.found = true := by decide +kernel
+
+/-- EUWA2018 section-15C, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, ss. 35. Found in section-35 of its enacted text. -/
+def q199 : Quotation where
+  into := "EUWA2018 section-15C"
+  source := "ukpga/2020/1"
+  via := "ss. 35"
+  parts := [words!"(1) The United Kingdom’s co-chair of the Joint Committee may not consent to the Joint Committee using the written procedure provided for in Rule 9(1) of Annex VIII of the withdrawal agreement.\n(2) In subsection (1) the reference to the United Kingdom’s co-chair of the Joint Committee includes a reference to any designee of the co-chair designated under Rule 1(3) of Annex VIII of the withdrawal agreement."]
+  excerpt := words!"(1) The United Kingdom’s co-chair of the Joint Committee may not consent to the Joint Committee using the written procedure provided for in Rule 9(1) of Annex VIII of the withdrawal agreement.\n(2) In subsection (1) the reference to the United Kingdom’s co-chair of the Joint Committee includes a reference to any designee of the co-chair designated under Rule 1(3) of Annex VIII of the withdrawal agreement."
+
+theorem q199_found : q199.found = true := by decide +kernel
+
+/-- EUWA2018 section-17, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, ss. 37. Found in section-37 of its enacted text. -/
+def q200 : Quotation where
+  into := "EUWA2018 section-17"
+  source := "ukpga/2020/1"
+  via := "ss. 37"
+  parts := [words!", within the period of two months beginning with the day on which the European Union (Withdrawal Agreement) Act 2020 is passed, lay before Parliament a statement of policy in relation"]
+  excerpt := words!"(1) A Minister of the Crown must, within the period of two months beginning with the day on which the European Union (Withdrawal Agreement) Act 2020 is passed, lay before Parliament a statement of policy in relation to any future arrangements between the United Kingdom and the EU about—"
+
+theorem q200_found : q200.found = true := by decide +kernel
+
+/-- EUWA2018 section-17, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, ss. 37. Found in section-37 of its enacted text. -/
+def q201 : Quotation where
+  into := "EUWA2018 section-17"
+  source := "ukpga/2020/1"
+  via := "ss. 37"
+  parts := [words!"any future arrangements between"]
+  excerpt := words!"(1) A Minister of the Crown must, within the period of two months beginning with the day on which the European Union (Withdrawal Agreement) Act 2020 is passed, lay before Parliament a statement of policy in relation to any future arrangements between the United Kingdom and the EU about—"
+
+theorem q201_found : q201.found = true := by decide +kernel
+
+/-- EUWA2018 section-17, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, ss. 37. Found in section-37 of its enacted text. -/
+def q202 : Quotation where
+  into := "EUWA2018 section-17"
+  source := "ukpga/2020/1"
+  via := "ss. 37"
+  parts := [words!" where it is in their best interests"]
+  excerpt := words!"(a) unaccompanied children, who make an application for international protection to a member State, coming to the United Kingdom where it is in their best interests to join a relative who—"
+
+theorem q202_found : q202.found = true := by decide +kernel
+
+/-- EUWA2018 section-20, 2019-03-28: The European Union (Withdrawal) Act 2018 (Exit Day) (Amendment) Regulations 2019, 2(2). Found in regulation-2 of its made text. -/
+def q203 : Quotation where
+  into := "EUWA2018 section-20"
+  source := "uksi/2019/718"
+  via := "2(2)"
+  parts := [words!"—\nif, in accordance with Article 1 of European Council Decision (EU) 2019/476 of 22"]
+  excerpt := words!"(a) if, in accordance with Article 1 of European Council Decision (EU) 2019/476 of 22 March 2019, the period provided for in Article 50(3) of the Treaty on European Union is extended until 22 May 2019, 11.00 p.m. on that day, or"
+
+theorem q203_found : q203.found = true := by decide +kernel
+
+/-- EUWA2018 section-20, 2019-03-28: The European Union (Withdrawal) Act 2018 (Exit Day) (Amendment) Regulations 2019, 2(2). Found in regulation-2 of its made text. -/
+def q204 : Quotation where
+  into := "EUWA2018 section-20"
+  source := "uksi/2019/718"
+  via := "2(2)"
+  parts := [words!", the period provided for in Article 50(3) of the Treaty on European Union is extended until 22 May 2019,"]
+  excerpt := words!"(a) if, in accordance with Article 1 of European Council Decision (EU) 2019/476 of 22 March 2019, the period provided for in Article 50(3) of the Treaty on European Union is extended until 22 May 2019, 11.00 p.m. on that day, or"
+
+theorem q204_found : q204.found = true := by decide +kernel
+
+/-- EUWA2018 section-20, 2019-03-28: The European Union (Withdrawal) Act 2018 (Exit Day) (Amendment) Regulations 2019, 2(2) (in parts). Found in regulation-2 of its made text. -/
+def q205 : Quotation where
+  into := "EUWA2018 section-20"
+  source := "uksi/2019/718"
+  via := "2(2)"
+  parts := [words!"on that day, or", words!"if not, 11.00 p.m. on 12 April 2019,"]
+  excerpt := words!"(a) if, in accordance with Article 1 of European Council Decision (EU) 2019/476 of 22 March 2019, the period provided for in Article 50(3) of the Treaty on European Union is extended until 22 May 2019, 11.00 p.m. on that day, or\n(b) if not, 11.00 p.m. on 12 April 2019,"
+
+theorem q205_found : q205.found = true := by decide +kernel
+
+/-- EUWA2018 section-20, 2019-03-28: The European Union (Withdrawal) Act 2018 (Exit Day) (Amendment) Regulations 2019, 2(3). Found in regulation-2 of its made text. -/
+def q206 : Quotation where
+  into := "EUWA2018 section-20"
+  source := "uksi/2019/718"
+  via := "2(3)"
+  parts := [words!" 12 April 2019, and\n(b) references to beginning with exit day are to be read as references"]
+  excerpt := words!"(a) references to before, after or on exit day are to be read as references to before, after or at 11.00 p.m. on 22 May 2019 or (as the case may be) 12 April 2019, and\n(b) references to beginning with exit day are to be read as references to beginning with 11.00 p.m. on the day concerned."
+
+theorem q206_found : q206.found = true := by decide +kernel
+
+/-- EUWA2018 section-20, 2019-04-11: The European Union (Withdrawal) Act 2018 (Exit Day) (Amendment) (No. 2) Regulations 2019, 2(2). Found in regulation-2 of its made text. -/
+def q207 : Quotation where
+  into := "EUWA2018 section-20"
+  source := "uksi/2019/859"
+  via := "2(2)"
+  parts := [words!"31 October"]
+  excerpt := words!"(2) In subsection (1), in the definition of “exit day”, for the words from “means—” to “(and”, substitute “means 31 October 2019 at 11.00 p.m. (and”."
+
+theorem q207_found : q207.found = true := by decide +kernel
+
+/-- EUWA2018 section-20, 2019-04-11: The European Union (Withdrawal) Act 2018 (Exit Day) (Amendment) (No. 2) Regulations 2019, 2(3). Found in regulation-2 of its made text. -/
+def q208 : Quotation where
+  into := "EUWA2018 section-20"
+  source := "uksi/2019/859"
+  via := "2(3)"
+  parts := [words!", or to beginning with exit day,"]
+  excerpt := words!"(3) In subsection (2), for the words from “Act—” to the end of the subsection, substitute “Act references to before, after or on exit day, or to beginning with exit day, are to be read as references to before, after or at 11.00 p.m. on 31 October 2019 or (as the case may be) to beginning with 11.00 p.m. on that day.”."
+
+theorem q208_found : q208.found = true := by decide +kernel
+
+/-- EUWA2018 section-20, 2019-04-11: The European Union (Withdrawal) Act 2018 (Exit Day) (Amendment) (No. 2) Regulations 2019, 2(3). Found in regulation-2 of its made text. -/
+def q209 : Quotation where
+  into := "EUWA2018 section-20"
+  source := "uksi/2019/859"
+  via := "2(3)"
+  parts := [words!"31 October"]
+  excerpt := words!"(2) In subsection (1), in the definition of “exit day”, for the words from “means—” to “(and”, substitute “means 31 October 2019 at 11.00 p.m. (and”."
+
+theorem q209_found : q209.found = true := by decide +kernel
+
+/-- EUWA2018 section-20, 2019-10-30: The European Union (Withdrawal) Act 2018 (Exit Day) (Amendment) (No. 3) Regulations 2019, 2(2). Found in regulation-2 of its made text. -/
+def q210 : Quotation where
+  into := "EUWA2018 section-20"
+  source := "uksi/2019/1423"
+  via := "2(2)"
+  parts := [words!"January 2020"]
+  excerpt := words!"(2) In subsection (1), in the definition of “exit day”, for “31 October 2019” substitute “31 January 2020”."
+
+theorem q210_found : q210.found = true := by decide +kernel
+
+/-- EUWA2018 section-20, 2019-10-30: The European Union (Withdrawal) Act 2018 (Exit Day) (Amendment) (No. 3) Regulations 2019, 2(3). Found in regulation-2 of its made text. -/
+def q211 : Quotation where
+  into := "EUWA2018 section-20"
+  source := "uksi/2019/1423"
+  via := "2(3)"
+  parts := [words!"January 2020"]
+  excerpt := words!"(2) In subsection (1), in the definition of “exit day”, for “31 October 2019” substitute “31 January 2020”."
+
+theorem q211_found : q211.found = true := by decide +kernel
+
+/-- EUWA2018 section-20, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 44(2)(a). Found in schedule-5-paragraph-44 of its enacted text. -/
+def q212 : Quotation where
+  into := "EUWA2018 section-20"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 44(2)(a)"
+  parts := [words!";\n“Commons sitting day” means a day on which the House of Commons is sitting (and a day is only a day on which the House of Commons is sitting if the House begins to sit on that day)"]
+  excerpt := words!"“Commons sitting day” means a day on which the House of Commons is sitting (and a day is only a day on which the House of Commons is sitting if the House begins to sit on that day);"
+
+theorem q212_found : q212.found = true := by decide +kernel
+
+/-- EUWA2018 section-20, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 44(2)(d). Found in schedule-5-paragraph-44 of its enacted text. -/
+def q213 : Quotation where
+  into := "EUWA2018 section-20"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 44(2)(d)"
+  parts := [words!"Joint Committee” means the Joint Committee established by Article 164(1) of the withdrawal agreement;\n“Lords sitting day” means a day on which the House of Lords is sitting (and a day is only a day on which the House of Lords is sitting if the House begins to sit on that day);\n“"]
+  excerpt := words!"“Joint Committee” means the Joint Committee established by Article 164(1) of the withdrawal agreement;\n“Lords sitting day” means a day on which the House of Lords is sitting (and a day is only a day on which the House of Lords is sitting if the House begins to sit on that day);"
+
+theorem q213_found : q213.found = true := by decide +kernel
+
+/-- EUWA2018 section-20, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 44(2)(e). Found in schedule-5-paragraph-44 of its enacted text. -/
+def q214 : Quotation where
+  into := "EUWA2018 section-20"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 44(2)(e)"
+  parts := [words!";\n“ratify”, whether in relation to the withdrawal agreement or otherwise, has the same meaning as it does for the purposes of Part 2 of the Constitutional Reform and Governance Act 2010 in relation to a treaty (see section 25 of that Act)"]
+  excerpt := words!"“ratify”, whether in relation to the withdrawal agreement or otherwise, has the same meaning as it does for the purposes of Part 2 of the Constitutional Reform and Governance Act 2010 in relation to a treaty (see section 25 of that Act);"
+
+theorem q214_found : q214.found = true := by decide +kernel
+
+/-- EUWA2018 section-20, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 44(3). Found in schedule-5-paragraph-44 of its enacted text. -/
+def q215 : Quotation where
+  into := "EUWA2018 section-20"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 44(3)"
+  parts := [words!"5A) In this Act references to anything which continues to be domestic law by virtue of section 1B(2) include—\n(a) references to anything to which section 1B(2) applies which continues to be domestic law on or after exit day (whether or not it would have done so irrespective of that provision), and\n(b) references to anything which continues to be domestic law on or after exit day by virtue of section 1B(2) (as that body of law is added to or otherwise modified by or under this Act or by other domestic law from time to time).\n("]
+  excerpt := words!"(5A) In this Act references to anything which continues to be domestic law by virtue of section 1B(2) include—\n(a) references to anything to which section 1B(2) applies which continues to be domestic law on or after exit day (whether or not it would have done so irrespective of that provision), and\n(b) references to anything which continues to be domestic law on or after exit day by virtue of section 1B(2) (as that body of law is added to or otherwise modified by or under this Act or by other domestic law from time to time).\n(4) In subsection (6) for “exit day” substitute “IP completion day”."
+
+theorem q215_found : q215.found = true := by decide +kernel
+
+/-- EUWA2018 section-20, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 44(2)(f). Found in schedule-5-paragraph-44 of its enacted text. -/
+def q216 : Quotation where
+  into := "EUWA2018 section-20"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 44(2)(f)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(f) in the definition of “retained direct EU legislation” for “exit day” substitute “IP completion day”,"
+
+theorem q216_found : q216.found = true := by decide +kernel
+
+/-- EUWA2018 section-20, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 44(2)(g). Found in schedule-5-paragraph-44 of its enacted text. -/
+def q217 : Quotation where
+  into := "EUWA2018 section-20"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 44(2)(g)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(f) in the definition of “retained direct EU legislation” for “exit day” substitute “IP completion day”,"
+
+theorem q217_found : q217.found = true := by decide +kernel
+
+/-- EUWA2018 section-20, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 44(4). Found in schedule-5-paragraph-44 of its enacted text. -/
+def q218 : Quotation where
+  into := "EUWA2018 section-20"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 44(4)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(f) in the definition of “retained direct EU legislation” for “exit day” substitute “IP completion day”,"
+
+theorem q218_found : q218.found = true := by decide +kernel
+
+/-- EUWA2018 section-20, 2020-12-31: European Union (Future Relationship) Act 2020, Sch. 6 para. 6 (read one place over). Found in schedule-6-paragraph-6 of its enacted text. -/
+def q219 : Quotation where
+  into := "EUWA2018 section-20"
+  source := "ukpga/2020/29"
+  via := "Sch. 6 para. 6"
+  parts := [words!";\n“future relationship agreement” has the same meaning as in the European Union (Future Relationship) Act 2020 (see section 37 of that Act)"]
+  excerpt := words!"“future relationship agreement” has the same meaning as in the European Union (Future Relationship) Act 2020 (see section 37 of that Act);"
+
+theorem q219_found : q219.found = true := by decide +kernel
+
+/-- EUWA2018 section-20, 2024-01-01: Retained EU Law (Revocation and Reform) Act 2023, Sch. 2 para. 8(9)(a). Found in schedule-2-paragraph-8 of its enacted text. -/
+def q220 : Quotation where
+  into := "EUWA2018 section-20"
+  source := "ukpga/2023/28"
+  via := "Sch. 2 para. 8(9)(a)"
+  parts := [words!"\n“assimilated direct legislation” means any direct EU legislation which forms part of domestic law by virtue of section 3 (as modified by or under this Act or by other domestic law from time to time, and including any instruments made under it on or after IP completion day);\n“assimilated direct minor legislation” means any assimilated direct legislation which is not assimilated direct principal legislation;\n“assimilated direct principal legislation” means—\nany EU regulation so far as it—\nforms part of domestic law on and after IP completion day by virtue of section 3, and\nwas not EU tertiary legislation immediately before IP completion day, or\nany Annex to the EEA agreement so far as it—\nforms part of domestic law on and after IP completion day by virtue of section 3, and\nrefers to, or contains adaptations of, any EU regulation so far as it falls within paragraph (a),\n(as modified by or under this Act or by other domestic law from time to time);"]
+  excerpt := words!"“assimilated direct legislation” means any direct EU legislation which forms part of domestic law by virtue of section 3 (as modified by or under this Act or by other domestic law from time to time, and including any instruments made under it on or after IP completion day);\n“assimilated direct minor legislation” means any assimilated direct legislation which is not assimilated direct principal legislation;\n“assimilated direct principal legislation” means—\nany EU regulation so far as it—\nforms part of domestic law on and after IP completion day by virtue of section 3, and\nwas not EU tertiary legislation immediately before IP completion day, or\nany Annex to the EEA agreement so far as it—\nforms part of domestic law on and after IP completion day by virtue of section 3, and\nrefers to, or contains adaptations of, any EU regulation so far as it falls within paragraph (a),\n(as modified by or under this Act or by other domestic law from time to time);"
+
+theorem q220_found : q220.found = true := by decide +kernel
+
+/-- EUWA2018 section-20, 2026-11-12: The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026, 2(7). Found in regulation-2 of its made text. -/
+def q221 : Quotation where
+  into := "EUWA2018 section-20"
+  source := "uksi/2026/1186"
+  via := "2(7)"
+  parts := [words!"“Windsor Framework” means the part of the withdrawal agreement known as the Windsor Framework by virtue of Joint Declaration No. 1/2023 of 24 March 2023 made between the EU and the United Kingdom in the Joint Committee established by the withdrawal agreement;\n"]
+  excerpt := words!"“Windsor Framework” means the part of the withdrawal agreement known as the Windsor Framework by virtue of Joint Declaration No. 1/2023 of 24 March 2023 made between the EU and the United Kingdom in the Joint Committee established by the withdrawal agreement."
+
+theorem q221_found : q221.found = true := by decide +kernel
+
+/-- EUWA2018 section-21, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 45(a). Found in schedule-5-paragraph-45 of its enacted text. -/
+def q222 : Quotation where
+  into := "EUWA2018 section-21"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 45(a)"
+  parts := [words!"\nAnything which continues to be domestic law by virtue of section 1B(2) | Section 20(5A)"]
+  excerpt := words!"Anything which continues to be domestic law by virtue of section 1B(2) | Section 20(5A)"
+
+theorem q222_found : q222.found = true := by decide +kernel
+
+/-- EUWA2018 section-21, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 45(b). Found in schedule-5-paragraph-45 of its enacted text. -/
+def q223 : Quotation where
+  into := "EUWA2018 section-21"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 45(b)"
+  parts := [words!"Commons sitting day | Section 20(1)\n"]
+  excerpt := words!"Commons sitting day | Section 20(1)"
+
+theorem q223_found : q223.found = true := by decide +kernel
+
+/-- EUWA2018 section-21, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 45(c). Found in schedule-5-paragraph-45 of its enacted text. -/
+def q224 : Quotation where
+  into := "EUWA2018 section-21"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 45(c)"
+  parts := [words!"EEA EFTA separation agreement | Section 7B(6)\n"]
+  excerpt := words!"EEA EFTA separation agreement | Section 7B(6)"
+
+theorem q224_found : q224.found = true := by decide +kernel
+
+/-- EUWA2018 section-21, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 45(d) (read one place over). Found in schedule-5-paragraph-45 of its enacted text. -/
+def q225 : Quotation where
+  into := "EUWA2018 section-21"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 45(d)"
+  parts := [words!"\nEU-derived domestic legislation | Section 1B(7)"]
+  excerpt := words!"EU-derived domestic legislation | Section 1B(7)"
+
+theorem q225_found : q225.found = true := by decide +kernel
+
+/-- EUWA2018 section-21, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 45(e) (read one place over). Found in schedule-5-paragraph-45 of its enacted text. -/
+def q226 : Quotation where
+  into := "EUWA2018 section-21"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 45(e)"
+  parts := [words!"\nEuropean Communities Act 1972 | Section 1A(7)(a)"]
+  excerpt := words!"European Communities Act 1972 | Section 1A(7)(a)"
+
+theorem q226_found : q226.found = true := by decide +kernel
+
+/-- EUWA2018 section-21, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 45(f). Found in schedule-5-paragraph-45 of its enacted text. -/
+def q227 : Quotation where
+  into := "EUWA2018 section-21"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 45(f)"
+  parts := [words!"Implementation period | Section 1A(6)\nIP completion day (and related expressions) | Section 1A(6)\nJoint Committee | Section 20(1)\nLords sitting day | Section 20(1)\n"]
+  excerpt := words!"Implementation period | Section 1A(6)\nIP completion day (and related expressions) | Section 1A(6)\nJoint Committee | Section 20(1)\nLords sitting day | Section 20(1)"
+
+theorem q227_found : q227.found = true := by decide +kernel
+
+/-- EUWA2018 section-21, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 45(g). Found in schedule-5-paragraph-45 of its enacted text. -/
+def q228 : Quotation where
+  into := "EUWA2018 section-21"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 45(g)"
+  parts := [words!"Part (of withdrawal agreement or EEA EFTA separation agreement) | Section 1A(7)(b)\n"]
+  excerpt := words!"Part (of withdrawal agreement or EEA EFTA separation agreement) | Section 1A(7)(b)"
+
+theorem q228_found : q228.found = true := by decide +kernel
+
+/-- EUWA2018 section-21, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 45(h). Found in schedule-5-paragraph-45 of its enacted text. -/
+def q229 : Quotation where
+  into := "EUWA2018 section-21"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 45(h)"
+  parts := [words!"Qualifying Northern Ireland goods | Section 8C(6)\nRatify | Section 20(1)\n"]
+  excerpt := words!"Qualifying Northern Ireland goods | Section 8C(6)\nRatify | Section 20(1)"
+
+theorem q229_found : q229.found = true := by decide +kernel
+
+/-- EUWA2018 section-21, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 45(i) (read one place over). Found in schedule-5-paragraph-45 of its enacted text. -/
+def q230 : Quotation where
+  into := "EUWA2018 section-21"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 45(i)"
+  parts := [words!"\nRelevant separation agreement law | Section 7C(3)"]
+  excerpt := words!"Relevant separation agreement law | Section 7C(3)"
+
+theorem q230_found : q230.found = true := by decide +kernel
+
+/-- EUWA2018 section-21, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 45(j). Found in schedule-5-paragraph-45 of its enacted text. -/
+def q231 : Quotation where
+  into := "EUWA2018 section-21"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 45(j)"
+  parts := [words!"Swiss citizens' rights agreement | Section 7B(6)\n"]
+  excerpt := words!"Swiss citizens’ rights agreement | Section 7B(6)"
+
+theorem q231_found : q231.found = true := by decide +kernel
+
+/-- EUWA2018 section-21, 2020-12-31: European Union (Future Relationship) Act 2020, Sch. 6 para. 7. Found in schedule-6-paragraph-7 of its enacted text. -/
+def q232 : Quotation where
+  into := "EUWA2018 section-21"
+  source := "ukpga/2020/29"
+  via := "Sch. 6 para. 7"
+  parts := [words!"Future relationship agreement | Section 20(1)\n"]
+  excerpt := words!"Future relationship agreement | Section 20(1)"
+
+theorem q232_found : q232.found = true := by decide +kernel
+
+/-- EUWA2018 section-21, 2024-01-01: Retained EU Law (Revocation and Reform) Act 2023, Sch. 2 para. 8(10)(a) (read one place over). Found in schedule-2-paragraph-8 of its enacted text. -/
+def q233 : Quotation where
+  into := "EUWA2018 section-21"
+  source := "ukpga/2023/28"
+  via := "Sch. 2 para. 8(10)(a)"
+  parts := [words!"\nAssimilated case law | Section 6(7)\nAssimilated direct legislation | Section 20(1)\nAssimilated direct minor legislation | Section 20(1)\nAssimilated direct principal legislation | Section 20(1)\nAssimilated domestic case law | Section 6(7)\nAssimilated EU case law | Section 6(7)\nAssimilated law | Section 6(7)"]
+  excerpt := words!"Assimilated case law | Section 6(7)\nAssimilated direct legislation | Section 20(1)\nAssimilated direct minor legislation | Section 20(1)\nAssimilated direct principal legislation | Section 20(1)\nAssimilated domestic case law | Section 6(7)\nAssimilated EU case law | Section 6(7)\nAssimilated law | Section 6(7)"
+
+theorem q233_found : q233.found = true := by decide +kernel
+
+/-- EUWA2018 section-21, 2026-11-12: The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026, 2(8). Found in regulation-2 of its made text. -/
+def q234 : Quotation where
+  into := "EUWA2018 section-21"
+  source := "uksi/2026/1186"
+  via := "2(8)"
+  parts := [words!"Windsor Framework | Section 20(1)\n"]
+  excerpt := words!"Windsor Framework | Section 20(1)"
+
+theorem q234_found : q234.found = true := by decide +kernel
+
+/-- EUWA2018 section-23, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 46(2). Found in schedule-5-paragraph-46 of its enacted text. -/
+def q235 : Quotation where
+  into := "EUWA2018 section-23"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 46(2)"
+  parts := [words!"IP completion day"]
+  excerpt := words!"(2) In subsection (3) for “the end of the Session in which this Act is passed” substitute “IP completion day”."
+
+theorem q235_found : q235.found = true := by decide +kernel
+
+/-- EUWA2018 section-23, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 46(3). Found in schedule-5-paragraph-46 of its enacted text. -/
+def q236 : Quotation where
+  into := "EUWA2018 section-23"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 46(3)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In subsection (3) for “the end of the Session in which this Act is passed” substitute “IP completion day”."
+
+theorem q236_found : q236.found = true := by decide +kernel
+
+/-- EUWA2018 section-23, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 46(4). Found in schedule-5-paragraph-46 of its enacted text. -/
+def q237 : Quotation where
+  into := "EUWA2018 section-23"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 46(4)"
+  parts := [words!" or IP completion day"]
+  excerpt := words!"(4) In subsection (6) after “exit day” insert “or IP completion day”."
+
+theorem q237_found : q237.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-1-paragraph-1, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, ss. 25(6)(a) (read one place over). Found in section-25 of its enacted text. -/
+def q238 : Quotation where
+  into := "EUWA2018 schedule-1-paragraph-1"
+  source := "ukpga/2020/1"
+  via := "ss. 25(6)(a)"
+  parts := [words!" IP completion day"]
+  excerpt := words!"(a) in subsection (1) for “exit day”, in both places where it appears, substitute “IP completion day”,"
+
+theorem q238_found : q238.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-1-paragraph-1, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, ss. 25(6)(a) (read one place over). Found in section-25 of its enacted text. -/
+def q239 : Quotation where
+  into := "EUWA2018 schedule-1-paragraph-1"
+  source := "ukpga/2020/1"
+  via := "ss. 25(6)(a)"
+  parts := [words!" IP completion day"]
+  excerpt := words!"(a) in subsection (1) for “exit day”, in both places where it appears, substitute “IP completion day”,"
+
+theorem q239_found : q239.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-1-paragraph-1, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, ss. 25(6)(a) (read one place over). Found in section-25 of its enacted text. -/
+def q240 : Quotation where
+  into := "EUWA2018 schedule-1-paragraph-1"
+  source := "ukpga/2020/1"
+  via := "ss. 25(6)(a)"
+  parts := [words!" IP completion day"]
+  excerpt := words!"(a) in subsection (1) for “exit day”, in both places where it appears, substitute “IP completion day”,"
+
+theorem q240_found : q240.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-1-paragraph-5, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, ss. 25(6)(b). Found in section-25 of its enacted text. -/
+def q241 : Quotation where
+  into := "EUWA2018 schedule-1-paragraph-5"
+  source := "ukpga/2020/1"
+  via := "ss. 25(6)(b)"
+  parts := [words!" by virtue of section 2, 3, 4 or 6(3) or (6) and otherwise"]
+  excerpt := words!"(b) in paragraph 5(1) for “in accordance with this Act” substitute “by virtue of section 2, 3, 4 or 6(3) or (6) and otherwise in accordance with this Act”."
+
+theorem q241_found : q241.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-2-paragraph-4, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, ss. 27(7)(a). Found in section-27 of its enacted text. -/
+def q242 : Quotation where
+  into := "EUWA2018 schedule-2-paragraph-4"
+  source := "ukpga/2020/1"
+  via := "ss. 27(7)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(d) in paragraph (f)(i) for “exit day” substitute “IP completion day”."
+
+theorem q242_found : q242.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-2-paragraph-8, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, ss. 27(7)(b). Found in section-27 of its enacted text. -/
+def q243 : Quotation where
+  into := "EUWA2018 schedule-2-paragraph-8"
+  source := "ukpga/2020/1"
+  via := "ss. 27(7)(b)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(d) in paragraph (f)(i) for “exit day” substitute “IP completion day”."
+
+theorem q243_found : q243.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-2-paragraph-9, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, ss. 27(7)(c). Found in section-27 of its enacted text. -/
+def q244 : Quotation where
+  into := "EUWA2018 schedule-2-paragraph-9"
+  source := "ukpga/2020/1"
+  via := "ss. 27(7)(c)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(d) in paragraph (f)(i) for “exit day” substitute “IP completion day”."
+
+theorem q244_found : q244.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-2-paragraph-10, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, ss. 27(7)(d). Found in section-27 of its enacted text. -/
+def q245 : Quotation where
+  into := "EUWA2018 schedule-2-paragraph-10"
+  source := "ukpga/2020/1"
+  via := "ss. 27(7)(d)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(d) in paragraph (f)(i) for “exit day” substitute “IP completion day”."
+
+theorem q245_found : q245.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-2-paragraph-11A, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, ss. 4. Found in section-4 of its enacted text. -/
+def q246 : Quotation where
+  into := "EUWA2018 schedule-2-paragraph-11A"
+  source := "ukpga/2020/1"
+  via := "ss. 4"
+  parts := [words!"(1) A devolved authority may by regulations—\n(a) provide for other modifications for the purposes of section 1B(3)(f)(i) (whether applying in all cases or particular cases or descriptions of case),\n(b) provide for subsection (3) or (4) of section 1B not to apply to any extent in particular cases or descriptions of case,\n(c) make different provision in particular cases or descriptions of case to that made by subsection (3) or (4) of that section, or\n(d) make such provision not falling within paragraph (a), (b) or (c) as the devolved authority considers appropriate for any purpose of, or otherwise in connection with, Part 4 of the withdrawal agreement.\n(2) A Minister of the Crown acting jointly with a devolved authority may by regulations—\n(a) provide for other modifications for the purposes of section 1B(3)(f)(i) (whether applying in all cases or particular cases or descriptions of case),\n(b) provide for subsection (3) or (4) of section 1B not to apply to any extent in particular cases or descriptions of case,\n(c) make different provision in particular cases or descriptions of case to that made by subsection (3) or (4) of that section, or\n(d) make such provision not falling within paragraph (a), (b) or (c) as they consider appropriate for any purpose of, or otherwise in connection with, Part 4 of the withdrawal agreement.\n(3) The power to make regulations under this Part may (among other things) be exercised by modifying any provision made by or under an enactment.\n(4) In sub-paragraph (3) “enactment” does not include primary legislation passed or made after IP completion day.\n(5) No regulations may be made under this Part after the end of the period of two years beginning with IP completion day.\n(6) Regulations under sub-paragraph (1) are also subject to paragraphs 11B and 11C."]
+  excerpt := words!"(1) A devolved authority may by regulations—\n(a) provide for other modifications for the purposes of section 1B(3)(f)(i) (whether applying in all cases or particular cases or descriptions of case),\n(b) provide for subsection (3) or (4) of section 1B not to apply to any extent in particular cases or descriptions of case,\n(c) make different provision in particular cases or descriptions of case to that made by subsection (3) or (4) of that section, or\n(d) make such provision not falling within paragraph (a), (b) or (c) as the devolved authority considers appropriate for any purpose of, or otherwise in connection with, Part 4 of the withdrawal agreement.\n(2) A Minister of the Crown acting jointly with a devolved authority may by regulations—\n(a) provide for other modifications for the purposes of section 1B(3)(f)(i) (whether applying in all cases or particular cases or descriptions of case),\n(b) provide for subsection (3) or (4) of section 1B not to apply to any extent in particular cases or descriptions of case,\n(c) make different provision in particular cases or descriptions of case to that made by subsection (3) or (4) of that section, or\n(d) make such provision not falling within paragraph (a), (b) or (c) as they consider appropriate for any purpose of, or otherwise in connection with, Part 4 of the withdrawal agreement.\n(3) The power to make regulations under this Part may (among other things) be exercised by modifying any provision made by or under an enactment.\n(4) In sub-paragraph (3) “enactment” does not include primary legislation passed or made after IP completion day.\n(5) No regulations may be made under this Part after the end of the period of two years beginning with IP completion day.\n(6) Regulations under sub-paragraph (1) are also subject to paragraphs 11B and 11C."
+
+theorem q246_found : q246.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-2-paragraph-11B, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, ss. 4. Found in section-4 of its enacted text. -/
+def q247 : Quotation where
+  into := "EUWA2018 schedule-2-paragraph-11B"
+  source := "ukpga/2020/1"
+  via := "ss. 4"
+  parts := [words!"(1) No provision may be made by a devolved authority acting alone in regulations under this Part unless the provision is within the devolved competence of the devolved authority.\n(2) See paragraphs 11D to 11F for the meaning of “devolved competence” for the purposes of this Part."]
+  excerpt := words!"(1) No provision may be made by a devolved authority acting alone in regulations under this Part unless the provision is within the devolved competence of the devolved authority.\n(2) See paragraphs 11D to 11F for the meaning of “devolved competence” for the purposes of this Part."
+
+theorem q247_found : q247.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-2-paragraph-11C, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, ss. 4. Found in section-4 of its enacted text. -/
+def q248 : Quotation where
+  into := "EUWA2018 schedule-2-paragraph-11C"
+  source := "ukpga/2020/1"
+  via := "ss. 4"
+  parts := [words!"Paragraphs 5 to 7 apply for the purposes of this Part as they apply for the purposes of Part 1."]
+  excerpt := words!"11C Paragraphs 5 to 7 apply for the purposes of this Part as they apply for the purposes of Part 1."
+
+theorem q248_found : q248.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-2-paragraph-11D, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, ss. 4. Found in section-4 of its enacted text. -/
+def q249 : Quotation where
+  into := "EUWA2018 schedule-2-paragraph-11D"
+  source := "ukpga/2020/1"
+  via := "ss. 4"
+  parts := [words!"A provision is within the devolved competence of the Scottish Ministers for the purposes of this Part if—\n(a) it would be within the legislative competence of the Scottish Parliament if it were contained in an Act of that Parliament (ignoring, in the case of regulations made under this Part before exit day, section 29(2)(d) of the Scotland Act 1998 so far as relating to EU law), or\n(b) it is provision which could be made in other subordinate legislation by the Scottish Ministers, the First Minister or the Lord Advocate acting alone (ignoring, in the case of regulations made under this Part before exit day, section 57(2) of the Scotland Act 1998 so far as relating to EU law)."]
+  excerpt := words!"11D A provision is within the devolved competence of the Scottish Ministers for the purposes of this Part if—\n(a) it would be within the legislative competence of the Scottish Parliament if it were contained in an Act of that Parliament (ignoring, in the case of regulations made under this Part before exit day, section 29(2)(d) of the Scotland Act 1998 so far as relating to EU law), or\n(b) it is provision which could be made in other subordinate legislation by the Scottish Ministers, the First Minister or the Lord Advocate acting alone (ignoring, in the case of regulations made under this Part before exit day, section 57(2) of the Scotland Act 1998 so far as relating to EU law)."
+
+theorem q249_found : q249.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-2-paragraph-11E, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, ss. 4. Found in section-4 of its enacted text. -/
+def q250 : Quotation where
+  into := "EUWA2018 schedule-2-paragraph-11E"
+  source := "ukpga/2020/1"
+  via := "ss. 4"
+  parts := [words!"A provision is within the devolved competence of the Welsh Ministers for the purposes of this Part if—\n(a) it would be within the legislative competence of the National Assembly for Wales if it were contained in an Act of the Assembly (ignoring, in the case of regulations made under this Part before exit day, section 108A(2)(e) of the Government of Wales Act 2006 so far as relating to EU law but including any provision that could be made only with the consent of a Minister of the Crown), or\n(b) it is provision which could be made in other subordinate legislation by the Welsh Ministers acting alone (ignoring, in the case of regulations made under this Part before exit day, section 80(8) of the Government of Wales Act 2006 so far as relating to EU law)."]
+  excerpt := words!"11E A provision is within the devolved competence of the Welsh Ministers for the purposes of this Part if—\n(a) it would be within the legislative competence of the National Assembly for Wales if it were contained in an Act of the Assembly (ignoring, in the case of regulations made under this Part before exit day, section 108A(2)(e) of the Government of Wales Act 2006 so far as relating to EU law but including any provision that could be made only with the consent of a Minister of the Crown), or\n(b) it is provision which could be made in other subordinate legislation by the Welsh Ministers acting alone (ignoring, in the case of regulations made under this Part before exit day, section 80(8) of the Government of Wales Act 2006 so far as relating to EU law)."
+
+theorem q250_found : q250.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-2-paragraph-11F, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, ss. 4. Found in section-4 of its enacted text. -/
+def q251 : Quotation where
+  into := "EUWA2018 schedule-2-paragraph-11F"
+  source := "ukpga/2020/1"
+  via := "ss. 4"
+  parts := [words!"A provision is within the devolved competence of a Northern Ireland department for the purposes of this Part if—\n(a) the provision, if it were contained in an Act of the Northern Ireland Assembly—\n(i) would be within the legislative competence of the Assembly (ignoring, in the case of regulations made under this Part before exit day, section 6(2)(d) of the Northern Ireland Act 1998 so far as relating to EU law), and\n(ii) would not require the consent of the Secretary of State,\n(b) the provision—\n(i) amends or repeals Northern Ireland legislation, and\n(ii) would, if it were contained in an Act of the Northern Ireland Assembly, be within the legislative competence of the Assembly (ignoring, in the case of regulations made under this Part before exit day, section 6(2)(d) of the Northern Ireland Act 1998 so far as relating to EU law) and require the consent of the Secretary of State, or\n(c) the provision is provision which could be made in other subordinate legislation by any Northern Ireland devolved authority acting alone (ignoring, in the case of regulations made under this Part before exit day, section 24(1)(b) of the Northern Ireland Act 1998)."]
+  excerpt := words!"11F A provision is within the devolved competence of a Northern Ireland department for the purposes of this Part if—\n(a) the provision, if it were contained in an Act of the Northern Ireland Assembly—\n(i) would be within the legislative competence of the Assembly (ignoring, in the case of regulations made under this Part before exit day, section 6(2)(d) of the Northern Ireland Act 1998 so far as relating to EU law), and\n(ii) would not require the consent of the Secretary of State,\n(b) the provision—\n(i) amends or repeals Northern Ireland legislation, and\n(ii) would, if it were contained in an Act of the Northern Ireland Assembly, be within the legislative competence of the Assembly (ignoring, in the case of regulations made under this Part before exit day, section 6(2)(d) of the Northern Ireland Act 1998 so far as relating to EU law) and require the consent of the Secretary of State, or\n(c) the provision is provision which could be made in other subordinate legislation by any Northern Ireland devolved authority acting alone (ignoring, in the case of regulations made under this Part before exit day, section 24(1)(b) of the Northern Ireland Act 1998)."
+
+theorem q251_found : q251.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-2-paragraph-11G, 2020-05-19: European Union (Withdrawal Agreement) Act 2020, ss. 19. Found in section-19 of its enacted text. -/
+def q252 : Quotation where
+  into := "EUWA2018 schedule-2-paragraph-11G"
+  source := "ukpga/2020/1"
+  via := "ss. 19"
+  parts := [words!"(1) A devolved authority may by regulations make such provision as the devolved authority considers appropriate—\n(a) to implement Part 3 of the withdrawal agreement (separation provisions),\n(b) to supplement the effect of section 7A in relation to that Part, or\n(c) otherwise for the purposes of dealing with matters arising out of, or related to, that Part (including matters arising by virtue of section 7A and that Part).\n(2) A Minister of the Crown acting jointly with a devolved authority may by regulations make such provision as they consider appropriate—\n(a) to implement Part 3 of the withdrawal agreement (separation provisions),\n(b) to supplement the effect of section 7A in relation to that Part, or\n(c) otherwise for the purposes of dealing with matters arising out of, or related to, that Part (including matters arising by virtue of section 7A and that Part).\n(3) A devolved authority may by regulations make such provision as the devolved authority considers appropriate—\n(a) to implement Part 3 of the EEA EFTA separation agreement (separation provisions),\n(b) to supplement the effect of section 7B in relation to that Part, or\n(c) otherwise for the purposes of dealing with matters arising out of, or related to, that Part (including matters arising by virtue of section 7B and that Part).\n(4) A Minister of the Crown acting jointly with a devolved authority may by regulations make such provision as they consider appropriate—\n(a) to implement Part 3 of the EEA EFTA separation agreement (separation provisions),\n(b) to supplement the effect of section 7B in relation to that Part, or\n(c) otherwise for the purposes of dealing with matters arising out of, or related to, that Part (including matters arising by virtue of section 7B and that Part).\n(5) Regulations under this Part may make any provision that could be made by an Act of Parliament.\n(6) Regulations under this Part may (among other things) restate, for the purposes of making the law clearer or more accessible, anything that forms part of domestic law by virtue of—\n(a) section 7A above and Part 3 of the withdrawal agreement, or\n(b) section 7B above and Part 3 of the EEA EFTA separation agreement.\n(7) But regulations under this Part may not—\n(a) impose or increase taxation or fees,\n(b) make retrospective provision,\n(c) create a relevant criminal offence,\n(d) establish a public authority,\n(e) amend, repeal or revoke the Human Rights Act 1998 or any subordinate legislation made under it, or\n(f) amend or repeal the Scotland Act 1998, the Government of Wales Act 2006 or the Northern Ireland Act 1998 (unless the regulations are made by virtue of paragraph 21(b) of Schedule 7 to this Act or are amending or repealing any provision of those Acts which modifies another enactment).\n(8) Regulations under sub-paragraph (1) or (3) are also subject to paragraphs 11H and 11I.\n(9) In this paragraph references to Part 3 of the withdrawal agreement or of the EEA EFTA separation agreement include references to any provision of EU law which is applied by, or referred to in, that Part (to the extent of the application or reference)."]
+  excerpt := words!"(1) A devolved authority may by regulations make such provision as the devolved authority considers appropriate—\n(a) to implement Part 3 of the withdrawal agreement (separation provisions),\n(b) to supplement the effect of section 7A in relation to that Part, or\n(c) otherwise for the purposes of dealing with matters arising out of, or related to, that Part (including matters arising by virtue of section 7A and that Part).\n(2) A Minister of the Crown acting jointly with a devolved authority may by regulations make such provision as they consider appropriate—\n(a) to implement Part 3 of the withdrawal agreement (separation provisions),\n(b) to supplement the effect of section 7A in relation to that Part, or\n(c) otherwise for the purposes of dealing with matters arising out of, or related to, that Part (including matters arising by virtue of section 7A and that Part).\n(3) A devolved authority may by regulations make such provision as the devolved authority considers appropriate—\n(a) to implement Part 3 of the EEA EFTA separation agreement (separation provisions),\n(b) to supplement the effect of section 7B in relation to that Part, or\n(c) otherwise for the purposes of dealing with matters arising out of, or related to, that Part (including matters arising by virtue of section 7B and that Part).\n(4) A Minister of the Crown acting jointly with a devolved authority may by regulations make such provision as they consider appropriate—\n(a) to implement Part 3 of the EEA EFTA separation agreement (separation provisions),\n(b) to supplement the effect of section 7B in relation to that Part, or\n(c) otherwise for the purposes of dealing with matters arising out of, or related to, that Part (including matters arising by virtue of section 7B and that Part).\n(5) Regulations under this Part may make any provision that could be made by an Act of Parliament.\n(6) Regulations under this Part may (among other things) restate, for the purposes of making the law clearer or more accessible, anything that forms part of domestic law by virtue of—\n(a) section 7A above and Part 3 of the withdrawal agreement, or\n(b) section 7B above and Part 3 of the EEA EFTA separation agreement.\n(7) But regulations under this Part may not—\n(a) impose or increase taxation or fees,\n(b) make retrospective provision,\n(c) create a relevant criminal offence,\n(d) establish a public authority,\n(e) amend, repeal or revoke the Human Rights Act 1998 or any subordinate legislation made under it, or\n(f) amend or repeal the Scotland Act 1998, the Government of Wales Act 2006 or the Northern Ireland Act 1998 (unless the regulations are made by virtue of paragraph 21(b) of Schedule 7 to this Act or are amending or repealing any provision of those Acts which modifies another enactment).\n(8) Regulations under sub-paragraph (1) or (3) are also subject to paragraphs 11H and 11I.\n(9) In this paragraph references to Part 3 of the withdrawal agreement or of the EEA EFTA separation agreement include references to any provision of EU law which is applied by, or referred to in, that Part (to the extent of the application or reference)."
+
+theorem q252_found : q252.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-2-paragraph-11H, 2020-05-19: European Union (Withdrawal Agreement) Act 2020, ss. 19. Found in section-19 of its enacted text. -/
+def q253 : Quotation where
+  into := "EUWA2018 schedule-2-paragraph-11H"
+  source := "ukpga/2020/1"
+  via := "ss. 19"
+  parts := [words!"(1) No provision may be made by a devolved authority acting alone in regulations under this Part unless the provision is within the devolved competence of the devolved authority.\n(2) See paragraphs 11J to 11L for the meaning of “devolved competence” for the purposes of this Part."]
+  excerpt := words!"(1) No provision may be made by a devolved authority acting alone in regulations under this Part unless the provision is within the devolved competence of the devolved authority.\n(2) See paragraphs 11J to 11L for the meaning of “devolved competence” for the purposes of this Part."
+
+theorem q253_found : q253.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-2-paragraph-11I, 2020-05-19: European Union (Withdrawal Agreement) Act 2020, ss. 19. Found in section-19 of its enacted text. -/
+def q254 : Quotation where
+  into := "EUWA2018 schedule-2-paragraph-11I"
+  source := "ukpga/2020/1"
+  via := "ss. 19"
+  parts := [words!"Paragraphs 5 to 7 apply for the purposes of this Part as they apply for the purposes of Part 1."]
+  excerpt := words!"11I Paragraphs 5 to 7 apply for the purposes of this Part as they apply for the purposes of Part 1."
+
+theorem q254_found : q254.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-2-paragraph-11J, 2020-05-19: European Union (Withdrawal Agreement) Act 2020, ss. 19. Found in section-19 of its enacted text. -/
+def q255 : Quotation where
+  into := "EUWA2018 schedule-2-paragraph-11J"
+  source := "ukpga/2020/1"
+  via := "ss. 19"
+  parts := [words!"A provision is within the devolved competence of the Scottish Ministers for the purposes of this Part if—\n(a) it would be within the legislative competence of the Scottish Parliament if it were contained in an Act of that Parliament (ignoring section 29(2)(d) of the Scotland Act 1998 so far as relating to EU law and retained EU law), or\n(b) it is provision which could be made in other subordinate legislation by the Scottish Ministers, the First Minister or the Lord Advocate acting alone (ignoring section 57(2) of the Scotland Act 1998 so far as relating to EU law and section 57(4) of that Act)."]
+  excerpt := words!"11J A provision is within the devolved competence of the Scottish Ministers for the purposes of this Part if—\n(a) it would be within the legislative competence of the Scottish Parliament if it were contained in an Act of that Parliament (ignoring section 29(2)(d) of the Scotland Act 1998 so far as relating to EU law and retained EU law), or\n(b) it is provision which could be made in other subordinate legislation by the Scottish Ministers, the First Minister or the Lord Advocate acting alone (ignoring section 57(2) of the Scotland Act 1998 so far as relating to EU law and section 57(4) of that Act)."
+
+theorem q255_found : q255.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-2-paragraph-11K, 2020-05-19: European Union (Withdrawal Agreement) Act 2020, ss. 19. Found in section-19 of its enacted text. -/
+def q256 : Quotation where
+  into := "EUWA2018 schedule-2-paragraph-11K"
+  source := "ukpga/2020/1"
+  via := "ss. 19"
+  parts := [words!"A provision is within the devolved competence of the Welsh Ministers for the purposes of this Part if—\n(a) it would be within the legislative competence of the National Assembly for Wales if it were contained in an Act of the Assembly (ignoring section 108A(2)(e) of the Government of Wales Act 2006 so far as relating to EU law and retained EU law but including any provision that could be made only with the consent of a Minister of the Crown), or\n(b) it is provision which could be made in other subordinate legislation by the Welsh Ministers acting alone (ignoring section 80(8) of the Government of Wales Act 2006)."]
+  excerpt := words!"11K A provision is within the devolved competence of the Welsh Ministers for the purposes of this Part if—\n(a) it would be within the legislative competence of the National Assembly for Wales if it were contained in an Act of the Assembly (ignoring section 108A(2)(e) of the Government of Wales Act 2006 so far as relating to EU law and retained EU law but including any provision that could be made only with the consent of a Minister of the Crown), or\n(b) it is provision which could be made in other subordinate legislation by the Welsh Ministers acting alone (ignoring section 80(8) of the Government of Wales Act 2006)."
+
+theorem q256_found : q256.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-2-paragraph-11L, 2020-05-19: European Union (Withdrawal Agreement) Act 2020, ss. 19. Found in section-19 of its enacted text. -/
+def q257 : Quotation where
+  into := "EUWA2018 schedule-2-paragraph-11L"
+  source := "ukpga/2020/1"
+  via := "ss. 19"
+  parts := [words!"A provision is within the devolved competence of a Northern Ireland department for the purposes of this Part if—\n(a) the provision, if it were contained in an Act of the Northern Ireland Assembly—\n(i) would be within the legislative competence of the Assembly (ignoring section 6(2)(d) of the Northern Ireland Act 1998), and\n(ii) would not require the consent of the Secretary of State,\n(b) the provision—\n(i) amends or repeals Northern Ireland legislation, and\n(ii) would, if it were contained in an Act of the Northern Ireland Assembly, be within the legislative competence of the Assembly (ignoring section 6(2)(d) of the Northern Ireland Act 1998) and require the consent of the Secretary of State, or\n(c) the provision is provision which could be made in other subordinate legislation by any Northern Ireland devolved authority acting alone (ignoring section 24(1)(b) and (3) of the Northern Ireland Act 1998)."]
+  excerpt := words!"11L A provision is within the devolved competence of a Northern Ireland department for the purposes of this Part if—\n(a) the provision, if it were contained in an Act of the Northern Ireland Assembly—\n(i) would be within the legislative competence of the Assembly (ignoring section 6(2)(d) of the Northern Ireland Act 1998), and\n(ii) would not require the consent of the Secretary of State,\n(b) the provision—\n(i) amends or repeals Northern Ireland legislation, and\n(ii) would, if it were contained in an Act of the Northern Ireland Assembly, be within the legislative competence of the Assembly (ignoring section 6(2)(d) of the Northern Ireland Act 1998) and require the consent of the Secretary of State, or\n(c) the provision is provision which could be made in other subordinate legislation by any Northern Ireland devolved authority acting alone (ignoring section 24(1)(b) and (3) of the Northern Ireland Act 1998)."
+
+theorem q257_found : q257.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-2-paragraph-11M, 2020-05-19: European Union (Withdrawal Agreement) Act 2020, ss. 22. Found in section-22 of its enacted text. -/
+def q258 : Quotation where
+  into := "EUWA2018 schedule-2-paragraph-11M"
+  source := "ukpga/2020/1"
+  via := "ss. 22"
+  parts := [words!"(1) A devolved authority may by regulations make such provision as the devolved authority considers appropriate—\n(a) to implement the Protocol on Ireland/Northern Ireland in the withdrawal agreement,\n(b) to supplement the effect of section 7A in relation to the Protocol, or\n(c) otherwise for the purposes of dealing with matters arising out of, or related to, the Protocol (including matters arising by virtue of section 7A and the Protocol).\n(2) A Minister of the Crown acting jointly with a devolved authority may by regulations make such provision as they consider appropriate—\n(a) to implement the Protocol on Ireland/Northern Ireland in the withdrawal agreement,\n(b) to supplement the effect of section 7A in relation to the Protocol, or\n(c) otherwise for the purposes of dealing with matters arising out of, or related to, the Protocol (including matters arising by virtue of section 7A and the Protocol).\n(3) Regulations under this Part may make any provision that could be made by an Act of Parliament.\n(4) Regulations under this Part may (among other things) make provision facilitating the access to the market within Great Britain of qualifying Northern Ireland goods.\n(5) Such provision may (among other things) include provision about the recognition within Great Britain of technical regulations, assessments, registrations, certificates, approvals and authorisations issued by—\n(a) the authorities of a member State, or\n(b) bodies established in a member State,\nin respect of qualifying Northern Ireland goods.\n(6) Regulations under this Part may (among other things) restate, for the purposes of making the law clearer or more accessible, anything that forms part of domestic law by virtue of section 7A and the Protocol.\n(7) Regulations under sub-paragraph (1) are also subject to paragraphs 11N and 11O.\n(8) In this paragraph any reference to the Protocol on Ireland/Northern Ireland includes a reference to—\n(a) any other provision of the withdrawal agreement so far as applying to the Protocol, and\n(b) any provision of EU law which is applied by, or referred to in, the Protocol (to the extent of the application or reference),\nbut does not include the second sentence of Article 11(1) of the Protocol (which provides that the United Kingdom and the Republic of Ireland may continue to make new arrangements that build on the provisions of the Belfast Agreement in other areas of North-South cooperation on the island of Ireland)."]
+  excerpt := words!"(1) A devolved authority may by regulations make such provision as the devolved authority considers appropriate—\n(a) to implement the Protocol on Ireland/Northern Ireland in the withdrawal agreement,\n(b) to supplement the effect of section 7A in relation to the Protocol, or\n(c) otherwise for the purposes of dealing with matters arising out of, or related to, the Protocol (including matters arising by virtue of section 7A and the Protocol).\n(2) A Minister of the Crown acting jointly with a devolved authority may by regulations make such provision as they consider appropriate—\n(a) to implement the Protocol on Ireland/Northern Ireland in the withdrawal agreement,\n(b) to supplement the effect of section 7A in relation to the Protocol, or\n(c) otherwise for the purposes of dealing with matters arising out of, or related to, the Protocol (including matters arising by virtue of section 7A and the Protocol).\n(3) Regulations under this Part may make any provision that could be made by an Act of Parliament.\n(4) Regulations under this Part may (among other things) make provision facilitating the access to the market within Great Britain of qualifying Northern Ireland goods.\n(5) Such provision may (among other things) include provision about the recognition within Great Britain of technical regulations, assessments, registrations, certificates, approvals and authorisations issued by—\n(a) the authorities of a member State, or\n(b) bodies established in a member State,\nin respect of qualifying Northern Ireland goods.\n(6) Regulations under this Part may (among other things) restate, for the purposes of making the law clearer or more accessible, anything that forms part of domestic law by virtue of section 7A and the Protocol.\n(7) Regulations under sub-paragraph (1) are also subject to paragraphs 11N and 11O.\n(8) In this paragraph any reference to the Protocol on Ireland/Northern Ireland includes a reference to—\n(a) any other provision of the withdrawal agreement so far as applying to the Protocol, and\n(b) any provision of EU law which is applied by, or referred to in, the Protocol (to the extent of the application or reference),\nbut does not include the second sentence of Article 11(1) of the Protocol (which provides that the United Kingdom and the Republic of Ireland may continue to make new arrangements that build on the provisions of the Belfast Agreement in other areas of North-South cooperation on the island of Ireland)."
+
+theorem q258_found : q258.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-2-paragraph-11M, 2026-11-12: The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026, 2(9)(c)(i). Found in regulation-2 of its made text. -/
+def q259 : Quotation where
+  into := "EUWA2018 schedule-2-paragraph-11M"
+  source := "uksi/2026/1186"
+  via := "2(9)(c)(i)"
+  parts := [words!"Windsor Framework"]
+  excerpt := words!"(a) in paragraph (e), for “Protocol on Ireland/Northern Ireland” substitute “Windsor Framework”;"
+
+theorem q259_found : q259.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-2-paragraph-11M, 2026-11-12: The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026, 2(9)(c)(iii). Found in regulation-2 of its made text. -/
+def q260 : Quotation where
+  into := "EUWA2018 schedule-2-paragraph-11M"
+  source := "uksi/2026/1186"
+  via := "2(9)(c)(iii)"
+  parts := [words!"Windsor Framework"]
+  excerpt := words!"(a) in paragraph (e), for “Protocol on Ireland/Northern Ireland” substitute “Windsor Framework”;"
+
+theorem q260_found : q260.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-2-paragraph-11M, 2026-11-12: The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026, 2(9)(c)(v)(aa). Found in regulation-2 of its made text. -/
+def q261 : Quotation where
+  into := "EUWA2018 schedule-2-paragraph-11M"
+  source := "uksi/2026/1186"
+  via := "2(9)(c)(v)(aa)"
+  parts := [words!"Windsor Framework"]
+  excerpt := words!"(a) in paragraph (e), for “Protocol on Ireland/Northern Ireland” substitute “Windsor Framework”;"
+
+theorem q261_found : q261.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-2-paragraph-11N, 2020-05-19: European Union (Withdrawal Agreement) Act 2020, ss. 22. Found in section-22 of its enacted text. -/
+def q262 : Quotation where
+  into := "EUWA2018 schedule-2-paragraph-11N"
+  source := "ukpga/2020/1"
+  via := "ss. 22"
+  parts := [words!"(1) No provision may be made by a devolved authority acting alone in regulations under this Part unless the provision is within the devolved competence of the devolved authority.\n(2) See paragraphs 11P to 11R for the meaning of “devolved competence” for the purposes of this Part."]
+  excerpt := words!"(1) No provision may be made by a devolved authority acting alone in regulations under this Part unless the provision is within the devolved competence of the devolved authority.\n(2) See paragraphs 11P to 11R for the meaning of “devolved competence” for the purposes of this Part."
+
+theorem q262_found : q262.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-2-paragraph-11O, 2020-05-19: European Union (Withdrawal Agreement) Act 2020, ss. 22. Found in section-22 of its enacted text. -/
+def q263 : Quotation where
+  into := "EUWA2018 schedule-2-paragraph-11O"
+  source := "ukpga/2020/1"
+  via := "ss. 22"
+  parts := [words!"Paragraphs 5 to 7 apply for the purposes of this Part as they apply for the purposes of Part 1."]
+  excerpt := words!"11O Paragraphs 5 to 7 apply for the purposes of this Part as they apply for the purposes of Part 1."
+
+theorem q263_found : q263.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-2-paragraph-11P, 2020-05-19: European Union (Withdrawal Agreement) Act 2020, ss. 22. Found in section-22 of its enacted text. -/
+def q264 : Quotation where
+  into := "EUWA2018 schedule-2-paragraph-11P"
+  source := "ukpga/2020/1"
+  via := "ss. 22"
+  parts := [words!"A provision is within the devolved competence of the Scottish Ministers for the purposes of this Part if—\n(a) it would be within the legislative competence of the Scottish Parliament if it were contained in an Act of that Parliament (ignoring section 29(2)(d) of the Scotland Act 1998 so far as relating to EU law), or\n(b) it is provision which could be made in other subordinate legislation by the Scottish Ministers, the First Minister or the Lord Advocate acting alone (ignoring section 57(2) of the Scotland Act 1998 so far as relating to EU law)."]
+  excerpt := words!"11P A provision is within the devolved competence of the Scottish Ministers for the purposes of this Part if—\n(a) it would be within the legislative competence of the Scottish Parliament if it were contained in an Act of that Parliament (ignoring section 29(2)(d) of the Scotland Act 1998 so far as relating to EU law), or\n(b) it is provision which could be made in other subordinate legislation by the Scottish Ministers, the First Minister or the Lord Advocate acting alone (ignoring section 57(2) of the Scotland Act 1998 so far as relating to EU law)."
+
+theorem q264_found : q264.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-2-paragraph-11Q, 2020-05-19: European Union (Withdrawal Agreement) Act 2020, ss. 22. Found in section-22 of its enacted text. -/
+def q265 : Quotation where
+  into := "EUWA2018 schedule-2-paragraph-11Q"
+  source := "ukpga/2020/1"
+  via := "ss. 22"
+  parts := [words!"A provision is within the devolved competence of the Welsh Ministers for the purposes of this Part if—\n(a) it would be within the legislative competence of the National Assembly for Wales if it were contained in an Act of the Assembly (ignoring section 108A(2)(e) of the Government of Wales Act 2006 so far as relating to EU law but including any provision that could be made only with the consent of a Minister of the Crown), or\n(b) it is provision which could be made in other subordinate legislation by the Welsh Ministers acting alone (ignoring section 80(8) of the Government of Wales Act 2006 so far as relating to EU law)."]
+  excerpt := words!"11Q A provision is within the devolved competence of the Welsh Ministers for the purposes of this Part if—\n(a) it would be within the legislative competence of the National Assembly for Wales if it were contained in an Act of the Assembly (ignoring section 108A(2)(e) of the Government of Wales Act 2006 so far as relating to EU law but including any provision that could be made only with the consent of a Minister of the Crown), or\n(b) it is provision which could be made in other subordinate legislation by the Welsh Ministers acting alone (ignoring section 80(8) of the Government of Wales Act 2006 so far as relating to EU law)."
+
+theorem q265_found : q265.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-2-paragraph-11R, 2020-05-19: European Union (Withdrawal Agreement) Act 2020, ss. 22. Found in section-22 of its enacted text. -/
+def q266 : Quotation where
+  into := "EUWA2018 schedule-2-paragraph-11R"
+  source := "ukpga/2020/1"
+  via := "ss. 22"
+  parts := [words!"A provision is within the devolved competence of a Northern Ireland department for the purposes of this Part if—\n(a) the provision, if it were contained in an Act of the Northern Ireland Assembly—\n(i) would be within the legislative competence of the Assembly (ignoring section 6(2)(d) of the Northern Ireland Act 1998 so far as relating to EU law), and\n(ii) would not require the consent of the Secretary of State,\n(b) the provision—\n(i) amends or repeals Northern Ireland legislation, and\n(ii) would, if it were contained in an Act of the Northern Ireland Assembly, be within the legislative competence of the Assembly (ignoring section 6(2)(d) of the Northern Ireland Act 1998 so far as relating to EU law) and require the consent of the Secretary of State, or\n(c) the provision is provision which could be made in other subordinate legislation by any Northern Ireland devolved authority acting alone (ignoring section 24(1)(b) of the Northern Ireland Act 1998)."]
+  excerpt := words!"11R A provision is within the devolved competence of a Northern Ireland department for the purposes of this Part if—\n(a) the provision, if it were contained in an Act of the Northern Ireland Assembly—\n(i) would be within the legislative competence of the Assembly (ignoring section 6(2)(d) of the Northern Ireland Act 1998 so far as relating to EU law), and\n(ii) would not require the consent of the Secretary of State,\n(b) the provision—\n(i) amends or repeals Northern Ireland legislation, and\n(ii) would, if it were contained in an Act of the Northern Ireland Assembly, be within the legislative competence of the Assembly (ignoring section 6(2)(d) of the Northern Ireland Act 1998 so far as relating to EU law) and require the consent of the Secretary of State, or\n(c) the provision is provision which could be made in other subordinate legislation by any Northern Ireland devolved authority acting alone (ignoring section 24(1)(b) of the Northern Ireland Act 1998)."
+
+theorem q266_found : q266.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-4-paragraph-1, 2020-05-19: European Union (Withdrawal Agreement) Act 2020, ss. 28(a). Found in section-28 of its enacted text. -/
+def q267 : Quotation where
+  into := "EUWA2018 schedule-4-paragraph-1"
+  source := "ukpga/2020/1"
+  via := "ss. 28(a)"
+  parts := [words!"\n(aa) section 8B or Part 1B of Schedule 2 (powers in connection with Part 3 of the withdrawal agreement and Part 3 of the EEA EFTA separation agreement), or\n(ab) section 8C or Part 1C of Schedule 2 (powers in connection with the Ireland/Northern Ireland Protocol in the withdrawal agreement)"]
+  excerpt := words!"(aa) section 8B or Part 1B of Schedule 2 (powers in connection with Part 3 of the withdrawal agreement and Part 3 of the EEA EFTA separation agreement), or\n(ab) section 8C or Part 1C of Schedule 2 (powers in connection with the Ireland/Northern Ireland Protocol in the withdrawal agreement)"
+
+theorem q267_found : q267.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-4-paragraph-1, 2026-11-12: The Withdrawal Agreement (Windsor Framework and Governance) (Amendment) Regulations 2026, 2(10). Found in regulation-2 of its made text. -/
+def q268 : Quotation where
+  into := "EUWA2018 schedule-4-paragraph-1"
+  source := "uksi/2026/1186"
+  via := "2(10)"
+  parts := [words!"Windsor Framework"]
+  excerpt := words!"(a) in paragraph (e), for “Protocol on Ireland/Northern Ireland” substitute “Windsor Framework”;"
+
+theorem q268_found : q268.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-4-paragraph-5, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 47(3). Found in schedule-5-paragraph-47 of its enacted text. -/
+def q269 : Quotation where
+  into := "EUWA2018 schedule-4-paragraph-5"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 47(3)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(3) In paragraph 5(1) for “exit day” substitute “IP completion day”."
+
+theorem q269_found : q269.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-4-paragraph-5, 2020-05-19: European Union (Withdrawal Agreement) Act 2020, ss. 28(b)(ii) (read one place over). Found in section-28 of its enacted text. -/
+def q270 : Quotation where
+  into := "EUWA2018 schedule-4-paragraph-5"
+  source := "ukpga/2020/1"
+  via := "ss. 28(b)(ii)"
+  parts := [words!"(2A) This paragraph does not apply in relation to regulations made under paragraph 1(1)(aa) or (ab).\n"]
+  excerpt := words!"(2A) This paragraph does not apply in relation to regulations made under paragraph 1(1)(aa) or (ab)."
+
+theorem q270_found : q270.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-4-paragraph-8, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 47(5). Found in schedule-5-paragraph-47 of its enacted text. -/
+def q271 : Quotation where
+  into := "EUWA2018 schedule-4-paragraph-8"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 47(5)"
+  parts := [words!"IP completion day"]
+  excerpt := words!"(3) In paragraph 5(1) for “exit day” substitute “IP completion day”."
+
+theorem q271_found : q271.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-5-paragraph-1, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 48(2). Found in schedule-5-paragraph-48 of its enacted text. -/
+def q272 : Quotation where
+  into := "EUWA2018 schedule-5-paragraph-1"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 48(2)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraphs 1(1)(a) and (5)(a) and (b) and 2(1) for “exit day” substitute “IP completion day”."
+
+theorem q272_found : q272.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-5-paragraph-1, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 48(2). Found in schedule-5-paragraph-48 of its enacted text. -/
+def q273 : Quotation where
+  into := "EUWA2018 schedule-5-paragraph-1"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 48(2)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraphs 1(1)(a) and (5)(a) and (b) and 2(1) for “exit day” substitute “IP completion day”."
+
+theorem q273_found : q273.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-5-paragraph-1, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 48(2). Found in schedule-5-paragraph-48 of its enacted text. -/
+def q274 : Quotation where
+  into := "EUWA2018 schedule-5-paragraph-1"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 48(2)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraphs 1(1)(a) and (5)(a) and (b) and 2(1) for “exit day” substitute “IP completion day”."
+
+theorem q274_found : q274.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-5-paragraph-2, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 48(2). Found in schedule-5-paragraph-48 of its enacted text. -/
+def q275 : Quotation where
+  into := "EUWA2018 schedule-5-paragraph-2"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 48(2)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraphs 1(1)(a) and (5)(a) and (b) and 2(1) for “exit day” substitute “IP completion day”."
+
+theorem q275_found : q275.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-5-paragraph-4, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 48(4)(a). Found in schedule-5-paragraph-48 of its enacted text. -/
+def q276 : Quotation where
+  into := "EUWA2018 schedule-5-paragraph-4"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 48(4)(a)"
+  parts := [words!"IP completion day"]
+  excerpt := words!"(2) In paragraphs 1(1)(a) and (5)(a) and (b) and 2(1) for “exit day” substitute “IP completion day”."
+
+theorem q276_found : q276.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-5-paragraph-4, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 48(4)(b)(i). Found in schedule-5-paragraph-48 of its enacted text. -/
+def q277 : Quotation where
+  into := "EUWA2018 schedule-5-paragraph-4"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 48(4)(b)(i)"
+  parts := [words!"\n(ca) the EEA EFTA separation agreement,\n(cb) the Swiss citizens' rights agreement,\n(cc) the withdrawal agreement,"]
+  excerpt := words!"(ca) the EEA EFTA separation agreement,\n(cb) the Swiss citizens’ rights agreement,\n(cc) the withdrawal agreement,"
+
+theorem q277_found : q277.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-5-paragraph-4, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 48(4)(b)(ii). Found in schedule-5-paragraph-48 of its enacted text. -/
+def q278 : Quotation where
+  into := "EUWA2018 schedule-5-paragraph-4"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 48(4)(b)(ii)"
+  parts := [words!", (ca), (cb) or (cc)"]
+  excerpt := words!"(ii) in paragraph (d) for “or (c)” substitute “, (c), (ca), (cb) or (cc)”."
+
+theorem q278_found : q278.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-7-paragraph-8A, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 51. Found in schedule-5-paragraph-51 of its enacted text. -/
+def q279 : Quotation where
+  into := "EUWA2018 schedule-7-paragraph-8A"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 51"
+  parts := [words!"A statutory instrument containing regulations under section 1A(3)(a)(ii) may not be made unless a draft of the instrument has been laid before, and approved by a resolution of, each House of Parliament."]
+  excerpt := words!"8A A statutory instrument containing regulations under section 1A(3)(a)(ii) may not be made unless a draft of the instrument has been laid before, and approved by a resolution of, each House of Parliament."
+
+theorem q279_found : q279.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-7-paragraph-8B, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 51. Found in schedule-5-paragraph-51 of its enacted text. -/
+def q280 : Quotation where
+  into := "EUWA2018 schedule-7-paragraph-8B"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 51"
+  parts := [words!"(1) A statutory instrument containing regulations under section 8A which amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nmay not be made unless a draft of the instrument has been laid before, and approved by a resolution of, each House of Parliament.\n(2) Any other statutory instrument containing regulations under section 8A is subject to annulment in pursuance of a resolution of either House of Parliament.\n(3) Regulations under Part 1A of Schedule 2 of the Scottish Ministers acting alone which amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nare subject to the affirmative procedure (see section 29 of the Interpretation and Legislative Reform (Scotland) Act 2010 (asp 10)).\n(4) Any other regulations under Part 1A of Schedule 2 of the Scottish Ministers acting alone are subject to the negative procedure (see section 28 of the Interpretation and Legislative Reform (Scotland) Act 2010).\n(5) A statutory instrument containing regulations under Part 1A of Schedule 2 of the Welsh Ministers acting alone which amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nmay not be made unless a draft of the instrument has been laid before, and approved by a resolution of, the National Assembly for Wales.\n(6) Any other statutory instrument containing regulations under Part 1A of Schedule 2 of the Welsh Ministers acting alone is subject to annulment in pursuance of a resolution of the National Assembly for Wales.\n(7) Regulations under Part 1A of Schedule 2 of a Northern Ireland department acting alone which amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nmay not be made unless a draft of the regulations has been laid before, and approved by a resolution of, the Northern Ireland Assembly.\n(8) Any other regulations under Part 1A of Schedule 2 of a Northern Ireland department acting alone are subject to negative resolution within the meaning of section 41(6) of the Interpretation Act (Northern Ireland) 1954 as if they were a statutory instrument within the meaning of that Act."]
+  excerpt := words!"(1) A statutory instrument containing regulations under section 8A which amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nmay not be made unless a draft of the instrument has been laid before, and approved by a resolution of, each House of Parliament.\n(2) Any other statutory instrument containing regulations under section 8A is subject to annulment in pursuance of a resolution of either House of Parliament.\n(3) Regulations under Part 1A of Schedule 2 of the Scottish Ministers acting alone which amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nare subject to the affirmative procedure (see section 29 of the Interpretation and Legislative Reform (Scotland) Act 2010 (asp 10)).\n(4) Any other regulations under Part 1A of Schedule 2 of the Scottish Ministers acting alone are subject to the negative procedure (see section 28 of the Interpretation and Legislative Reform (Scotland) Act 2010).\n(5) A statutory instrument containing regulations under Part 1A of Schedule 2 of the Welsh Ministers acting alone which amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nmay not be made unless a draft of the instrument has been laid before, and approved by a resolution of, the National Assembly for Wales.\n(6) Any other statutory instrument containing regulations under Part 1A of Schedule 2 of the Welsh Ministers acting alone is subject to annulment in pursuance of a resolution of the National Assembly for Wales.\n(7) Regulations under Part 1A of Schedule 2 of a Northern Ireland department acting alone which amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nmay not be made unless a draft of the regulations has been laid before, and approved by a resolution of, the Northern Ireland Assembly.\n(8) Any other regulations under Part 1A of Schedule 2 of a Northern Ireland department acting alone are subject to negative resolution within the meaning of section 41(6) of the Interpretation Act (Northern Ireland) 1954 as if they were a statutory instrument within the meaning of that Act."
+
+theorem q280_found : q280.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-7-paragraph-8C, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 51. Found in schedule-5-paragraph-51 of its enacted text. -/
+def q281 : Quotation where
+  into := "EUWA2018 schedule-7-paragraph-8C"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 51"
+  parts := [words!"(1) This paragraph applies to regulations under Part 1A of Schedule 2 of a Minister of the Crown acting jointly with a devolved authority.\n(2) The procedure provided for by sub-paragraph (3) or (4) applies in relation to regulations to which this paragraph applies as well as any other procedure provided for by this paragraph which is applicable in relation to the regulations concerned.\n(3) A statutory instrument containing regulations to which this paragraph applies which amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nmay not be made unless a draft of the instrument has been laid before, and approved by a resolution of, each House of Parliament.\n(4) Any other statutory instrument containing regulations to which this paragraph applies is subject to annulment in pursuance of a resolution of either House of Parliament.\n(5) Regulations to which this paragraph applies which are made jointly with the Scottish Ministers and amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nare subject to the affirmative procedure.\n(6) Any other regulations to which this paragraph applies which are made jointly with the Scottish Ministers are subject to the negative procedure.\n(7) Section 29 of the Interpretation and Legislative Reform (Scotland) Act 2010 (affirmative procedure) applies in relation to regulations to which sub-paragraph (5) applies as it applies in relation to devolved subordinate legislation (within the meaning of Part 2 of that Act) which is subject to the affirmative procedure (but as if references to a Scottish statutory instrument were references to a statutory instrument).\n(8) Sections 28(2), (3) and (8) and 31 of the Interpretation and Legislative Reform (Scotland) Act 2010 (negative procedure etc.) apply in relation to regulations to which sub-paragraph (6) applies as they apply in relation to devolved subordinate legislation (within the meaning of Part 2 of that Act) which is subject to the negative procedure (but as if references to a Scottish statutory instrument were references to a statutory instrument).\n(9) Section 32 of the Interpretation and Legislative Reform (Scotland) Act 2010 (laying) applies in relation to the laying before the Scottish Parliament of a statutory instrument containing regulations to which sub-paragraph (5) or (6) applies as it applies in relation to the laying before that Parliament of a Scottish statutory instrument (within the meaning of Part 2 of that Act).\n(10) A statutory instrument containing regulations to which this paragraph applies which are made jointly with the Welsh Ministers and amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nmay not be made unless a draft of the instrument has been laid before, and approved by a resolution of, the National Assembly for Wales.\n(11) Any other statutory instrument containing regulations to which this paragraph applies which are made jointly with the Welsh Ministers is subject to annulment in pursuance of a resolution of the National Assembly for Wales.\n(12) Regulations to which this paragraph applies which are made jointly with a Northern Ireland department and amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nmay not be made unless a draft of the regulations has been laid before, and approved by a resolution of, the Northern Ireland Assembly.\n(13) Any other regulations to which this paragraph applies which are made jointly with a Northern Ireland department are subject to negative resolution within the meaning of section 41(6) of the Interpretation Act (Northern Ireland) 1954 as if they were a statutory instrument within the meaning of that Act.\n(14) If in accordance with sub-paragraph (4), (6), (11) or (13)—\n(a) either House of Parliament resolves that an address be presented to Her Majesty praying that an instrument be annulled, or\n(b) a relevant devolved legislature resolves that an instrument be annulled,\nnothing further is to be done under the instrument after the date of the resolution and Her Majesty may by Order in Council revoke the instrument.\n(15) In sub-paragraph (14) “relevant devolved legislature” means—\n(a) in the case of regulations made jointly with the Scottish Ministers, the Scottish Parliament,\n(b) in the case of regulations made jointly with the Welsh Ministers, the National Assembly for Wales, and\n(c) in the case of regulations made jointly with a Northern Ireland department, the Northern Ireland Assembly.\n(16) Sub-paragraph (14) does not affect the validity of anything previously done under the instrument or prevent the making of a new instrument.\n(17) Sub-paragraphs (14) to (16) apply in place of provision made by any other enactment about the effect of such a resolution."]
+  excerpt := words!"(1) This paragraph applies to regulations under Part 1A of Schedule 2 of a Minister of the Crown acting jointly with a devolved authority.\n(2) The procedure provided for by sub-paragraph (3) or (4) applies in relation to regulations to which this paragraph applies as well as any other procedure provided for by this paragraph which is applicable in relation to the regulations concerned.\n(3) A statutory instrument containing regulations to which this paragraph applies which amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nmay not be made unless a draft of the instrument has been laid before, and approved by a resolution of, each House of Parliament.\n(4) Any other statutory instrument containing regulations to which this paragraph applies is subject to annulment in pursuance of a resolution of either House of Parliament.\n(5) Regulations to which this paragraph applies which are made jointly with the Scottish Ministers and amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nare subject to the affirmative procedure.\n(6) Any other regulations to which this paragraph applies which are made jointly with the Scottish Ministers are subject to the negative procedure.\n(7) Section 29 of the Interpretation and Legislative Reform (Scotland) Act 2010 (affirmative procedure) applies in relation to regulations to which sub-paragraph (5) applies as it applies in relation to devolved subordinate legislation (within the meaning of Part 2 of that Act) which is subject to the affirmative procedure (but as if references to a Scottish statutory instrument were references to a statutory instrument).\n(8) Sections 28(2), (3) and (8) and 31 of the Interpretation and Legislative Reform (Scotland) Act 2010 (negative procedure etc.) apply in relation to regulations to which sub-paragraph (6) applies as they apply in relation to devolved subordinate legislation (within the meaning of Part 2 of that Act) which is subject to the negative procedure (but as if references to a Scottish statutory instrument were references to a statutory instrument).\n(9) Section 32 of the Interpretation and Legislative Reform (Scotland) Act 2010 (laying) applies in relation to the laying before the Scottish Parliament of a statutory instrument containing regulations to which sub-paragraph (5) or (6) applies as it applies in relation to the laying before that Parliament of a Scottish statutory instrument (within the meaning of Part 2 of that Act).\n(10) A statutory instrument containing regulations to which this paragraph applies which are made jointly with the Welsh Ministers and amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nmay not be made unless a draft of the instrument has been laid before, and approved by a resolution of, the National Assembly for Wales.\n(11) Any other statutory instrument containing regulations to which this paragraph applies which are made jointly with the Welsh Ministers is subject to annulment in pursuance of a resolution of the National Assembly for Wales.\n(12) Regulations to which this paragraph applies which are made jointly with a Northern Ireland department and amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nmay not be made unless a draft of the regulations has been laid before, and approved by a resolution of, the Northern Ireland Assembly.\n(13) Any other regulations to which this paragraph applies which are made jointly with a Northern Ireland department are subject to negative resolution within the meaning of section 41(6) of the Interpretation Act (Northern Ireland) 1954 as if they were a statutory instrument within the meaning of that Act.\n(14) If in accordance with sub-paragraph (4), (6), (11) or (13)—\n(a) either House of Parliament resolves that an address be presented to Her Majesty praying that an instrument be annulled, or\n(b) a relevant devolved legislature resolves that an instrument be annulled,\nnothing further is to be done under the instrument after the date of the resolution and Her Majesty may by Order in Council revoke the instrument.\n(15) In sub-paragraph (14) “relevant devolved legislature” means—\n(a) in the case of regulations made jointly with the Scottish Ministers, the Scottish Parliament,\n(b) in the case of regulations made jointly with the Welsh Ministers, the National Assembly for Wales, and\n(c) in the case of regulations made jointly with a Northern Ireland department, the Northern Ireland Assembly.\n(16) Sub-paragraph (14) does not affect the validity of anything previously done under the instrument or prevent the making of a new instrument.\n(17) Sub-paragraphs (14) to (16) apply in place of provision made by any other enactment about the effect of such a resolution."
+
+theorem q281_found : q281.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-7-paragraph-8D, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 51. Found in schedule-5-paragraph-51 of its enacted text. -/
+def q282 : Quotation where
+  into := "EUWA2018 schedule-7-paragraph-8D"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 51"
+  parts := [words!"(1) A statutory instrument containing regulations under section 8B which amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nmay not be made unless a draft of the instrument has been laid before, and approved by a resolution of, each House of Parliament.\n(2) Any other statutory instrument containing regulations under section 8B is subject to annulment in pursuance of a resolution of either House of Parliament.\n(3) Regulations under Part 1B of Schedule 2 of the Scottish Ministers acting alone which amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nare subject to the affirmative procedure (see section 29 of the Interpretation and Legislative Reform (Scotland) Act 2010).\n(4) Any other regulations under Part 1B of Schedule 2 of the Scottish Ministers acting alone are subject to the negative procedure (see section 28 of the Interpretation and Legislative Reform (Scotland) Act 2010).\n(5) A statutory instrument containing regulations under Part 1B of Schedule 2 of the Welsh Ministers acting alone which amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nmay not be made unless a draft of the instrument has been laid before, and approved by a resolution of, the National Assembly for Wales.\n(6) Any other statutory instrument containing regulations under Part 1B of Schedule 2 of the Welsh Ministers acting alone is subject to annulment in pursuance of a resolution of the National Assembly for Wales.\n(7) Regulations under Part 1B of Schedule 2 of a Northern Ireland department acting alone which amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nmay not be made unless a draft of the regulations has been laid before, and approved by a resolution of, the Northern Ireland Assembly.\n(8) Any other regulations under Part 1B of Schedule 2 of a Northern Ireland department acting alone are subject to negative resolution within the meaning of section 41(6) of the Interpretation Act (Northern Ireland) 1954 as if they were a statutory instrument within the meaning of that Act."]
+  excerpt := words!"(1) A statutory instrument containing regulations under section 8B which amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nmay not be made unless a draft of the instrument has been laid before, and approved by a resolution of, each House of Parliament.\n(2) Any other statutory instrument containing regulations under section 8B is subject to annulment in pursuance of a resolution of either House of Parliament.\n(3) Regulations under Part 1B of Schedule 2 of the Scottish Ministers acting alone which amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nare subject to the affirmative procedure (see section 29 of the Interpretation and Legislative Reform (Scotland) Act 2010).\n(4) Any other regulations under Part 1B of Schedule 2 of the Scottish Ministers acting alone are subject to the negative procedure (see section 28 of the Interpretation and Legislative Reform (Scotland) Act 2010).\n(5) A statutory instrument containing regulations under Part 1B of Schedule 2 of the Welsh Ministers acting alone which amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nmay not be made unless a draft of the instrument has been laid before, and approved by a resolution of, the National Assembly for Wales.\n(6) Any other statutory instrument containing regulations under Part 1B of Schedule 2 of the Welsh Ministers acting alone is subject to annulment in pursuance of a resolution of the National Assembly for Wales.\n(7) Regulations under Part 1B of Schedule 2 of a Northern Ireland department acting alone which amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nmay not be made unless a draft of the regulations has been laid before, and approved by a resolution of, the Northern Ireland Assembly.\n(8) Any other regulations under Part 1B of Schedule 2 of a Northern Ireland department acting alone are subject to negative resolution within the meaning of section 41(6) of the Interpretation Act (Northern Ireland) 1954 as if they were a statutory instrument within the meaning of that Act."
+
+theorem q282_found : q282.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-7-paragraph-8E, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 51. Found in schedule-5-paragraph-51 of its enacted text. -/
+def q283 : Quotation where
+  into := "EUWA2018 schedule-7-paragraph-8E"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 51"
+  parts := [words!"(1) This paragraph applies to regulations under Part 1B of Schedule 2 of a Minister of the Crown acting jointly with a devolved authority.\n(2) The procedure provided for by sub-paragraph (3) or (4) applies in relation to regulations to which this paragraph applies as well as any other procedure provided for by this paragraph which is applicable in relation to the regulations concerned.\n(3) A statutory instrument containing regulations to which this paragraph applies which amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nmay not be made unless a draft of the instrument has been laid before, and approved by a resolution of, each House of Parliament.\n(4) Any other statutory instrument containing regulations to which this paragraph applies is subject to annulment in pursuance of a resolution of either House of Parliament.\n(5) Regulations to which this paragraph applies which are made jointly with the Scottish Ministers and amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nare subject to the affirmative procedure.\n(6) Any other regulations to which this paragraph applies which are made jointly with the Scottish Ministers are subject to the negative procedure.\n(7) Section 29 of the Interpretation and Legislative Reform (Scotland) Act 2010 (affirmative procedure) applies in relation to regulations to which sub-paragraph (5) applies as it applies in relation to devolved subordinate legislation (within the meaning of Part 2 of that Act) which is subject to the affirmative procedure (but as if references to a Scottish statutory instrument were references to a statutory instrument).\n(8) Sections 28(2), (3) and (8) and 31 of the Interpretation and Legislative Reform (Scotland) Act 2010 (negative procedure etc.) apply in relation to regulations to which sub-paragraph (6) applies as they apply in relation to devolved subordinate legislation (within the meaning of Part 2 of that Act) which is subject to the negative procedure (but as if references to a Scottish statutory instrument were references to a statutory instrument).\n(9) Section 32 of the Interpretation and Legislative Reform (Scotland) Act 2010 (laying) applies in relation to the laying before the Scottish Parliament of a statutory instrument containing regulations to which sub-paragraph (5) or (6) applies as it applies in relation to the laying before that Parliament of a Scottish statutory instrument (within the meaning of Part 2 of that Act).\n(10) A statutory instrument containing regulations to which this paragraph applies which are made jointly with the Welsh Ministers and amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nmay not be made unless a draft of the instrument has been laid before, and approved by a resolution of, the National Assembly for Wales.\n(11) Any other statutory instrument containing regulations to which this paragraph applies which are made jointly with the Welsh Ministers is subject to annulment in pursuance of a resolution of the National Assembly for Wales.\n(12) Regulations to which this paragraph applies which are made jointly with a Northern Ireland department and amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nmay not be made unless a draft of the regulations has been laid before, and approved by a resolution of, the Northern Ireland Assembly.\n(13) Any other regulations to which this paragraph applies which are made jointly with a Northern Ireland department are subject to negative resolution within the meaning of section 41(6) of the Interpretation Act (Northern Ireland) 1954 as if they were a statutory instrument within the meaning of that Act.\n(14) If in accordance with sub-paragraph (4), (6), (11) or (13)—\n(a) either House of Parliament resolves that an address be presented to Her Majesty praying that an instrument be annulled, or\n(b) a relevant devolved legislature resolves that an instrument be annulled,\nnothing further is to be done under the instrument after the date of the resolution and Her Majesty may by Order in Council revoke the instrument.\n(15) In sub-paragraph (14) “relevant devolved legislature” means—\n(a) in the case of regulations made jointly with the Scottish Ministers, the Scottish Parliament,\n(b) in the case of regulations made jointly with the Welsh Ministers, the National Assembly for Wales, and\n(c) in the case of regulations made jointly with a Northern Ireland department, the Northern Ireland Assembly.\n(16) Sub-paragraph (14) does not affect the validity of anything previously done under the instrument or prevent the making of a new instrument.\n(17) Sub-paragraphs (14) to (16) apply in place of provision made by any other enactment about the effect of such a resolution."]
+  excerpt := words!"(1) This paragraph applies to regulations under Part 1B of Schedule 2 of a Minister of the Crown acting jointly with a devolved authority.\n(2) The procedure provided for by sub-paragraph (3) or (4) applies in relation to regulations to which this paragraph applies as well as any other procedure provided for by this paragraph which is applicable in relation to the regulations concerned.\n(3) A statutory instrument containing regulations to which this paragraph applies which amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nmay not be made unless a draft of the instrument has been laid before, and approved by a resolution of, each House of Parliament.\n(4) Any other statutory instrument containing regulations to which this paragraph applies is subject to annulment in pursuance of a resolution of either House of Parliament.\n(5) Regulations to which this paragraph applies which are made jointly with the Scottish Ministers and amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nare subject to the affirmative procedure.\n(6) Any other regulations to which this paragraph applies which are made jointly with the Scottish Ministers are subject to the negative procedure.\n(7) Section 29 of the Interpretation and Legislative Reform (Scotland) Act 2010 (affirmative procedure) applies in relation to regulations to which sub-paragraph (5) applies as it applies in relation to devolved subordinate legislation (within the meaning of Part 2 of that Act) which is subject to the affirmative procedure (but as if references to a Scottish statutory instrument were references to a statutory instrument).\n(8) Sections 28(2), (3) and (8) and 31 of the Interpretation and Legislative Reform (Scotland) Act 2010 (negative procedure etc.) apply in relation to regulations to which sub-paragraph (6) applies as they apply in relation to devolved subordinate legislation (within the meaning of Part 2 of that Act) which is subject to the negative procedure (but as if references to a Scottish statutory instrument were references to a statutory instrument).\n(9) Section 32 of the Interpretation and Legislative Reform (Scotland) Act 2010 (laying) applies in relation to the laying before the Scottish Parliament of a statutory instrument containing regulations to which sub-paragraph (5) or (6) applies as it applies in relation to the laying before that Parliament of a Scottish statutory instrument (within the meaning of Part 2 of that Act).\n(10) A statutory instrument containing regulations to which this paragraph applies which are made jointly with the Welsh Ministers and amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nmay not be made unless a draft of the instrument has been laid before, and approved by a resolution of, the National Assembly for Wales.\n(11) Any other statutory instrument containing regulations to which this paragraph applies which are made jointly with the Welsh Ministers is subject to annulment in pursuance of a resolution of the National Assembly for Wales.\n(12) Regulations to which this paragraph applies which are made jointly with a Northern Ireland department and amend, repeal or revoke—\n(a) primary legislation, or\n(b) retained direct principal EU legislation,\nmay not be made unless a draft of the regulations has been laid before, and approved by a resolution of, the Northern Ireland Assembly.\n(13) Any other regulations to which this paragraph applies which are made jointly with a Northern Ireland department are subject to negative resolution within the meaning of section 41(6) of the Interpretation Act (Northern Ireland) 1954 as if they were a statutory instrument within the meaning of that Act.\n(14) If in accordance with sub-paragraph (4), (6), (11) or (13)—\n(a) either House of Parliament resolves that an address be presented to Her Majesty praying that an instrument be annulled, or\n(b) a relevant devolved legislature resolves that an instrument be annulled,\nnothing further is to be done under the instrument after the date of the resolution and Her Majesty may by Order in Council revoke the instrument.\n(15) In sub-paragraph (14) “relevant devolved legislature” means—\n(a) in the case of regulations made jointly with the Scottish Ministers, the Scottish Parliament,\n(b) in the case of regulations made jointly with the Welsh Ministers, the National Assembly for Wales, and\n(c) in the case of regulations made jointly with a Northern Ireland department, the Northern Ireland Assembly.\n(16) Sub-paragraph (14) does not affect the validity of anything previously done under the instrument or prevent the making of a new instrument.\n(17) Sub-paragraphs (14) to (16) apply in place of provision made by any other enactment about the effect of such a resolution."
+
+theorem q283_found : q283.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-7-paragraph-8F, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 51. Found in schedule-5-paragraph-51 of its enacted text. -/
+def q284 : Quotation where
+  into := "EUWA2018 schedule-7-paragraph-8F"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 51"
+  parts := [words!"(1) A statutory instrument containing regulations under section 8C(1) which contain provision falling within sub-paragraph (2) may not be made unless a draft of the instrument has been laid before, and approved by a resolution of, each House of Parliament.\n(2) Provision falls within this sub-paragraph if it—\n(a) amends, repeals or revokes primary legislation or retained direct principal EU legislation,\n(b) establishes a public authority,\n(c) relates to a fee in respect of a function exercisable by a public authority in the United Kingdom,\n(d) creates, or widens the scope of, a criminal offence,\n(e) creates or amends a power to legislate, or\n(f) facilitates the access to the market within Great Britain of qualifying Northern Ireland goods.\n(3) Any other statutory instrument containing regulations under section 8C(1) is subject to annulment in pursuance of a resolution of either House of Parliament.\n(4) A statutory instrument containing regulations under section 8C(6) may not be made unless a draft of the instrument has been laid before, and approved by a resolution of, each House of Parliament.\n(5) Regulations under Part 1C of Schedule 2 of the Scottish Ministers acting alone which contain provision falling within sub-paragraph (2) are subject to the affirmative procedure (see section 29 of the Interpretation and Legislative Reform (Scotland) Act 2010).\n(6) Any other regulations under Part 1C of Schedule 2 of the Scottish Ministers acting alone are subject to the negative procedure (see section 28 of the Interpretation and Legislative Reform (Scotland) Act 2010).\n(7) A statutory instrument containing regulations under Part 1C of Schedule 2 of the Welsh Ministers acting alone which contain provision falling within sub-paragraph (2) may not be made unless a draft of the instrument has been laid before, and approved by a resolution of, the National Assembly for Wales.\n(8) Any other statutory instrument containing regulations under Part 1C of Schedule 2 of the Welsh Ministers acting alone is subject to annulment in pursuance of a resolution of the National Assembly for Wales.\n(9) Regulations under Part 1C of Schedule 2 of a Northern Ireland department acting alone which contain provision falling within sub-paragraph (2) may not be made unless a draft of the regulations has been laid before, and approved by a resolution of, the Northern Ireland Assembly.\n(10) Any other regulations under Part 1C of Schedule 2 of a Northern Ireland department acting alone are subject to negative resolution within the meaning of section 41(6) of the Interpretation Act (Northern Ireland) 1954 as if they were a statutory instrument within the meaning of that Act."]
+  excerpt := words!"(1) A statutory instrument containing regulations under section 8C(1) which contain provision falling within sub-paragraph (2) may not be made unless a draft of the instrument has been laid before, and approved by a resolution of, each House of Parliament.\n(2) Provision falls within this sub-paragraph if it—\n(a) amends, repeals or revokes primary legislation or retained direct principal EU legislation,\n(b) establishes a public authority,\n(c) relates to a fee in respect of a function exercisable by a public authority in the United Kingdom,\n(d) creates, or widens the scope of, a criminal offence,\n(e) creates or amends a power to legislate, or\n(f) facilitates the access to the market within Great Britain of qualifying Northern Ireland goods.\n(3) Any other statutory instrument containing regulations under section 8C(1) is subject to annulment in pursuance of a resolution of either House of Parliament.\n(4) A statutory instrument containing regulations under section 8C(6) may not be made unless a draft of the instrument has been laid before, and approved by a resolution of, each House of Parliament.\n(5) Regulations under Part 1C of Schedule 2 of the Scottish Ministers acting alone which contain provision falling within sub-paragraph (2) are subject to the affirmative procedure (see section 29 of the Interpretation and Legislative Reform (Scotland) Act 2010).\n(6) Any other regulations under Part 1C of Schedule 2 of the Scottish Ministers acting alone are subject to the negative procedure (see section 28 of the Interpretation and Legislative Reform (Scotland) Act 2010).\n(7) A statutory instrument containing regulations under Part 1C of Schedule 2 of the Welsh Ministers acting alone which contain provision falling within sub-paragraph (2) may not be made unless a draft of the instrument has been laid before, and approved by a resolution of, the National Assembly for Wales.\n(8) Any other statutory instrument containing regulations under Part 1C of Schedule 2 of the Welsh Ministers acting alone is subject to annulment in pursuance of a resolution of the National Assembly for Wales.\n(9) Regulations under Part 1C of Schedule 2 of a Northern Ireland department acting alone which contain provision falling within sub-paragraph (2) may not be made unless a draft of the regulations has been laid before, and approved by a resolution of, the Northern Ireland Assembly.\n(10) Any other regulations under Part 1C of Schedule 2 of a Northern Ireland department acting alone are subject to negative resolution within the meaning of section 41(6) of the Interpretation Act (Northern Ireland) 1954 as if they were a statutory instrument within the meaning of that Act."
+
+theorem q284_found : q284.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-7-paragraph-8G, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 51. Found in schedule-5-paragraph-51 of its enacted text. -/
+def q285 : Quotation where
+  into := "EUWA2018 schedule-7-paragraph-8G"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 51"
+  parts := [words!"(1) This paragraph applies to regulations under Part 1C of Schedule 2 of a Minister of the Crown acting jointly with a devolved authority.\n(2) The procedure provided for by sub-paragraph (3) or (4) applies in relation to regulations to which this paragraph applies as well as any other procedure provided for by this paragraph which is applicable in relation to the regulations concerned.\n(3) A statutory instrument containing regulations to which this paragraph applies which contain provision falling within paragraph 8F(2) may not be made unless a draft of the instrument has been laid before, and approved by a resolution of, each House of Parliament.\n(4) Any other statutory instrument containing regulations to which this paragraph applies is subject to annulment in pursuance of a resolution of either House of Parliament.\n(5) Regulations to which this paragraph applies which are made jointly with the Scottish Ministers and contain provision falling within paragraph 8F(2) are subject to the affirmative procedure.\n(6) Any other regulations to which this paragraph applies which are made jointly with the Scottish Ministers are subject to the negative procedure.\n(7) Section 29 of the Interpretation and Legislative Reform (Scotland) Act 2010 (affirmative procedure) applies in relation to regulations to which sub-paragraph (5) applies as it applies in relation to devolved subordinate legislation (within the meaning of Part 2 of that Act) which is subject to the affirmative procedure (but as if references to a Scottish statutory instrument were references to a statutory instrument).\n(8) Sections 28(2), (3) and (8) and 31 of the Interpretation and Legislative Reform (Scotland) Act 2010 (negative procedure etc.) apply in relation to regulations to which sub-paragraph (6) applies as they apply in relation to devolved subordinate legislation (within the meaning of Part 2 of that Act) which is subject to the negative procedure (but as if references to a Scottish statutory instrument were references to a statutory instrument).\n(9) Section 32 of the Interpretation and Legislative Reform (Scotland) Act 2010 (laying) applies in relation to the laying before the Scottish Parliament of a statutory instrument containing regulations to which sub-paragraph (5) or (6) applies as it applies in relation to the laying before that Parliament of a Scottish statutory instrument (within the meaning of Part 2 of that Act).\n(10) A statutory instrument containing regulations to which this paragraph applies which are made jointly with the Welsh Ministers and contain provision falling within paragraph 8F(2) may not be made unless a draft of the instrument has been laid before, and approved by a resolution of, the National Assembly for Wales.\n(11) Any other statutory instrument containing regulations to which this paragraph applies which are made jointly with the Welsh Ministers is subject to annulment in pursuance of a resolution of the National Assembly for Wales.\n(12) Regulations to which this paragraph applies which are made jointly with a Northern Ireland department and contain provision falling within paragraph 8F(2) may not be made unless a draft of the regulations has been laid before, and approved by a resolution of, the Northern Ireland Assembly.\n(13) Any other regulations to which this paragraph applies which are made jointly with a Northern Ireland department are subject to negative resolution within the meaning of section 41(6) of the Interpretation Act (Northern Ireland) 1954 as if they were a statutory instrument within the meaning of that Act.\n(14) If in accordance with sub-paragraph (4), (6), (11) or (13)—\n(a) either House of Parliament resolves that an address be presented to Her Majesty praying that an instrument be annulled, or\n(b) a relevant devolved legislature resolves that an instrument be annulled,\nnothing further is to be done under the instrument after the date of the resolution and Her Majesty may by Order in Council revoke the instrument.\n(15) In sub-paragraph (14) “relevant devolved legislature” means—\n(a) in the case of regulations made jointly with the Scottish Ministers, the Scottish Parliament,\n(b) in the case of regulations made jointly with the Welsh Ministers, the National Assembly for Wales, and\n(c) in the case of regulations made jointly with a Northern Ireland department, the Northern Ireland Assembly.\n(16) Sub-paragraph (14) does not affect the validity of anything previously done under the instrument or prevent the making of a new instrument.\n(17) Sub-paragraphs (14) to (16) apply in place of provision made by any other enactment about the effect of such a resolution."]
+  excerpt := words!"(1) This paragraph applies to regulations under Part 1C of Schedule 2 of a Minister of the Crown acting jointly with a devolved authority.\n(2) The procedure provided for by sub-paragraph (3) or (4) applies in relation to regulations to which this paragraph applies as well as any other procedure provided for by this paragraph which is applicable in relation to the regulations concerned.\n(3) A statutory instrument containing regulations to which this paragraph applies which contain provision falling within paragraph 8F(2) may not be made unless a draft of the instrument has been laid before, and approved by a resolution of, each House of Parliament.\n(4) Any other statutory instrument containing regulations to which this paragraph applies is subject to annulment in pursuance of a resolution of either House of Parliament.\n(5) Regulations to which this paragraph applies which are made jointly with the Scottish Ministers and contain provision falling within paragraph 8F(2) are subject to the affirmative procedure.\n(6) Any other regulations to which this paragraph applies which are made jointly with the Scottish Ministers are subject to the negative procedure.\n(7) Section 29 of the Interpretation and Legislative Reform (Scotland) Act 2010 (affirmative procedure) applies in relation to regulations to which sub-paragraph (5) applies as it applies in relation to devolved subordinate legislation (within the meaning of Part 2 of that Act) which is subject to the affirmative procedure (but as if references to a Scottish statutory instrument were references to a statutory instrument).\n(8) Sections 28(2), (3) and (8) and 31 of the Interpretation and Legislative Reform (Scotland) Act 2010 (negative procedure etc.) apply in relation to regulations to which sub-paragraph (6) applies as they apply in relation to devolved subordinate legislation (within the meaning of Part 2 of that Act) which is subject to the negative procedure (but as if references to a Scottish statutory instrument were references to a statutory instrument).\n(9) Section 32 of the Interpretation and Legislative Reform (Scotland) Act 2010 (laying) applies in relation to the laying before the Scottish Parliament of a statutory instrument containing regulations to which sub-paragraph (5) or (6) applies as it applies in relation to the laying before that Parliament of a Scottish statutory instrument (within the meaning of Part 2 of that Act).\n(10) A statutory instrument containing regulations to which this paragraph applies which are made jointly with the Welsh Ministers and contain provision falling within paragraph 8F(2) may not be made unless a draft of the instrument has been laid before, and approved by a resolution of, the National Assembly for Wales.\n(11) Any other statutory instrument containing regulations to which this paragraph applies which are made jointly with the Welsh Ministers is subject to annulment in pursuance of a resolution of the National Assembly for Wales.\n(12) Regulations to which this paragraph applies which are made jointly with a Northern Ireland department and contain provision falling within paragraph 8F(2) may not be made unless a draft of the regulations has been laid before, and approved by a resolution of, the Northern Ireland Assembly.\n(13) Any other regulations to which this paragraph applies which are made jointly with a Northern Ireland department are subject to negative resolution within the meaning of section 41(6) of the Interpretation Act (Northern Ireland) 1954 as if they were a statutory instrument within the meaning of that Act.\n(14) If in accordance with sub-paragraph (4), (6), (11) or (13)—\n(a) either House of Parliament resolves that an address be presented to Her Majesty praying that an instrument be annulled, or\n(b) a relevant devolved legislature resolves that an instrument be annulled,\nnothing further is to be done under the instrument after the date of the resolution and Her Majesty may by Order in Council revoke the instrument.\n(15) In sub-paragraph (14) “relevant devolved legislature” means—\n(a) in the case of regulations made jointly with the Scottish Ministers, the Scottish Parliament,\n(b) in the case of regulations made jointly with the Welsh Ministers, the National Assembly for Wales, and\n(c) in the case of regulations made jointly with a Northern Ireland department, the Northern Ireland Assembly.\n(16) Sub-paragraph (14) does not affect the validity of anything previously done under the instrument or prevent the making of a new instrument.\n(17) Sub-paragraphs (14) to (16) apply in place of provision made by any other enactment about the effect of such a resolution."
+
+theorem q285_found : q285.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-7-paragraph-9A, 2020-05-19: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 52(2). Found in schedule-5-paragraph-52 of its enacted text. -/
+def q286 : Quotation where
+  into := "EUWA2018 schedule-7-paragraph-9A"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 52(2)"
+  parts := [words!"A statutory instrument containing regulations under section 6(5A) may not be made unless a draft of the instrument has been laid before, and approved by a resolution of, each House of Parliament."]
+  excerpt := words!"9A A statutory instrument containing regulations under section 6(5A) may not be made unless a draft of the instrument has been laid before, and approved by a resolution of, each House of Parliament."
+
+theorem q286_found : q286.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-7-paragraph-14, 2019-04-08: European Union (Withdrawal) Act 2019, ss. 2. Found in section-2 of its enacted text. -/
+def q287 : Quotation where
+  into := "EUWA2018 schedule-7-paragraph-14"
+  source := "ukpga/2019/16"
+  via := "ss. 2"
+  parts := [words!"is subject to annulment in pursuance"]
+  excerpt := words!"In paragraph 14 of Schedule 7 to the European Union (Withdrawal) Act 2018 (regulations amending the definition of “exit day” to be subject to approval by each House of Parliament) for the words from “may” to “each” substitute “is subject to annulment in pursuance of a resolution of either”."
+
+theorem q287_found : q287.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-7-paragraph-21, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 53(2)(a). Found in schedule-5-paragraph-53 of its enacted text. -/
+def q288 : Quotation where
+  into := "EUWA2018 schedule-7-paragraph-21"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 53(2)(a)"
+  parts := [words!" anything which continues to be domestic law by virtue of section 1B(2) or any"]
+  excerpt := words!"(a) in paragraph (a)(i) after “modify” insert “anything which continues to be domestic law by virtue of section 1B(2) or any”, and"
+
+theorem q288_found : q288.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-7-paragraph-21, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 53(2)(b). Found in schedule-5-paragraph-53 of its enacted text. -/
+def q289 : Quotation where
+  into := "EUWA2018 schedule-7-paragraph-21"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 53(2)(b)"
+  parts := [words!"anything which continues to be domestic law by virtue of section 1B(2), or "]
+  excerpt := words!"(a) in paragraph (a)(i) after “modify” insert “anything which continues to be domestic law by virtue of section 1B(2) or any”, and"
+
+theorem q289_found : q289.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-7-paragraph-23, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 53(3)(b). Found in schedule-5-paragraph-53 of its enacted text. -/
+def q290 : Quotation where
+  into := "EUWA2018 schedule-7-paragraph-23"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 53(3)(b)"
+  parts := [words!" anything which continues to be domestic law by virtue of section 1B(2) or"]
+  excerpt := words!"(a) in paragraph (a)(i) after “modify” insert “anything which continues to be domestic law by virtue of section 1B(2) or any”, and"
+
+theorem q290_found : q290.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-7-paragraph-23, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 53(3)(e). Found in schedule-5-paragraph-53 of its enacted text. -/
+def q291 : Quotation where
+  into := "EUWA2018 schedule-7-paragraph-23"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 53(3)(e)"
+  parts := [words!"anything which continues to be domestic law by virtue of section 1B(2), or as "]
+  excerpt := words!"(e) in sub-paragraph (5) for “retained EU law” substitute “anything which continues to be domestic law by virtue of section 1B(2), or as retained EU law,”."
+
+theorem q291_found : q291.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-7-paragraph-23A, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 53(4). Found in schedule-5-paragraph-53 of its enacted text. -/
+def q292 : Quotation where
+  into := "EUWA2018 schedule-7-paragraph-23A"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 53(4)"
+  parts := [words!"Any power to make regulations under this Act which modify anything which continues to be domestic law by virtue of section 1B(2) is capable of being exercised before exit day so that the regulations come into force on or after exit day."]
+  excerpt := words!"23A Any power to make regulations under this Act which modify anything which continues to be domestic law by virtue of section 1B(2) is capable of being exercised before exit day so that the regulations come into force on or after exit day."
+
+theorem q292_found : q292.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-7-paragraph-24, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 53(5). Found in schedule-5-paragraph-53 of its enacted text. -/
+def q293 : Quotation where
+  into := "EUWA2018 schedule-7-paragraph-24"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 53(5)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(5) In paragraph 24 for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q293_found : q293.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-7-paragraph-24, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 53(5). Found in schedule-5-paragraph-53 of its enacted text. -/
+def q294 : Quotation where
+  into := "EUWA2018 schedule-7-paragraph-24"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 53(5)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(5) In paragraph 24 for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q294_found : q294.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-7-paragraph-24A, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 53(6). Found in schedule-5-paragraph-53 of its enacted text. -/
+def q295 : Quotation where
+  into := "EUWA2018 schedule-7-paragraph-24A"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 53(6)"
+  parts := [words!"Any power to make regulations under this Act in relation to the withdrawal agreement, the EEA EFTA separation agreement or the Swiss citizens’ rights agreement, or any modification of any of them which requires ratification, is capable of being exercised before the agreement or (as the case may be) modification concerned is ratified."]
+  excerpt := words!"24A Any power to make regulations under this Act in relation to the withdrawal agreement, the EEA EFTA separation agreement or the Swiss citizens’ rights agreement, or any modification of any of them which requires ratification, is capable of being exercised before the agreement or (as the case may be) modification concerned is ratified."
+
+theorem q295_found : q295.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-7-paragraph-28, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 53(7)(b). Found in schedule-5-paragraph-53 of its enacted text. -/
+def q296 : Quotation where
+  into := "EUWA2018 schedule-7-paragraph-28"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 53(7)(b)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(5) In paragraph 24 for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q296_found : q296.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-7-paragraph-29, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 53(8)(b). Found in schedule-5-paragraph-53 of its enacted text. -/
+def q297 : Quotation where
+  into := "EUWA2018 schedule-7-paragraph-29"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 53(8)(b)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(5) In paragraph 24 for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q297_found : q297.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-1, 2020-12-31: The European Union Withdrawal (Consequential Modifications) (EU Exit) Regulations 2020, 3(2)(a)(i). Found in regulation-3 of its made text. -/
+def q298 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-1"
+  source := "uksi/2020/1447"
+  via := "3(2)(a)(i)"
+  parts := [words!"so far as it"]
+  excerpt := words!"(i) in sub-paragraph (1) for “which”, where it first appears, substitute “so far as it”, and"
+
+theorem q298_found : q298.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-1, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(2). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q299 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-1"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(2)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraph 1(1) for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q299_found : q299.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-1, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(2). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q300 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-1"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(2)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraph 1(1) for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q300_found : q300.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-1, 2020-12-31: The European Union Withdrawal (Consequential Modifications) (EU Exit) Regulations 2020, 3(2)(a)(ii). Found in regulation-3 of its made text. -/
+def q301 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-1"
+  source := "uksi/2020/1447"
+  via := "3(2)(a)(ii)"
+  parts := [words!"so far as it"]
+  excerpt := words!"(i) in sub-paragraph (1) for “which”, where it first appears, substitute “so far as it”, and"
+
+theorem q301_found : q301.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-1A, 2020-12-31: The European Union Withdrawal (Consequential Modifications) (EU Exit) Regulations 2020, 3(2)(b). Found in regulation-3 of its made text. -/
+def q302 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-1A"
+  source := "uksi/2020/1447"
+  via := "3(2)(b)"
+  parts := [words!"(1) Any reference which, immediately before IP completion day—\n(a) exists in—\n(i) any enactment,\n(ii) any EU regulation, EU decision, EU tertiary legislation or provision of the EEA agreement which is to form part of domestic law by virtue of section 3, or\n(iii) any document relating to anything falling within sub-paragraph (i) or (ii), and\n(b) is a reference to (as it has effect from time to time) any of the EU Treaties, any EU instrument or any other document of an EU entity,\nis, if the treaty, instrument or document has effect on or after IP completion day by virtue of section 7A or 7B and so far as required for the purposes of relevant separation agreement law, to be read on or after that day as, or including, a reference to the treaty, instrument or document as it so has effect (including, so far as so required, as it has effect from time to time).\n(2) In sub-paragraph (1) “treaty” includes any international agreement (and any protocol or annex to a treaty or international agreement).\n(3) Sub-paragraphs (1) and (2) are subject to any other provision made by or under this Act or any other enactment."]
+  excerpt := words!"(1) Any reference which, immediately before IP completion day—\n(a) exists in—\n(i) any enactment,\n(ii) any EU regulation, EU decision, EU tertiary legislation or provision of the EEA agreement which is to form part of domestic law by virtue of section 3, or\n(iii) any document relating to anything falling within sub-paragraph (i) or (ii), and\n(b) is a reference to (as it has effect from time to time) any of the EU Treaties, any EU instrument or any other document of an EU entity,\nis, if the treaty, instrument or document has effect on or after IP completion day by virtue of section 7A or 7B and so far as required for the purposes of relevant separation agreement law, to be read on or after that day as, or including, a reference to the treaty, instrument or document as it so has effect (including, so far as so required, as it has effect from time to time).\n(2) In sub-paragraph (1) “treaty” includes any international agreement (and any protocol or annex to a treaty or international agreement).\n(3) Sub-paragraphs (1) and (2) are subject to any other provision made by or under this Act or any other enactment."
+
+theorem q302_found : q302.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-2, 2020-12-31: The European Union Withdrawal (Consequential Modifications) (EU Exit) Regulations 2020, 3(2)(c)(i). Found in regulation-3 of its made text. -/
+def q303 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-2"
+  source := "uksi/2020/1447"
+  via := "3(2)(c)(i)"
+  parts := [words!"so far as it"]
+  excerpt := words!"(i) in sub-paragraph (1) for “which”, where it first appears, substitute “so far as it”, and"
+
+theorem q303_found : q303.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-2, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(3)(a). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q304 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-2"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(3)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraph 1(1) for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q304_found : q304.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-2, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(3)(a). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q305 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-2"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(3)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraph 1(1) for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q305_found : q305.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-2, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(3)(a). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q306 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-2"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(3)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraph 1(1) for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q306_found : q306.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-2, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(3)(a). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q307 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-2"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(3)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraph 1(1) for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q307_found : q307.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-2, 2020-12-31: The European Union Withdrawal (Consequential Modifications) (EU Exit) Regulations 2020, 3(2)(c)(ii). Found in regulation-3 of its made text. -/
+def q308 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-2"
+  source := "uksi/2020/1447"
+  via := "3(2)(c)(ii)"
+  parts := [words!"so far as it"]
+  excerpt := words!"(i) in sub-paragraph (1) for “which”, where it first appears, substitute “so far as it”, and"
+
+theorem q308_found : q308.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-2, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(3)(b) (read one place over). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q309 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-2"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(3)(b)"
+  parts := [words!"(2A) Sub-paragraph (1) does not apply so far as any reference forms part of relevant separation agreement law.\n"]
+  excerpt := words!"(2A) Sub-paragraph (1) does not apply so far as any reference forms part of relevant separation agreement law."
+
+theorem q309_found : q309.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-4, 2023-06-29: Retained EU Law (Revocation and Reform) Act 2023, ss. 9(3)(b). Found in section-9 of its enacted text. -/
+def q310 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-4"
+  source := "ukpga/2023/28"
+  via := "ss. 9(3)(b)"
+  parts := [words!"Senedd Cymru"]
+  excerpt := words!"(5A) Any subordinate legislation which is (or is to be) made, confirmed or approved by virtue of paragraph 3 is subject to the same procedure (if any) before Parliament, the Scottish Parliament, Senedd Cymru or the Northern Ireland Assembly as would apply to that legislation if it were amending or revoking an enactment contained in subordinate legislation made under a different power."
+
+theorem q310_found : q310.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-7, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(4). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q311 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-7"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(4)"
+  parts := [words!", and\n(b) on"]
+  excerpt := words!"(a) on or after exit day, without that restriction, and\n(b) on or after IP completion day, without any corresponding restriction in relation to compatibility with retained EU law,"
+
+theorem q311_found : q311.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-7, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(4). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q312 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-7"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(4)"
+  parts := [words!" after IP completion day, without"]
+  excerpt := words!"(b) on or after IP completion day, without any corresponding restriction in relation to compatibility with retained EU law,"
+
+theorem q312_found : q312.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-7, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(4). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q313 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-7"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(4)"
+  parts := [words!",\nso far as the restriction concerned is not applicable to and in the United Kingdom by virtue of the withdrawal agreement"]
+  excerpt := words!"so far as the restriction concerned is not applicable to and in the United Kingdom by virtue of the withdrawal agreement."
+
+theorem q313_found : q313.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-7, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(4). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q314 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-7"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(4)"
+  parts := [words!", and\n(b) on"]
+  excerpt := words!"(a) on or after exit day, without that restriction, and\n(b) on or after IP completion day, without any corresponding restriction in relation to compatibility with retained EU law,"
+
+theorem q314_found : q314.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-7, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(4). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q315 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-7"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(4)"
+  parts := [words!" after IP completion day, without"]
+  excerpt := words!"(b) on or after IP completion day, without any corresponding restriction in relation to compatibility with retained EU law,"
+
+theorem q315_found : q315.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-7, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(4). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q316 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-7"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(4)"
+  parts := [words!",\nso far as the restriction concerned is not applicable to and in the United Kingdom by virtue of the withdrawal agreement"]
+  excerpt := words!"so far as the restriction concerned is not applicable to and in the United Kingdom by virtue of the withdrawal agreement."
+
+theorem q316_found : q316.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-8, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(5)(a). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q317 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-8"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(5)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraph 1(1) for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q317_found : q317.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-8, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(5)(b). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q318 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-8"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(5)(b)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraph 1(1) for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q318_found : q318.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-8, 2020-01-30: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(5)(b). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q319 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-8"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(5)(b)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraph 1(1) for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q319_found : q319.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-9, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(6)(a)(i). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q320 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-9"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(6)(a)(i)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraph 1(1) for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q320_found : q320.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-9, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(6)(a)(ii). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q321 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-9"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(6)(a)(ii)"
+  parts := [words!"IP completion day"]
+  excerpt := words!"(2) In paragraph 1(1) for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q321_found : q321.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-9, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(6)(b)(i). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q322 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-9"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(6)(b)(i)"
+  parts := [words!"IP completion day"]
+  excerpt := words!"(2) In paragraph 1(1) for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q322_found : q322.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-9, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(6)(b)(ii). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q323 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-9"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(6)(b)(ii)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraph 1(1) for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q323_found : q323.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-11A, 2023-06-29: Retained EU Law (Revocation and Reform) Act 2023, ss. 9(6). Found in section-9 of its enacted text. -/
+def q324 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-11A"
+  source := "ukpga/2023/28"
+  via := "ss. 9(6)"
+  parts := [words!"—\n(1) This paragraph applies to a power to make, confirm or approve subordinate legislation which is conferred—\n(a) on or after the day on which this Act is passed, and\n(b) before the day on which section 9 of the Retained EU Law (Revocation and Reform) Act 2023 comes into force.\n(2) The power is to be read, so far as the context permits or requires, as being capable of being exercised to modify (or, as the case may be, result in the modification of) any retained direct EU legislation or anything which is retained EU law by virtue of section 4.\n(3) But sub-paragraph (2) enables a power in retained direct minor EU legislation to be exercised to modify (or result in the modification of) any retained direct principal EU legislation or anything which is retained EU law by virtue of section 4 only if—\n(a) the modification is—\n(i) consistent with any retained direct principal EU legislation or anything which is retained EU law by virtue of section 4, and\n(ii) supplementary, incidental or consequential in connection with any modification of any retained direct minor EU legislation, or\n(b) the power is a power to make, confirm or approve transitional, transitory or saving provision."]
+  excerpt := words!"(1) This paragraph applies to a power to make, confirm or approve subordinate legislation which is conferred—\n(a) on or after the day on which this Act is passed, and\n(b) before the day on which section 9 of the Retained EU Law (Revocation and Reform) Act 2023 comes into force.\n(2) The power is to be read, so far as the context permits or requires, as being capable of being exercised to modify (or, as the case may be, result in the modification of) any retained direct EU legislation or anything which is retained EU law by virtue of section 4.\n(3) But sub-paragraph (2) enables a power in retained direct minor EU legislation to be exercised to modify (or result in the modification of) any retained direct principal EU legislation or anything which is retained EU law by virtue of section 4 only if—\n(a) the modification is—\n(i) consistent with any retained direct principal EU legislation or anything which is retained EU law by virtue of section 4, and\n(ii) supplementary, incidental or consequential in connection with any modification of any retained direct minor EU legislation, or\n(b) the power is a power to make, confirm or approve transitional, transitory or saving provision."
+
+theorem q324_found : q324.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-11B, 2023-06-29: Retained EU Law (Revocation and Reform) Act 2023, ss. 9(6). Found in section-9 of its enacted text. -/
+def q325 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-11B"
+  source := "ukpga/2023/28"
+  via := "ss. 9(6)"
+  parts := [words!"—\n(1) This paragraph applies to a power to make, confirm or approve subordinate legislation which is conferred on or after the day on which section 9 of the Retained EU Law (Revocation and Reform) Act 2023 comes into force.\n(2) The power is to be read, so far as applicable and unless the contrary intention appears, as being capable of being exercised to modify (or, as the case may be, result in the modification of) any retained direct EU legislation or anything which is retained EU law by virtue of section 4.\n(3) But sub-paragraph (2) enables a power in retained direct minor EU legislation to be exercised to modify (or result in the modification of) any retained direct principal EU legislation or anything which is retained EU law by virtue of section 4 only if—\n(a) the modification is—\n(i) consistent with any retained direct principal EU legislation or anything which is retained EU law by virtue of section 4, and\n(ii) supplementary, incidental or consequential in connection with any modification of any retained direct minor EU legislation, or\n(b) the power is a power to make, confirm or approve transitional, transitory or saving provision.\n(4) For the purposes of sub-paragraph (2), there is no contrary intention merely because a power is expressed as being capable of being exercised—\n(a) to modify all enactments or a particular category of enactments, or\n(b) to make a particular category of modifications to all enactments or to a particular category of enactments."]
+  excerpt := words!"(1) This paragraph applies to a power to make, confirm or approve subordinate legislation which is conferred on or after the day on which section 9 of the Retained EU Law (Revocation and Reform) Act 2023 comes into force.\n(2) The power is to be read, so far as applicable and unless the contrary intention appears, as being capable of being exercised to modify (or, as the case may be, result in the modification of) any retained direct EU legislation or anything which is retained EU law by virtue of section 4.\n(3) But sub-paragraph (2) enables a power in retained direct minor EU legislation to be exercised to modify (or result in the modification of) any retained direct principal EU legislation or anything which is retained EU law by virtue of section 4 only if—\n(a) the modification is—\n(i) consistent with any retained direct principal EU legislation or anything which is retained EU law by virtue of section 4, and\n(ii) supplementary, incidental or consequential in connection with any modification of any retained direct minor EU legislation, or\n(b) the power is a power to make, confirm or approve transitional, transitory or saving provision.\n(4) For the purposes of sub-paragraph (2), there is no contrary intention merely because a power is expressed as being capable of being exercised—\n(a) to modify all enactments or a particular category of enactments, or\n(b) to make a particular category of modifications to all enactments or to a particular category of enactments."
+
+theorem q325_found : q325.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-12, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(7)(b)(ii). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q326 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-12"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(7)(b)(ii)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraph 1(1) for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q326_found : q326.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-12, 2018-06-26: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(7)(b)(ii). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q327 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-12"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(7)(b)(ii)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraph 1(1) for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q327_found : q327.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-12, 2023-06-29: Retained EU Law (Revocation and Reform) Act 2023, ss. 9(7)(b). Found in section-9 of its enacted text. -/
+def q328 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-12"
+  source := "ukpga/2023/28"
+  via := "ss. 9(7)(b)"
+  parts := [words!"\n(4) Sub-paragraph (5) applies in relation to a power if—\n(a) paragraph 11A applies in relation to the power, and\n(b) immediately before the coming into force of section 9 of the Retained EU Law (Revocation and Reform) Act 2023, and by virtue of a combination of provision in the power and paragraph 10 or 11 as it then had effect, the power was capable of being exercised to modify (or, as the case may be, result in the modification of) any retained direct EU legislation or anything which is retained EU law by virtue of section 4.\n(5) The continued existence of the provision in the power does not prevent the context from permitting or requiring the power to be read in accordance with paragraph 11A so far as the reading provided for by that paragraph is not provided for by the provision concerned (and, accordingly, the power continues to be capable of being exercised as mentioned in sub-paragraph (4) on and after the coming into force of section 9 of the Retained EU Law (Revocation and Reform) Act 2023)."]
+  excerpt := words!"(4) Sub-paragraph (5) applies in relation to a power if—\n(a) paragraph 11A applies in relation to the power, and\n(b) immediately before the coming into force of section 9 of the Retained EU Law (Revocation and Reform) Act 2023, and by virtue of a combination of provision in the power and paragraph 10 or 11 as it then had effect, the power was capable of being exercised to modify (or, as the case may be, result in the modification of) any retained direct EU legislation or anything which is retained EU law by virtue of section 4.\n(5) The continued existence of the provision in the power does not prevent the context from permitting or requiring the power to be read in accordance with paragraph 11A so far as the reading provided for by that paragraph is not provided for by the provision concerned (and, accordingly, the power continues to be capable of being exercised as mentioned in sub-paragraph (4) on and after the coming into force of section 9 of the Retained EU Law (Revocation and Reform) Act 2023)."
+
+theorem q328_found : q328.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-13, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(8)(a). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q329 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-13"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(8)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraph 1(1) for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q329_found : q329.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-13, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(8)(a). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q330 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-13"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(8)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraph 1(1) for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q330_found : q330.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-14, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(9)(a). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q331 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-14"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(9)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraph 1(1) for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q331_found : q331.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-15, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(10)(a). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q332 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-15"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(10)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraph 1(1) for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q332_found : q332.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-15, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(10)(a). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q333 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-15"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(10)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraph 1(1) for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q333_found : q333.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-15, 2020-05-19: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(10)(a). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q334 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-15"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(10)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraph 1(1) for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q334_found : q334.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-15, 2020-05-19: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(10)(a). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q335 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-15"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(10)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraph 1(1) for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q335_found : q335.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-15, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(10)(a). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q336 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-15"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(10)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraph 1(1) for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q336_found : q336.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-15, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(10)(a). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q337 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-15"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(10)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraph 1(1) for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q337_found : q337.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-16, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(11)(a). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q338 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-16"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(11)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraph 1(1) for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q338_found : q338.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-16, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 54(11)(a). Found in schedule-5-paragraph-54 of its enacted text. -/
+def q339 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-16"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 54(11)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(2) In paragraph 1(1) for “exit day”, in both places where it appears, substitute “IP completion day”."
+
+theorem q339_found : q339.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-16, 2023-06-29: Retained EU Law (Revocation and Reform) Act 2023, ss. 10(2)(b). Found in section-10 of its enacted text. -/
+def q340 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-16"
+  source := "ukpga/2023/28"
+  via := "ss. 10(2)(b)"
+  parts := [words!"The references in"]
+  excerpt := words!"(7) The references in this paragraph to subordinate legislation made under section 2(2) of the European Communities Act 1972—"
+
+theorem q340_found : q340.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-16, 2023-06-29: Retained EU Law (Revocation and Reform) Act 2023, ss. 10(2)(b). Found in section-10 of its enacted text. -/
+def q341 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-16"
+  source := "ukpga/2023/28"
+  via := "ss. 10(2)(b)"
+  parts := [words!"to subordinate legislation made under section 2(2) of"]
+  excerpt := words!"(7) The references in this paragraph to subordinate legislation made under section 2(2) of the European Communities Act 1972—"
+
+theorem q341_found : q341.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-16, 2023-06-29: Retained EU Law (Revocation and Reform) Act 2023, ss. 10(2)(b). Found in section-10 of its enacted text. -/
+def q342 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-16"
+  source := "ukpga/2023/28"
+  via := "ss. 10(2)(b)"
+  parts := [words!"European Communities Act 1972—\n(a) do not include references to any provision"]
+  excerpt := words!"(7) The references in this paragraph to subordinate legislation made under section 2(2) of the European Communities Act 1972—\n(a) do not include references to any provision of such legislation which is made (whether or not by way of amendment) otherwise than under section 2(2) of that Act, and"
+
+theorem q342_found : q342.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-16, 2023-06-29: Retained EU Law (Revocation and Reform) Act 2023, ss. 10(2)(b). Found in section-10 of its enacted text. -/
+def q343 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-16"
+  source := "ukpga/2023/28"
+  via := "ss. 10(2)(b)"
+  parts := [words!"such legislation which is made"]
+  excerpt := words!"(a) do not include references to any provision of such legislation which is made (whether or not by way of amendment) otherwise than under section 2(2) of that Act, and"
+
+theorem q343_found : q343.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-16, 2023-06-29: Retained EU Law (Revocation and Reform) Act 2023, ss. 10(2)(b). Found in section-10 of its enacted text. -/
+def q344 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-16"
+  source := "ukpga/2023/28"
+  via := "ss. 10(2)(b)"
+  parts := [words!"whether or not by way of amendment) otherwise than under section 2(2"]
+  excerpt := words!"(a) do not include references to any provision of such legislation which is made (whether or not by way of amendment) otherwise than under section 2(2) of that Act, and"
+
+theorem q344_found : q344.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-16, 2023-06-29: Retained EU Law (Revocation and Reform) Act 2023, ss. 10(2)(b). Found in section-10 of its enacted text. -/
+def q345 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-16"
+  source := "ukpga/2023/28"
+  via := "ss. 10(2)(b)"
+  parts := [words!"Act, and\n(b) do include references to subordinate legislation made otherwise than under section 2(2) of that Act so far as that legislation is amended by provision made under that section (but do not include references to any primary legislation so far as so amended)"]
+  excerpt := words!"(a) do not include references to any provision of such legislation which is made (whether or not by way of amendment) otherwise than under section 2(2) of that Act, and\n(b) do include references to subordinate legislation made otherwise than under section 2(2) of that Act so far as that legislation is amended by provision made under that section (but do not include references to any primary legislation so far as so amended)."
+
+theorem q345_found : q345.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-19, 2020-04-30: The Direct Payments to Farmers (Legislative Continuity) Act 2020 (Consequential Amendments) Regulations 2020, 8. Found in regulation-8 of its made text. -/
+def q346 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-19"
+  source := "uksi/2020/463"
+  via := "8"
+  parts := [words!" other than retained direct EU CAP legislation as so defined "]
+  excerpt := words!"In Schedule 8 to the European Union (Withdrawal) Act 2018, in paragraph 19, after “EU legislation” insert “other than retained direct EU CAP legislation as so defined”."
+
+theorem q346_found : q346.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-36A, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 55(2). Found in schedule-5-paragraph-55 of its enacted text. -/
+def q347 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-36A"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 55(2)"
+  parts := [words!"(1) Anything done—\n(a) in connection with anything which continues to be domestic law by virtue of section 1A(2) or 1B(2), or\n(b) for a purpose mentioned in section 2(2)(a) or (b) of the European Communities Act 1972 or otherwise related to the EU or the EEA,\nif in force or effective immediately before exit day, continues to be in force or effective on and after exit day.\n(2) Anything done—\n(a) in connection with anything which continues to be domestic law by virtue of section 1A(2) or 1B(2), or\n(b) for a purpose mentioned in section 2(2)(a) or (b) of the European Communities Act 1972 or otherwise related to the EU or the EEA,\nwhich, immediately before exit day, is in the process of being done continues to be done on and after exit day.\n(3) Sub-paragraphs (1) and (2) are subject to—\n(a) sections 1 to 1B and the withdrawal of the United Kingdom from the EU,\n(b) any provision made under section 23(6) of this Act or section 41(5) of the European Union (Withdrawal Agreement) Act 2020, and\n(c) any other provision made by or under this Act, the European Union (Withdrawal Agreement) Act 2020 or any other enactment.\n(4) References in this paragraph to anything done include references to anything omitted to be done."]
+  excerpt := words!"(1) Anything done—\n(a) in connection with anything which continues to be domestic law by virtue of section 1A(2) or 1B(2), or\n(b) for a purpose mentioned in section 2(2)(a) or (b) of the European Communities Act 1972 or otherwise related to the EU or the EEA,\nif in force or effective immediately before exit day, continues to be in force or effective on and after exit day.\n(2) Anything done—\n(a) in connection with anything which continues to be domestic law by virtue of section 1A(2) or 1B(2), or\n(b) for a purpose mentioned in section 2(2)(a) or (b) of the European Communities Act 1972 or otherwise related to the EU or the EEA,\nwhich, immediately before exit day, is in the process of being done continues to be done on and after exit day.\n(3) Sub-paragraphs (1) and (2) are subject to—\n(a) sections 1 to 1B and the withdrawal of the United Kingdom from the EU,\n(b) any provision made under section 23(6) of this Act or section 41(5) of the European Union (Withdrawal Agreement) Act 2020, and\n(c) any other provision made by or under this Act, the European Union (Withdrawal Agreement) Act 2020 or any other enactment.\n(4) References in this paragraph to anything done include references to anything omitted to be done."
+
+theorem q347_found : q347.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-37, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 55(3)(a). Found in schedule-5-paragraph-55 of its enacted text. -/
+def q348 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-37"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 55(3)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) in sub-paragraphs (1) and (2) for “exit day”, wherever it appears, substitute “IP completion day”,"
+
+theorem q348_found : q348.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-37, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 55(3)(a). Found in schedule-5-paragraph-55 of its enacted text. -/
+def q349 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-37"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 55(3)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"(a) in sub-paragraphs (1) and (2) for “exit day”, wherever it appears, substitute “IP completion day”,"
+
+theorem q349_found : q349.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-37, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 55(3)(d). Found in schedule-5-paragraph-55 of its enacted text. -/
+def q350 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-37"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 55(3)(d)"
+  parts := [words!" of this Act or section 41(5) of the European Union (Withdrawal Agreement) Act 2020"]
+  excerpt := words!"(b) any provision made under section 23(6) of this Act or section 41(5) of the European Union (Withdrawal Agreement) Act 2020, and"
+
+theorem q350_found : q350.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-37, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 55(3)(e). Found in schedule-5-paragraph-55 of its enacted text. -/
+def q351 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-37"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 55(3)(e)"
+  parts := [words!" , the European Union (Withdrawal Agreement) Act 2020"]
+  excerpt := words!"(b) any provision made under section 23(6) of this Act or section 41(5) of the European Union (Withdrawal Agreement) Act 2020, and"
+
+theorem q351_found : q351.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-37A, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(3). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q352 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-37A"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(3)"
+  parts := [words!"The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q352_found : q352.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-38, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(4). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q353 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-38"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(4)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q353_found : q353.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-38, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(4). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q354 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-38"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(4)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q354_found : q354.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-39, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(5)(b)(i). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q355 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-39"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(5)(b)(i)"
+  parts := [words!" relevant separation agreement law (for which see section 7C) and"]
+  excerpt := words!"(i) after “subject to” insert “relevant separation agreement law (for which see section 7C) and”, and"
+
+theorem q355_found : q355.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-39, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(5)(b)(ii). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q356 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-39"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(5)(b)(ii)"
+  parts := [words!" of this Act or section 41(5) of the European Union (Withdrawal Agreement) Act 2020"]
+  excerpt := words!"(ii) after “section 23(6)” insert “of this Act or section 41(5) of the European Union (Withdrawal Agreement) Act 2020”."
+
+theorem q356_found : q356.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-39, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(5)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q357 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-39"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(5)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q357_found : q357.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-39, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(5)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q358 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-39"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(5)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q358_found : q358.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-39, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(5)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q359 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-39"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(5)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q359_found : q359.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-39, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(5)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q360 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-39"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(5)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q360_found : q360.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-39, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(5)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q361 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-39"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(5)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q361_found : q361.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-39, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(5)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q362 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-39"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(5)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q362_found : q362.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-39, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(5)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q363 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-39"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(5)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q363_found : q363.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-39, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(5)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q364 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-39"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(5)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q364_found : q364.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-39, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(5)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q365 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-39"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(5)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q365_found : q365.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-39, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(5)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q366 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-39"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(5)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q366_found : q366.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-39, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(5)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q367 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-39"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(5)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q367_found : q367.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-40, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(6)(d). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q368 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-40"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(6)(d)"
+  parts := [words!" Part 1 or 1A of"]
+  excerpt := words!"(d) after “23(1) or” insert “Part 1 or 1A of”."
+
+theorem q368_found : q368.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-41, 2020-01-23: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(7)(b). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q369 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-41"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(7)(b)"
+  parts := [words!" —\n(a) the making of regulations before exit day under Part 1A of Schedule 2, or\n(b) the making of regulations under—\n(i) Part 1B or 1C of Schedule 2, or\n(ii) Schedule 4"]
+  excerpt := words!"(a) the making of regulations before exit day under Part 1A of Schedule 2, or\n(b) the making of regulations under—\n(i) Part 1B or 1C of Schedule 2, or\n(ii) Schedule 4."
+
+theorem q369_found : q369.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-41, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(7)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q370 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-41"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(7)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q370_found : q370.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-41, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(7)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q371 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-41"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(7)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q371_found : q371.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-41, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(7)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q372 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-41"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(7)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q372_found : q372.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-41, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(7)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q373 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-41"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(7)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q373_found : q373.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-41, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(7)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q374 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-41"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(7)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q374_found : q374.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-41, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(7)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q375 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-41"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(7)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q375_found : q375.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-41, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(7)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q376 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-41"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(7)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q376_found : q376.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-41, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(7)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q377 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-41"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(7)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q377_found : q377.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-41, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(7)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q378 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-41"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(7)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q378_found : q378.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-41, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(7)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q379 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-41"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(7)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q379_found : q379.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-41, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(7)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q380 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-41"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(7)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q380_found : q380.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-41, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(7)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q381 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-41"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(7)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q381_found : q381.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-41, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(7)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q382 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-41"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(7)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q382_found : q382.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-41, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(7)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q383 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-41"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(7)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q383_found : q383.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-41, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(7)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q384 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-41"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(7)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q384_found : q384.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-41, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(7)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q385 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-41"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(7)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q385_found : q385.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-41, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(7)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q386 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-41"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(7)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q386_found : q386.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-41, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(7)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q387 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-41"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(7)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q387_found : q387.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-41, 2020-01-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(7)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q388 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-41"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(7)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q388_found : q388.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-41, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(7)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q389 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-41"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(7)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q389_found : q389.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-41, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(7)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q390 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-41"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(7)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q390_found : q390.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-41, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(7)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q391 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-41"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(7)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q391_found : q391.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-41, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(7)(a). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q392 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-41"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(7)(a)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q392_found : q392.found = true := by decide +kernel
+
+/-- EUWA2018 schedule-8-paragraph-42, 2020-12-31: European Union (Withdrawal Agreement) Act 2020, Sch. 5 para. 56(8). Found in schedule-5-paragraph-56 of its enacted text. -/
+def q393 : Quotation where
+  into := "EUWA2018 schedule-8-paragraph-42"
+  source := "ukpga/2020/1"
+  via := "Sch. 5 para. 56(8)"
+  parts := [words!"IP completion"]
+  excerpt := words!"37A The repeal of section 1A(1) to (4) by section 1A(5) and the repeal of section 1B(1) to (5) by section 1B(6) do not prevent an enactment to which section 2 applies from continuing to be read, on and after IP completion day and by virtue of section 2, in accordance with section 1B(3) or (4)."
+
+theorem q393_found : q393.found = true := by decide +kernel
+
+def group1 : List Quotation := [q1, q2, q3, q4, q5, q6, q7, q8, q9, q10, q11, q12, q13, q14, q15, q16, q17, q18, q19, q20, q21, q22, q23, q24, q25, q26, q27, q28, q29, q30, q31, q32, q33, q34, q35, q36, q37, q38, q39, q40]
+theorem group1_found : group1.all Quotation.found = true := by
+  simp only [group1, List.all_cons, List.all_nil, Bool.and_true, q1_found, q2_found, q3_found, q4_found, q5_found, q6_found, q7_found, q8_found, q9_found, q10_found, q11_found, q12_found, q13_found, q14_found, q15_found, q16_found, q17_found, q18_found, q19_found, q20_found, q21_found, q22_found, q23_found, q24_found, q25_found, q26_found, q27_found, q28_found, q29_found, q30_found, q31_found, q32_found, q33_found, q34_found, q35_found, q36_found, q37_found, q38_found, q39_found, q40_found]
+
+def group2 : List Quotation := [q41, q42, q43, q44, q45, q46, q47, q48, q49, q50, q51, q52, q53, q54, q55, q56, q57, q58, q59, q60, q61, q62, q63, q64, q65, q66, q67, q68, q69, q70, q71, q72, q73, q74, q75, q76, q77, q78, q79, q80]
+theorem group2_found : group2.all Quotation.found = true := by
+  simp only [group2, List.all_cons, List.all_nil, Bool.and_true, q41_found, q42_found, q43_found, q44_found, q45_found, q46_found, q47_found, q48_found, q49_found, q50_found, q51_found, q52_found, q53_found, q54_found, q55_found, q56_found, q57_found, q58_found, q59_found, q60_found, q61_found, q62_found, q63_found, q64_found, q65_found, q66_found, q67_found, q68_found, q69_found, q70_found, q71_found, q72_found, q73_found, q74_found, q75_found, q76_found, q77_found, q78_found, q79_found, q80_found]
+
+def group3 : List Quotation := [q81, q82, q83, q84, q85, q86, q87, q88, q89, q90, q91, q92, q93, q94, q95, q96, q97, q98, q99, q100, q101, q102, q103, q104, q105, q106, q107, q108, q109, q110, q111, q112, q113, q114, q115, q116, q117, q118, q119, q120]
+theorem group3_found : group3.all Quotation.found = true := by
+  simp only [group3, List.all_cons, List.all_nil, Bool.and_true, q81_found, q82_found, q83_found, q84_found, q85_found, q86_found, q87_found, q88_found, q89_found, q90_found, q91_found, q92_found, q93_found, q94_found, q95_found, q96_found, q97_found, q98_found, q99_found, q100_found, q101_found, q102_found, q103_found, q104_found, q105_found, q106_found, q107_found, q108_found, q109_found, q110_found, q111_found, q112_found, q113_found, q114_found, q115_found, q116_found, q117_found, q118_found, q119_found, q120_found]
+
+def group4 : List Quotation := [q121, q122, q123, q124, q125, q126, q127, q128, q129, q130, q131, q132, q133, q134, q135, q136, q137, q138, q139, q140, q141, q142, q143, q144, q145, q146, q147, q148, q149, q150, q151, q152, q153, q154, q155, q156, q157, q158, q159, q160]
+theorem group4_found : group4.all Quotation.found = true := by
+  simp only [group4, List.all_cons, List.all_nil, Bool.and_true, q121_found, q122_found, q123_found, q124_found, q125_found, q126_found, q127_found, q128_found, q129_found, q130_found, q131_found, q132_found, q133_found, q134_found, q135_found, q136_found, q137_found, q138_found, q139_found, q140_found, q141_found, q142_found, q143_found, q144_found, q145_found, q146_found, q147_found, q148_found, q149_found, q150_found, q151_found, q152_found, q153_found, q154_found, q155_found, q156_found, q157_found, q158_found, q159_found, q160_found]
+
+def group5 : List Quotation := [q161, q162, q163, q164, q165, q166, q167, q168, q169, q170, q171, q172, q173, q174, q175, q176, q177, q178, q179, q180, q181, q182, q183, q184, q185, q186, q187, q188, q189, q190, q191, q192, q193, q194, q195, q196, q197, q198, q199, q200]
+theorem group5_found : group5.all Quotation.found = true := by
+  simp only [group5, List.all_cons, List.all_nil, Bool.and_true, q161_found, q162_found, q163_found, q164_found, q165_found, q166_found, q167_found, q168_found, q169_found, q170_found, q171_found, q172_found, q173_found, q174_found, q175_found, q176_found, q177_found, q178_found, q179_found, q180_found, q181_found, q182_found, q183_found, q184_found, q185_found, q186_found, q187_found, q188_found, q189_found, q190_found, q191_found, q192_found, q193_found, q194_found, q195_found, q196_found, q197_found, q198_found, q199_found, q200_found]
+
+def group6 : List Quotation := [q201, q202, q203, q204, q205, q206, q207, q208, q209, q210, q211, q212, q213, q214, q215, q216, q217, q218, q219, q220, q221, q222, q223, q224, q225, q226, q227, q228, q229, q230, q231, q232, q233, q234, q235, q236, q237, q238, q239, q240]
+theorem group6_found : group6.all Quotation.found = true := by
+  simp only [group6, List.all_cons, List.all_nil, Bool.and_true, q201_found, q202_found, q203_found, q204_found, q205_found, q206_found, q207_found, q208_found, q209_found, q210_found, q211_found, q212_found, q213_found, q214_found, q215_found, q216_found, q217_found, q218_found, q219_found, q220_found, q221_found, q222_found, q223_found, q224_found, q225_found, q226_found, q227_found, q228_found, q229_found, q230_found, q231_found, q232_found, q233_found, q234_found, q235_found, q236_found, q237_found, q238_found, q239_found, q240_found]
+
+def group7 : List Quotation := [q241, q242, q243, q244, q245, q246, q247, q248, q249, q250, q251, q252, q253, q254, q255, q256, q257, q258, q259, q260, q261, q262, q263, q264, q265, q266, q267, q268, q269, q270, q271, q272, q273, q274, q275, q276, q277, q278, q279, q280]
+theorem group7_found : group7.all Quotation.found = true := by
+  simp only [group7, List.all_cons, List.all_nil, Bool.and_true, q241_found, q242_found, q243_found, q244_found, q245_found, q246_found, q247_found, q248_found, q249_found, q250_found, q251_found, q252_found, q253_found, q254_found, q255_found, q256_found, q257_found, q258_found, q259_found, q260_found, q261_found, q262_found, q263_found, q264_found, q265_found, q266_found, q267_found, q268_found, q269_found, q270_found, q271_found, q272_found, q273_found, q274_found, q275_found, q276_found, q277_found, q278_found, q279_found, q280_found]
+
+def group8 : List Quotation := [q281, q282, q283, q284, q285, q286, q287, q288, q289, q290, q291, q292, q293, q294, q295, q296, q297, q298, q299, q300, q301, q302, q303, q304, q305, q306, q307, q308, q309, q310, q311, q312, q313, q314, q315, q316, q317, q318, q319, q320]
+theorem group8_found : group8.all Quotation.found = true := by
+  simp only [group8, List.all_cons, List.all_nil, Bool.and_true, q281_found, q282_found, q283_found, q284_found, q285_found, q286_found, q287_found, q288_found, q289_found, q290_found, q291_found, q292_found, q293_found, q294_found, q295_found, q296_found, q297_found, q298_found, q299_found, q300_found, q301_found, q302_found, q303_found, q304_found, q305_found, q306_found, q307_found, q308_found, q309_found, q310_found, q311_found, q312_found, q313_found, q314_found, q315_found, q316_found, q317_found, q318_found, q319_found, q320_found]
+
+def group9 : List Quotation := [q321, q322, q323, q324, q325, q326, q327, q328, q329, q330, q331, q332, q333, q334, q335, q336, q337, q338, q339, q340, q341, q342, q343, q344, q345, q346, q347, q348, q349, q350, q351, q352, q353, q354, q355, q356, q357, q358, q359, q360]
+theorem group9_found : group9.all Quotation.found = true := by
+  simp only [group9, List.all_cons, List.all_nil, Bool.and_true, q321_found, q322_found, q323_found, q324_found, q325_found, q326_found, q327_found, q328_found, q329_found, q330_found, q331_found, q332_found, q333_found, q334_found, q335_found, q336_found, q337_found, q338_found, q339_found, q340_found, q341_found, q342_found, q343_found, q344_found, q345_found, q346_found, q347_found, q348_found, q349_found, q350_found, q351_found, q352_found, q353_found, q354_found, q355_found, q356_found, q357_found, q358_found, q359_found, q360_found]
+
+def group10 : List Quotation := [q361, q362, q363, q364, q365, q366, q367, q368, q369, q370, q371, q372, q373, q374, q375, q376, q377, q378, q379, q380, q381, q382, q383, q384, q385, q386, q387, q388, q389, q390, q391, q392, q393]
+theorem group10_found : group10.all Quotation.found = true := by
+  simp only [group10, List.all_cons, List.all_nil, Bool.and_true, q361_found, q362_found, q363_found, q364_found, q365_found, q366_found, q367_found, q368_found, q369_found, q370_found, q371_found, q372_found, q373_found, q374_found, q375_found, q376_found, q377_found, q378_found, q379_found, q380_found, q381_found, q382_found, q383_found, q384_found, q385_found, q386_found, q387_found, q388_found, q389_found, q390_found, q391_found, q392_found, q393_found]
+
+def all : List Quotation := group1 ++ group2 ++ group3 ++ group4 ++ group5 ++ group6 ++ group7 ++ group8 ++ group9 ++ group10
 
 /-- Every passage checked stands, letter for letter, in the lines of the Act or order credited with it. -/
-theorem all_found : all.all Quotation.found = true := by decide +kernel
+theorem all_found : all.all Quotation.found = true := by
+  simp only [all, List.all_append, Bool.and_true, group1_found, group2_found, group3_found, group4_found, group5_found, group6_found, group7_found, group8_found, group9_found, group10_found]
 
 end Charta.Quotations

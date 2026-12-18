@@ -28,7 +28,7 @@ const n0 = n => n.toLocaleString('en-GB');
 /* ------------------------------------------------------------------ threads */
 const P = D.provisions.map(p => {
   const act = D.acts[p.act];
-  let L = p.enacted != null ? [{w: p.enacted, b: ms(act.enacted), d: Infinity, k: 'base', s: null}] : [];
+  let L = p.enacted != null ? [{w: p.enacted, b: ms(act.base_day || act.enacted), d: Infinity, k: 'base', s: null}] : [];
   for (const e of p.edits) {
     const t = ms(e[0]), k = e[1], s = e[2];
     if (e[3] === 'omit' || e[3] === 'create') {
@@ -67,10 +67,10 @@ function shown(x, t) {
 }
 
 /* ------------------------------------------------------------------ events */
-const T0 = Math.min(...D.acts.map(a => ms(a.enacted))) - 2 * YEAR;
+const T0 = Math.min(...D.acts.map(a => ms(a.base_day || a.enacted))) - 2 * YEAR;
 const T1 = Math.max(...D.acts.map(a => ms(a.today)));
 const ev = new Map();
-D.acts.forEach((a, i) => ev.set(`${a.enacted}|base|${a.id}`, {t: ms(a.enacted), k: 'base', title: `${a.title} passed`, add: P.filter(p => p.ai === i).reduce((s, p) => s + words(p.enacted || ''), 0), del: 0, provs: new Set()}));
+D.acts.forEach((a, i) => ev.set(`${a.enacted}|base|${a.id}`, {t: ms(a.base_day || a.enacted), k: 'base', title: a.base === 'enacted' ? `${a.title} passed` : `${a.title}: text on record from ${fmt(ms(a.base_day))}`, add: P.filter(p => p.ai === i).reduce((s, p) => s + words(p.enacted || ''), 0), del: 0, provs: new Set()}));
 P.forEach(p => p.edits.forEach(e => {
   if (e[1] === 'editorial') return;
   const key = `${e[0]}|${e[1]}|${e[2]}`, src = D.sources[e[2]];
@@ -101,7 +101,7 @@ function layout() {
   for (let k = 0; k < 60; k++) { const m = Math.sqrt(lo * hi); if (rows(m) <= R) hi = m; else lo = m; }
   let y = 0;
   const heads = acts.map((ps, i) => {
-    const h = {text: D.acts[i].title, y: y + 15};
+    const h = {text: D.acts[i].title + (D.acts[i].base === 'enacted' ? '' : ` (text from ${D.acts[i].base_day.slice(0, 4)})`), y: y + 15};
     y += head;
     let flat = 0;
     for (const p of ps) { p.x0 = flat; p.y0 = y; flat += p.room / hi + gap; }
@@ -152,7 +152,9 @@ function timeline() {
     const bh = 3 + (h - 6) * Math.sqrt(e.add + e.del) / top;
     return `<rect x="${(X(e.t) - 1.5).toFixed(1)}" y="${(h - bh).toFixed(1)}" width="3" height="${bh.toFixed(1)}" fill="${COLOUR[e.k]}"/>`;
   }).join('');
-  const ys = [1920, 1940, 1960, 1980, 2000, 2020].filter(y => Date.UTC(y, 0, 1) > T0);
+  const span = (T1 - T0) / YEAR, step = span > 200 ? 50 : span > 80 ? 20 : 10;
+  const ys = [];
+  for (let y = Math.ceil(new Date(T0).getUTCFullYear() / step) * step; Date.UTC(y, 0, 1) < T1; y += step) ys.push(y);
   $('years').innerHTML = ys.map(y => `<span style="left:${(X(Date.UTC(y, 0, 1)) / w * 100).toFixed(2)}%">${y}</span>`).join('');
 }
 
@@ -224,7 +226,7 @@ cv.addEventListener('pointermove', e => {
   const h = hits.find(q => px >= q.x - 1 && px <= q.x + q.w + 1 && py >= q.y - 2 && py <= q.y + q.h + 2);
   if (!h) { tip.style.display = 'none'; return; }
   const x = h.x0, src = x.s && D.sources[x.s];
-  const who = x.k === 'base' ? `As passed, ${fmt(x.b)}` : `${src ? src.title : NAME[x.k]}, ${fmt(x.b)}`;
+  const who = x.k === 'base' ? (h.p.act.base === 'enacted' ? `As passed, ${fmt(x.b)}` : `On record from ${fmt(x.b)}`) : `${src ? src.title : NAME[x.k]}, ${fmt(x.b)}`;
   const gone = x.d !== Infinity ? ` Removed ${fmt(x.d)}.` : '';
   tip.innerHTML = '';
   const b = document.createElement('b'), s = document.createElement('span'), q = document.createElement('q');

@@ -19,6 +19,7 @@ def main():
     for i, act in enumerate(canon["acts"]):
         d = json.loads((ROOT / "data" / "acts" / f"{act['id'].replace('/', '-')}.json").read_text())
         acts.append({"id": act["id"], "title": d["act"]["title"], "short": act["lean"], "enacted": d["act"]["enacted"],
+                     "base": d["act"]["base"], "base_day": d["act"]["base_day"],
                      "today": d["act"]["today"], "why": act["why"]})
         for sid, s in d["sources"].items():
             sources[sid] = {"title": s["title"], "kind": s["kind"]}
@@ -31,6 +32,10 @@ def main():
                           for e in p["edits"]],
             })
     analysis = json.loads((ROOT / "data" / "analysis.json").read_text())
+    refs = json.loads((ROOT / "data" / "references.json").read_text())
+    analysis["references"] = [{"act": r["title"], "internal": len(r["internal"]), "external": len(r["external"]),
+                               "repealed": sum(1 for x in r["external"] if x["repealed"]),
+                               "failing": [x for x in r["internal"] if x["fails"]]} for r in refs]
     q = json.loads((ROOT / "data" / "quotes.json").read_text())
     analysis["quotes"] = {"too_short": q["too_short"], "passages": [
         {k: o.get(k) for k in ("lean", "provision", "day", "source", "source_title", "via", "status", "found_in", "shifted")}

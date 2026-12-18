@@ -4,6 +4,8 @@
   "lean": "HRA1998",
   "title": "Human Rights Act 1998",
   "enacted": "1998-11-09",
+  "base": "enacted",
+  "base_day": "1998-11-09",
   "versions": [
    "1998-11-09",
    "1998-11-24",
@@ -156,6 +158,13 @@
   }
  },
  "provisions": [
+  {
+   "id": "preamble",
+   "title": "Preamble",
+   "enacted": "Be it enacted by the Queen’s most Excellent Majesty, by and with the advice and consent of the Lords Spiritual and Temporal, and Commons, in this present Parliament assembled, and by the authority of the same, as follows:—",
+   "today": "Be it enacted by the Queen’s most Excellent Majesty, by and with the advice and consent of the Lords Spiritual and Temporal, and Commons, in this present Parliament assembled, and by the authority of the same, as follows:—",
+   "edits": []
+  },
   {
    "id": "section-1",
    "title": "The Convention Rights.",
@@ -1073,10 +1082,10 @@
      "pos": 678,
      "old": "Section 21(5), so far as it relates to any provision contained in the Army Act 1955, the Air Force Act 1955 or the Naval Discipline Act 1957, extends to any place to which that provision extends",
      "new": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ",
-     "kind": "unexplained",
-     "source": null,
-     "via": "",
-     "note": ""
+     "kind": "act",
+     "source": "ukpga/2006/52",
+     "via": "Sch. 17",
+     "note": "S. 22(7) repealed (28.3.2009 for certain purposes and prosp. otherwise) by Armed Forces Act 2006 (c. 52), ss. 378, 383, Sch. 17; S.I. 2009/812, art. 3 (with transitional provisions in S.I. 2009/1059)"
     },
     {
      "day": "2021-06-30",

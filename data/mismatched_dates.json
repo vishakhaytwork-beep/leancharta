@@ -1,5 +1,35 @@
 [
  {
+  "act": "ukpga/1972/68",
+  "provision": "schedule-2-paragraph-2A",
+  "version": "1991-02-01",
+  "annotation": "2007-01-08",
+  "dated": "2007-01-08",
+  "op": "create",
+  "words": "(1) This paragraph applies where, pursuant to paragraph 2(2) above, a draft of a statutory instrument containing provision made in exercise of the power conferr",
+  "note": "Sch. 2 paras. 2A-2C inserted (8.1.2007) by Legislative and Regulatory Reform Act 2006 (c. 51), ss. 29, 33"
+ },
+ {
+  "act": "ukpga/1972/68",
+  "provision": "schedule-2-paragraph-2B",
+  "version": "1991-02-01",
+  "annotation": "2007-01-08",
+  "dated": "2007-01-08",
+  "op": "create",
+  "words": "(1) This paragraph applies where, pursuant to paragraph 2(2) above, a statutory instrument containing provision made in exercise of the power conferred by secti",
+  "note": "Sch. 2 paras. 2A-2C inserted (8.1.2007) by Legislative and Regulatory Reform Act 2006 (c. 51), ss. 29, 33"
+ },
+ {
+  "act": "ukpga/1972/68",
+  "provision": "schedule-2-paragraph-2C",
+  "version": "1991-02-01",
+  "annotation": "2007-01-08",
+  "dated": "2007-01-08",
+  "op": "create",
+  "words": "Paragraphs 2A and 2B above apply to a Scottish statutory instrument containing provision made in the exercise of the power conferred by section 2(2) of this Act",
+  "note": "Sch. 2 paras. 2A-2C inserted (8.1.2007) by Legislative and Regulatory Reform Act 2006 (c. 51), ss. 29, 33"
+ },
+ {
   "act": "ukpga/1998/42",
   "provision": "schedule-2-paragraph-7",
   "version": "1998-11-09",
@@ -8,5 +38,425 @@
   "op": "create",
   "words": "(1) This paragraph applies in relation to–\n(a) any remedial order made, and any draft of such an order proposed to be made,–\n(i) by the Scottish Ministers; or\n(",
   "note": "Sch. 2 para. 7 inserted (27.7.2000) by S.I. 2000/2040, art. 2, Sch. Pt. I para. 21 (with art. 3)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "section-2",
+  "version": "2018-06-26",
+  "annotation": "2020-12-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": "IP completion",
+  "note": "Words in s. 2(1) substituted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), ss. 25(1)(a), 42(7) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(d)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "section-2",
+  "version": "2018-06-26",
+  "annotation": "2020-12-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": "IP completion",
+  "note": "Words in s. 2(1) substituted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), ss. 25(1)(a), 42(7) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(d)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "section-2",
+  "version": "2018-06-26",
+  "annotation": "2020-12-31",
+  "dated": "2020-12-31",
+  "op": "splice",
+  "words": " and section 5A (savings and incorporation: supplementary)",
+  "note": "Words in s. 2(3) inserted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), ss. 25(1)(c), 42(7) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(d)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "section-3",
+  "version": "2018-06-26",
+  "annotation": "2020-12-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": "IP completion",
+  "note": "Words in s. 3(1) substituted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), ss. 25(2)(a), 42(7) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(d)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "section-3",
+  "version": "2018-06-26",
+  "annotation": "2020-12-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": "IP completion",
+  "note": "Words in s. 3(1) substituted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), ss. 25(2)(a), 42(7) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(d)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "section-3",
+  "version": "2018-06-26",
+  "annotation": "2020-12-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": "IP completion",
+  "note": "Words in s. 3(2)(a) substituted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), ss. 25(2)(b)(i), 42(7) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(d)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "section-3",
+  "version": "2018-06-26",
+  "annotation": "2020-12-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": "\n(ai) it is applicable to and in the United Kingdom by virtue of Part 4 of the withdrawal agreement,\n(bi) it neither has effect nor is to have effect by virtue ",
+  "note": "S. 3(2)(a)(ai)(bi) inserted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), ss. 25(2)(b)(ii), 42(7) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(d)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "section-3",
+  "version": "2018-06-26",
+  "annotation": "2020-12-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": " and",
+  "note": "Word in s. 3(2)(a)(i) inserted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), ss. 25(2)(b)(iii), 42(7) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(d)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "section-3",
+  "version": "2018-06-26",
+  "annotation": "2020-12-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": "IP completion",
+  "note": "Words in s. 3(2)(b) substituted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), ss. 25(2)(c)(i), 42(7) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(d)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "section-3",
+  "version": "2018-06-26",
+  "annotation": "2020-12-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": "\n(ai) it is applicable to and in the United Kingdom by virtue of Part 4 of the withdrawal agreement,\n(bi) it neither has effect nor is to have effect by virtue ",
+  "note": "S. 3(2)(b)(ai)(bi) inserted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), ss. 25(2)(c)(ii), 42(7) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(d)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "section-3",
+  "version": "2018-06-26",
+  "annotation": "2020-12-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": "IP completion",
+  "note": "Words in s. 3(2)(c) substituted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), ss. 25(2)(d), 42(7) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(d)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "section-3",
+  "version": "2018-06-26",
+  "annotation": "2020-12-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": " and so far as—\n(i) it is applicable to and in the United Kingdom by virtue of Part 4 of the withdrawal agreement, and\n(ii) it neither has effect nor is to have",
+  "note": "Words in s. 3(2)(c) substituted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), ss. 25(2)(d), 42(7) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(d)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "section-3",
+  "version": "2018-06-26",
+  "annotation": "2020-12-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": "IP completion",
+  "note": "Words in s. 3(3) substituted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), ss. 25(2)(e), 42(7) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(d)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "section-3",
+  "version": "2018-06-26",
+  "annotation": "2020-12-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": "IP completion",
+  "note": "Words in s. 3(3) substituted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), ss. 25(2)(e), 42(7) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(d)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "section-3",
+  "version": "2018-06-26",
+  "annotation": "2020-12-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": "IP completion",
+  "note": "Words in s. 3(3) substituted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), ss. 25(2)(e), 42(7) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(d)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "section-3",
+  "version": "2018-06-26",
+  "annotation": "2020-12-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": "IP completion",
+  "note": "Words in s. 3(3) substituted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), ss. 25(2)(e), 42(7) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(d)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "section-3",
+  "version": "2018-06-26",
+  "annotation": "2020-12-31",
+  "dated": "2020-12-31",
+  "op": "splice",
+  "words": " and section 5A (savings and incorporation: supplementary)",
+  "note": "Words in s. 3(5) inserted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), ss. 25(2)(f), 42(7) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(d)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "section-4",
+  "version": "2018-06-26",
+  "annotation": "2020-12-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": "IP completion",
+  "note": "Words in s. 4(1) substituted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), ss. 25(3)(a), 42(7) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(d)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "section-4",
+  "version": "2018-06-26",
+  "annotation": "2020-12-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": "IP completion",
+  "note": "Words in s. 4(1) substituted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), ss. 25(3)(a), 42(7) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(d)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "section-4",
+  "version": "2018-06-26",
+  "annotation": "2020-12-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": "\n(aa) are, or are to be, recognised and available in domestic law (and enforced, allowed and followed accordingly) by virtue of section 7A or 7B,",
+  "note": "S. 4(2)(aa) inserted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), ss. 25(3)(b)(i), 42(7) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(d)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "section-4",
+  "version": "2018-06-26",
+  "annotation": "2020-12-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": "IP completion",
+  "note": "Words in s. 4(2)(b) substituted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), ss. 25(3)(b)(ii), 42(7) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(d)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "section-4",
+  "version": "2018-06-26",
+  "annotation": "2020-12-31",
+  "dated": "2020-12-31",
+  "op": "splice",
+  "words": " and section 5A (savings and incorporation: supplementary)",
+  "note": "Words in s. 4(3) inserted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), ss. 25(3)(c), 42(7) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(d)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "section-7",
+  "version": "2018-06-26",
+  "annotation": "2020-01-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": "1A(",
+  "note": "Words in s. 7(1)(b) substituted (31.1.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), s. 42(7), Sch. 5 para. 40(2) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/75, reg. 4(n)(xv)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "section-7",
+  "version": "2018-06-26",
+  "annotation": "2020-01-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": ") or 1B(2)",
+  "note": "Words in s. 7(1)(b) substituted (31.1.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), s. 42(7), Sch. 5 para. 40(2) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/75, reg. 4(n)(xv)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "section-7",
+  "version": "2018-06-26",
+  "annotation": "2020-01-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": "IP completion",
+  "note": "Words in s. 7(6) substituted (31.1.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), s. 42(7), Sch. 5 para. 40(5) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/75, reg. 4(n)(xv)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "section-7",
+  "version": "2018-06-26",
+  "annotation": "2020-01-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": "IP completion",
+  "note": "Words in s. 7(6) substituted (31.1.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), s. 42(7), Sch. 5 para. 40(5) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/75, reg. 4(n)(xv)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "section-7",
+  "version": "2018-06-26",
+  "annotation": "2020-01-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": "IP completion",
+  "note": "Words in s. 7(6) substituted (31.1.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), s. 42(7), Sch. 5 para. 40(5) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/75, reg. 4(n)(xv)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "schedule-8-paragraph-7",
+  "version": "2018-06-26",
+  "annotation": "2020-01-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": "—\n(a)",
+  "note": "Sch. 8 para. 7 substituted (31.1.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), s. 42(7), Sch. 5 para. 54(4) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/75, reg. 4(n)(xxv)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "schedule-8-paragraph-7",
+  "version": "2018-06-26",
+  "annotation": "2020-01-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": ", and\n(b) on",
+  "note": "Sch. 8 para. 7 substituted (31.1.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), s. 42(7), Sch. 5 para. 54(4) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/75, reg. 4(n)(xxv)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "schedule-8-paragraph-7",
+  "version": "2018-06-26",
+  "annotation": "2020-01-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": " after IP completion day, without",
+  "note": "Sch. 8 para. 7 substituted (31.1.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), s. 42(7), Sch. 5 para. 54(4) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/75, reg. 4(n)(xxv)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "schedule-8-paragraph-7",
+  "version": "2018-06-26",
+  "annotation": "2020-01-31",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": ",\nso far as the restriction concerned is not applicable to and in the United Kingdom by virtue of the withdrawal agreement",
+  "note": "Sch. 8 para. 7 substituted (31.1.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), s. 42(7), Sch. 5 para. 54(4) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/75, reg. 4(n)(xxv)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "schedule-8-paragraph-8",
+  "version": "2018-06-26",
+  "annotation": "2020-01-30",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": "IP completion",
+  "note": "Words in Sch. 8 para. 8(1)(b) substituted (30.1.2020 for specified purposes, 31.1.2020 in so far as not already in force) by European Union (Withdrawal Agreement) Act 2020 (c. 1), s. 42(7), Sch. 5 para. 54(5)(a) (with s. 38(3), Sch. 5 para. 66); 2020 c. 2, s. 2(11)(c); S.I. 2020/75, reg. 4(n)(xxv)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "schedule-8-paragraph-8",
+  "version": "2018-06-26",
+  "annotation": "2020-01-30",
+  "dated": "2018-06-26",
+  "op": "splice",
+  "words": "IP completion",
+  "note": "Words in Sch. 8 para. 8(3) substituted (30.1.2020 for specified purposes, 31.1.2020 in so far as not already in force) by European Union (Withdrawal Agreement) Act 2020 (c. 1), s. 42(7), Sch. 5 para. 54(5)(b) (with s. 38(3), Sch. 5 para. 66); 2020 c. 2, s. 2(11)(c); S.I. 2020/75, reg. 4(n)(xxv)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "schedule-8-paragraph-8",
+  "version": "2018-06-26",
+  "annotation": "2020-01-30",
+  "dated": "2020-01-30",
+  "op": "splice",
+  "words": "IP completion",
+  "note": "Words in Sch. 8 para. 8(3) substituted (30.1.2020 for specified purposes, 31.1.2020 in so far as not already in force) by European Union (Withdrawal Agreement) Act 2020 (c. 1), s. 42(7), Sch. 5 para. 54(5)(b) (with s. 38(3), Sch. 5 para. 66); 2020 c. 2, s. 2(11)(c); S.I. 2020/75, reg. 4(n)(xxv)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "schedule-8-paragraph-15",
+  "version": "2020-01-23",
+  "annotation": "2020-12-31",
+  "dated": "2020-01-23",
+  "op": "splice",
+  "words": "IP completion",
+  "note": "Words in Sch. 8 para. 15(1) substituted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), s. 42(7), Sch. 5 para. 54(10)(a) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(j)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "schedule-8-paragraph-15",
+  "version": "2020-01-23",
+  "annotation": "2020-12-31",
+  "dated": "2020-01-23",
+  "op": "splice",
+  "words": "IP completion",
+  "note": "Words in Sch. 8 para. 15(7) substituted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), s. 42(7), Sch. 5 para. 54(10)(a) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(j)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "schedule-8-paragraph-15",
+  "version": "2020-01-23",
+  "annotation": "2020-12-31",
+  "dated": "2020-01-23",
+  "op": "splice",
+  "words": "\n(11) This paragraph does not apply where the amendment or revocation of subordinate legislation is for the purposes of—\n(a) the withdrawal agreement (other tha",
+  "note": "Sch. 8 para. 15(11) inserted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), s. 42(7), Sch. 5 para. 54(10)(b) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(j)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "schedule-8-paragraph-15",
+  "version": "2020-05-19",
+  "annotation": "2020-12-31",
+  "dated": "2020-05-19",
+  "op": "splice",
+  "words": "IP completion",
+  "note": "Words in Sch. 8 para. 15(1) substituted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), s. 42(7), Sch. 5 para. 54(10)(a) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(j)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "schedule-8-paragraph-15",
+  "version": "2020-05-19",
+  "annotation": "2020-12-31",
+  "dated": "2020-05-19",
+  "op": "splice",
+  "words": "IP completion",
+  "note": "Words in Sch. 8 para. 15(7) substituted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), s. 42(7), Sch. 5 para. 54(10)(a) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(j)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "schedule-8-paragraph-15",
+  "version": "2020-05-19",
+  "annotation": "2020-12-31",
+  "dated": "2020-05-19",
+  "op": "splice",
+  "words": "\n(11) This paragraph does not apply where the amendment or revocation of subordinate legislation is for the purposes of—\n(a) the withdrawal agreement (other tha",
+  "note": "Sch. 8 para. 15(11) inserted (31.12.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), s. 42(7), Sch. 5 para. 54(10)(b) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/1622, reg. 5(j)"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "schedule-8-paragraph-19",
+  "version": "2018-06-26",
+  "annotation": "2020-04-30",
+  "dated": "2020-04-30",
+  "op": "splice",
+  "words": " other than retained direct EU CAP legislation as so defined ",
+  "note": "Words in Sch. 8 para. 19 inserted (30.4.2020) by The Direct Payments to Farmers (Legislative Continuity) Act 2020 (Consequential Amendments) Regulations 2020 (S.I. 2020/463), regs. 1(1), 8"
+ },
+ {
+  "act": "ukpga/2018/16",
+  "provision": "schedule-8-paragraph-36A",
+  "version": "2018-06-26",
+  "annotation": "2020-01-31",
+  "dated": "2020-01-31",
+  "op": "create",
+  "words": "(1) Anything done—\n(a) in connection with anything which continues to be domestic law by virtue of section 1A(2) or 1B(2), or\n(b) for a purpose mentioned in sec",
+  "note": "Sch. 8 para. 36A inserted (31.1.2020) by European Union (Withdrawal Agreement) Act 2020 (c. 1), s. 42(7), Sch. 5 para. 55(2) (with s. 38(3), Sch. 5 para. 66); S.I. 2020/75, reg. 4(n)(xxvi)"
  }
 ]

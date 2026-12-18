@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Leancharta threads</title>
-<meta name="claude:search" content="An animated field of threads showing every word of three UK constitutional Acts (the Parliament Acts 1911 and 1949 and the Human Rights Act 1998), coloured by who wrote each word: the Act as first passed, a later Act of Parliament, or a statutory instrument. Press play or drag the timeline from 1911 to 2026 to watch words arrive and disappear; hover a thread to see its words and source. Below, every change in order, what lasted, which minister holds each power, and every time limit. Like a legislative history visualisation or a git blame for the law.">
+<meta name="claude:search" content="An animated field of threads showing every word of thirteen UK constitutional Acts, from the Bill of Rights 1689 to the Dissolution and Calling of Parliament Act 2022, coloured by who wrote each word: the Act as first passed, a later Act of Parliament, or a statutory instrument. Press play or drag the timeline from 1689 to 2026 to watch words arrive and disappear; hover a thread to see its words and source. Below, every change in order, what lasted, which minister holds each power, and every time limit. Like a legislative history visualisation or a git blame for the law.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -81,9 +81,9 @@ footer a,.story a{color:var(--ink)}
 <main>
 <section class="band">
   <h1>Who wrote the UK's constitutional Acts, word by word</h1>
-  <p class="lede">Each thread is a run of words, coloured by who wrote it. Press play to watch the law change from 1911 to today: words grow in when they are added and fade when they are removed. Lean checks that the history replays, word for word, to today's official text.</p>
+  <p class="lede">Each thread is a run of words, coloured by who wrote it. Press play to watch the law change from 1689 to today: words grow in when they are added and fade when they are removed. Lean checks that the history replays, word for word, to today's official text.</p>
   <ul class="key" id="key"></ul>
-  <canvas id="field" role="img" aria-label="Every word of the Parliament Acts 1911 and 1949 and the Human Rights Act 1998 as threads, coloured by who wrote it, on the date shown below."></canvas>
+  <canvas id="field" role="img" aria-label="Every word of thirteen UK constitutional Acts, from the Bill of Rights 1689 to the Dissolution and Calling of Parliament Act 2022, as threads coloured by who wrote it, on the date shown below."></canvas>
   <div class="deck">
     <button id="play" type="button" aria-label="Play">▶</button>
     <div class="time">
@@ -114,6 +114,11 @@ footer a,.story a{color:var(--ink)}
   <h2>Time limits</h2>
   <p class="lede">Every period these Acts set in their own provisions, when it stood there, and the words around it. Periods quoted inside derogations, and in the 1949 Act's instructions for changing the 1911 Act, are left out.</p>
   <ol class="rows" id="limits"></ol>
+</section>
+<section class="band story">
+  <h2>Pointing at nothing</h2>
+  <p class="lede" id="refs-lede"></p>
+  <ol class="rows" id="refs"></ol>
 </section>
 <section class="band story">
   <h2>Checked against the source</h2>
