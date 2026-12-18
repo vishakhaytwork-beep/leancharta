@@ -38,6 +38,16 @@ def enactment(sid: str) -> int | None:
     return int(b"".join(m.groups())) if m else None
 
 
+def title_of(sid: str, given: str) -> str:
+    """An annotation sometimes cites an Act or order only by number ("S.I. 2001/3500", "2002 c. 26").
+    Then its own metadata gives the title."""
+    if not re.match(r"^(S\.\s?I\.|S\.R\.|\d{4} c\.)", given or ""):
+        return given
+    body = fetch.save(MANIFEST, RAW / "sources" / f"{sid.replace('/', '-')}.xml", f"{fetch.BASE}/{sid}/data.xml", False)
+    m = re.search(rb"<dc:title>([^<]+)</dc:title>", body)
+    return m.group(1).decode("utf-8").strip() if m else given
+
+
 def when(c, lo: int, hi: int) -> int:
     """The day an edit is dated: the annotation's own date in the window (lo, hi]; failing that,
     the day its source was enacted, if that falls in the window; failing that, hi."""
@@ -220,7 +230,8 @@ def edit(day, op, pos, old, new, c, sources, stats):
     if c:
         s = c["source"]
         kind = kind_of(s["class"])
-        sources.setdefault(s["id"], {"title": s["title"], "class": s["class"], "year": s["year"], "kind": kind})
+        if s["id"] not in sources:
+            sources[s["id"]] = {"title": title_of(s["id"], s["title"]), "class": s["class"], "year": s["year"], "kind": kind}
         e.update(kind=kind, source=s["id"], via=c["via"], note=c["text"])
     elif op == "splice" and fold(old) == fold(new):
         e.update(kind="editorial", source=None, via="", note="")

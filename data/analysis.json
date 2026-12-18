@@ -1,0 +1,1054 @@
+{
+ "lasting": {
+  "acts": [
+   {
+    "act": "ukpga/Geo5/1-2/13",
+    "title": "Parliament Act 1911",
+    "enacted": "1911-08-18",
+    "words": 1029,
+    "kept": 0.9574
+   },
+   {
+    "act": "ukpga/Geo6/12-13-14/103",
+    "title": "Parliament Act 1949",
+    "enacted": "1949-12-16",
+    "words": 381,
+    "kept": 0.5841
+   },
+   {
+    "act": "ukpga/1998/42",
+    "title": "Human Rights Act 1998",
+    "enacted": "1998-11-09",
+    "words": 9576,
+    "kept": 0.8427
+   }
+  ],
+  "sources": [
+   {
+    "id": "ukpga/1949/103",
+    "title": "Parliament Act 1949",
+    "kind": "act",
+    "first": "1949-12-16",
+    "words": 11,
+    "kept": 1.0,
+    "removed": [],
+    "took_out": 11,
+    "acts": [
+     "Parliament Act 1911"
+    ]
+   },
+   {
+    "id": "ukpga/1968/13",
+    "title": "National Loans Act 1968",
+    "kind": "act",
+    "first": "1968-03-13",
+    "words": 4,
+    "kept": 1.0,
+    "removed": [],
+    "took_out": 0,
+    "acts": [
+     "Parliament Act 1911"
+    ]
+   },
+   {
+    "id": "ukpga/1986/12",
+    "title": "Statute Law (Repeals) Act 1986",
+    "kind": "act",
+    "first": "1986-05-02",
+    "words": 0,
+    "kept": null,
+    "removed": [],
+    "took_out": 159,
+    "acts": [
+     "Parliament Act 1949"
+    ]
+   },
+   {
+    "id": "uksi/2000/2040",
+    "title": "The Scotland Act 1998 (Consequential Modifications) Order 2000",
+    "kind": "instrument",
+    "first": "2000-07-27",
+    "words": 153,
+    "kept": 1.0,
+    "removed": [],
+    "took_out": 0,
+    "acts": [
+     "Human Rights Act 1998"
+    ]
+   },
+   {
+    "id": "uksi/2001/1216",
+    "title": "The Human Rights Act (Amendment) Order 2001",
+    "kind": "instrument",
+    "first": "2001-04-01",
+    "words": 0,
+    "kept": null,
+    "removed": [],
+    "took_out": 1211,
+    "acts": [
+     "Human Rights Act 1998"
+    ]
+   },
+   {
+    "id": "uksi/2001/3500",
+    "title": "The Transfer of Functions (Miscellaneous) Order 2001",
+    "kind": "instrument",
+    "first": "2001-11-26",
+    "words": 18,
+    "kept": 0.0,
+    "removed": [
+     {
+      "day": "2003-08-19",
+      "by": "uksi/2003/1887",
+      "by_title": "The Secretary of State for Constitutional Affairs Order 2003",
+      "share": 1.0
+     }
+    ],
+    "took_out": 27,
+    "acts": [
+     "Human Rights Act 1998"
+    ]
+   },
+   {
+    "id": "uksi/2001/4032",
+    "title": "The Human Rights Act 1998 (Amendment No. 2)Order 2001",
+    "kind": "instrument",
+    "first": "2001-12-20",
+    "words": 1140,
+    "kept": 0.0,
+    "removed": [
+     {
+      "day": "2005-04-08",
+      "by": "uksi/2005/1071",
+      "by_title": "The Human Rights Act 1998 (Amendment) Order 2005",
+      "share": 1.0
+     }
+    ],
+    "took_out": 0,
+    "acts": [
+     "Human Rights Act 1998"
+    ]
+   },
+   {
+    "id": "uksi/2003/1887",
+    "title": "The Secretary of State for Constitutional Affairs Order 2003",
+    "kind": "instrument",
+    "first": "2003-08-19",
+    "words": 27,
+    "kept": 1.0,
+    "removed": [],
+    "took_out": 35,
+    "acts": [
+     "Human Rights Act 1998"
+    ]
+   },
+   {
+    "id": "uksi/2004/1574",
+    "title": "The Human Rights Act 1998 (Amendment) Order 2004",
+    "kind": "instrument",
+    "first": "2004-06-22",
+    "words": 28,
+    "kept": 1.0,
+    "removed": [],
+    "took_out": 20,
+    "acts": [
+     "Human Rights Act 1998"
+    ]
+   },
+   {
+    "id": "ukpga/2002/26",
+    "title": "Justice (Northern Ireland) Act 2002",
+    "kind": "act",
+    "first": "2005-04-01",
+    "words": 7,
+    "kept": 1.0,
+    "removed": [],
+    "took_out": 0,
+    "acts": [
+     "Human Rights Act 1998"
+    ]
+   },
+   {
+    "id": "uksi/2005/1071",
+    "title": "The Human Rights Act 1998 (Amendment) Order 2005",
+    "kind": "instrument",
+    "first": "2005-04-08",
+    "words": 0,
+    "kept": null,
+    "removed": [],
+    "took_out": 1140,
+    "acts": [
+     "Human Rights Act 1998"
+    ]
+   },
+   {
+    "id": "uksi/2005/3429",
+    "title": "The Transfer of Functions (Lord Chancellor and Secretary of State) Order 2005",
+    "kind": "instrument",
+    "first": "2006-01-12",
+    "words": 16,
+    "kept": 1.0,
+    "removed": [],
+    "took_out": 0,
+    "acts": [
+     "Human Rights Act 1998"
+    ]
+   },
+   {
+    "id": "ukpga/2005/4",
+    "title": "Constitutional Reform Act 2005",
+    "kind": "act",
+    "first": "2006-04-03",
+    "words": 239,
+    "kept": 1.0,
+    "removed": [],
+    "took_out": 30,
+    "acts": [
+     "Human Rights Act 1998"
+    ]
+   },
+   {
+    "id": "ukpga/2006/32",
+    "title": "Government of Wales Act 2006",
+    "kind": "act",
+    "first": "2006-07-25",
+    "words": 42,
+    "kept": 1.0,
+    "removed": [],
+    "took_out": 2,
+    "acts": [
+     "Human Rights Act 1998"
+    ]
+   },
+   {
+    "id": "ukpga/2005/9",
+    "title": "Mental Capacity Act 2005",
+    "kind": "act",
+    "first": "2007-10-01",
+    "words": 28,
+    "kept": 0.8994,
+    "removed": [
+     {
+      "day": "2013-10-01",
+      "by": "ukpga/2013/22",
+      "by_title": "Crime and Courts Act 2013",
+      "share": 0.0314
+     },
+     {
+      "day": "2026-10-01",
+      "by": "uksi/2026/723",
+      "by_title": "The Senior Courts (Transfer, Amendment and Consequential Provision) Order 2026",
+      "share": 0.0692
+     }
+    ],
+    "took_out": 0,
+    "acts": [
+     "Human Rights Act 1998"
+    ]
+   },
+   {
+    "id": "ukpga/2006/52",
+    "title": "Armed Forces Act 2006",
+    "kind": "act",
+    "first": "2009-03-28",
+    "words": 2,
+    "kept": 1.0,
+    "removed": [],
+    "took_out": 54,
+    "acts": [
+     "Human Rights Act 1998"
+    ]
+   },
+   {
+    "id": "ukpga/2011/14",
+    "title": "Fixed-term Parliaments Act 2011",
+    "kind": "act",
+    "first": "2011-09-15",
+    "words": 0,
+    "kept": null,
+    "removed": [],
+    "took_out": 23,
+    "acts": [
+     "Parliament Act 1911"
+    ]
+   },
+   {
+    "id": "ukpga/2013/22",
+    "title": "Crime and Courts Act 2013",
+    "kind": "act",
+    "first": "2013-10-01",
+    "words": 4,
+    "kept": 0.4444,
+    "removed": [
+     {
+      "day": "2026-10-01",
+      "by": "uksi/2026/723",
+      "by_title": "The Senior Courts (Transfer, Amendment and Consequential Provision) Order 2026",
+      "share": 0.5556
+     }
+    ],
+    "took_out": 1,
+    "acts": [
+     "Human Rights Act 1998"
+    ]
+   },
+   {
+    "id": "ukpga/2013/25",
+    "title": "Public Service Pensions Act 2013",
+    "kind": "act",
+    "first": "2014-04-01",
+    "words": 6,
+    "kept": 1.0,
+    "removed": [],
+    "took_out": 0,
+    "acts": [
+     "Human Rights Act 1998"
+    ]
+   },
+   {
+    "id": "uksi/2020/1160",
+    "title": "The Human Rights Act 1998 (Remedial) Order 2020",
+    "kind": "instrument",
+    "first": "2020-10-21",
+    "words": 48,
+    "kept": 0.9927,
+    "removed": [
+     {
+      "day": "2026-11-16",
+      "by": "uksi/2026/1205",
+      "by_title": "The Human Rights Act 1998 (Remedial) Order 2026",
+      "share": 0.0073
+     }
+    ],
+    "took_out": 0,
+    "acts": [
+     "Human Rights Act 1998"
+    ]
+   },
+   {
+    "id": "ukpga/2021/23",
+    "title": "Overseas Operations (Service Personnel and Veterans) Act 2021",
+    "kind": "act",
+    "first": "2021-06-30",
+    "words": 514,
+    "kept": 1.0,
+    "removed": [],
+    "took_out": 0,
+    "acts": [
+     "Human Rights Act 1998"
+    ]
+   },
+   {
+    "id": "uksi/2026/723",
+    "title": "The Senior Courts (Transfer, Amendment and Consequential Provision) Order 2026",
+    "kind": "instrument",
+    "first": "2026-10-01",
+    "words": 5,
+    "kept": 1.0,
+    "removed": [],
+    "took_out": 3,
+    "acts": [
+     "Human Rights Act 1998"
+    ]
+   },
+   {
+    "id": "uksi/2026/1205",
+    "title": "The Human Rights Act 1998 (Remedial) Order 2026",
+    "kind": "instrument",
+    "first": "2026-11-16",
+    "words": 48,
+    "kept": 1.0,
+    "removed": [],
+    "took_out": 1,
+    "acts": [
+     "Human Rights Act 1998"
+    ]
+   }
+  ]
+ },
+ "offices": {
+  "offices": [
+   "Lord Chancellor",
+   "Secretary of State"
+  ],
+  "rows": [
+   {
+    "act": "ukpga/1998/42",
+    "act_title": "Human Rights Act 1998",
+    "provision": "section-1",
+    "title": "The Convention Rights.",
+    "spans": [
+     {
+      "from": "1998-11-09",
+      "to": "2001-11-26",
+      "offices": [
+       "Secretary of State"
+      ],
+      "exists": true
+     },
+     {
+      "from": "2001-11-26",
+      "to": "2003-08-19",
+      "offices": [
+       "Lord Chancellor"
+      ],
+      "exists": true
+     },
+     {
+      "from": "2003-08-19",
+      "to": null,
+      "offices": [
+       "Secretary of State"
+      ],
+      "exists": true
+     }
+    ]
+   },
+   {
+    "act": "ukpga/1998/42",
+    "act_title": "Human Rights Act 1998",
+    "provision": "section-2",
+    "title": "Interpretation of Convention rights.",
+    "spans": [
+     {
+      "from": "1998-11-09",
+      "to": "2003-08-19",
+      "offices": [
+       "Lord Chancellor",
+       "Secretary of State"
+      ],
+      "exists": true
+     },
+     {
+      "from": "2003-08-19",
+      "to": "2006-01-12",
+      "offices": [
+       "Secretary of State"
+      ],
+      "exists": true
+     },
+     {
+      "from": "2006-01-12",
+      "to": null,
+      "offices": [
+       "Lord Chancellor",
+       "Secretary of State"
+      ],
+      "exists": true
+     }
+    ]
+   },
+   {
+    "act": "ukpga/1998/42",
+    "act_title": "Human Rights Act 1998",
+    "provision": "section-7",
+    "title": "Proceedings.",
+    "spans": [
+     {
+      "from": "1998-11-09",
+      "to": "2003-08-19",
+      "offices": [
+       "Lord Chancellor",
+       "Secretary of State"
+      ],
+      "exists": true
+     },
+     {
+      "from": "2003-08-19",
+      "to": "2006-01-12",
+      "offices": [
+       "Secretary of State"
+      ],
+      "exists": true
+     },
+     {
+      "from": "2006-01-12",
+      "to": null,
+      "offices": [
+       "Lord Chancellor",
+       "Secretary of State"
+      ],
+      "exists": true
+     }
+    ]
+   },
+   {
+    "act": "ukpga/1998/42",
+    "act_title": "Human Rights Act 1998",
+    "provision": "section-14",
+    "title": "Derogations.",
+    "spans": [
+     {
+      "from": "1998-11-09",
+      "to": "2001-11-26",
+      "offices": [
+       "Secretary of State"
+      ],
+      "exists": true
+     },
+     {
+      "from": "2001-11-26",
+      "to": "2003-08-19",
+      "offices": [
+       "Lord Chancellor"
+      ],
+      "exists": true
+     },
+     {
+      "from": "2003-08-19",
+      "to": null,
+      "offices": [
+       "Secretary of State"
+      ],
+      "exists": true
+     }
+    ]
+   },
+   {
+    "act": "ukpga/1998/42",
+    "act_title": "Human Rights Act 1998",
+    "provision": "section-15",
+    "title": "Reservations.",
+    "spans": [
+     {
+      "from": "1998-11-09",
+      "to": "2001-11-26",
+      "offices": [
+       "Secretary of State"
+      ],
+      "exists": true
+     },
+     {
+      "from": "2001-11-26",
+      "to": "2003-08-19",
+      "offices": [
+       "Lord Chancellor"
+      ],
+      "exists": true
+     },
+     {
+      "from": "2003-08-19",
+      "to": null,
+      "offices": [
+       "Secretary of State"
+      ],
+      "exists": true
+     }
+    ]
+   },
+   {
+    "act": "ukpga/1998/42",
+    "act_title": "Human Rights Act 1998",
+    "provision": "section-16",
+    "title": "Period for which designated derogations have effect.",
+    "spans": [
+     {
+      "from": "1998-11-09",
+      "to": "2001-11-26",
+      "offices": [
+       "Secretary of State"
+      ],
+      "exists": true
+     },
+     {
+      "from": "2001-11-26",
+      "to": "2003-08-19",
+      "offices": [
+       "Lord Chancellor"
+      ],
+      "exists": true
+     },
+     {
+      "from": "2003-08-19",
+      "to": null,
+      "offices": [
+       "Secretary of State"
+      ],
+      "exists": true
+     }
+    ]
+   },
+   {
+    "act": "ukpga/1998/42",
+    "act_title": "Human Rights Act 1998",
+    "provision": "section-20",
+    "title": "Orders etc. under this Act.",
+    "spans": [
+     {
+      "from": "1998-11-09",
+      "to": "2003-08-19",
+      "offices": [
+       "Lord Chancellor",
+       "Secretary of State"
+      ],
+      "exists": true
+     },
+     {
+      "from": "2003-08-19",
+      "to": "2006-01-12",
+      "offices": [
+       "Secretary of State"
+      ],
+      "exists": true
+     },
+     {
+      "from": "2006-01-12",
+      "to": null,
+      "offices": [
+       "Lord Chancellor",
+       "Secretary of State"
+      ],
+      "exists": true
+     }
+    ]
+   }
+  ],
+  "changes": [
+   {
+    "day": "2001-11-26",
+    "source": "uksi/2001/3500",
+    "title": "The Transfer of Functions (Miscellaneous) Order 2001",
+    "provisions": [
+     {
+      "id": "section-1",
+      "from": [
+       "Secretary of State"
+      ],
+      "to": [
+       "Lord Chancellor"
+      ]
+     },
+     {
+      "id": "section-14",
+      "from": [
+       "Secretary of State"
+      ],
+      "to": [
+       "Lord Chancellor"
+      ]
+     },
+     {
+      "id": "section-15",
+      "from": [
+       "Secretary of State"
+      ],
+      "to": [
+       "Lord Chancellor"
+      ]
+     },
+     {
+      "id": "section-16",
+      "from": [
+       "Secretary of State"
+      ],
+      "to": [
+       "Lord Chancellor"
+      ]
+     }
+    ]
+   },
+   {
+    "day": "2003-08-19",
+    "source": "uksi/2003/1887",
+    "title": "The Secretary of State for Constitutional Affairs Order 2003",
+    "provisions": [
+     {
+      "id": "section-1",
+      "from": [
+       "Lord Chancellor"
+      ],
+      "to": [
+       "Secretary of State"
+      ]
+     },
+     {
+      "id": "section-2",
+      "from": [
+       "Lord Chancellor"
+      ],
+      "to": []
+     },
+     {
+      "id": "section-7",
+      "from": [
+       "Lord Chancellor"
+      ],
+      "to": []
+     },
+     {
+      "id": "section-14",
+      "from": [
+       "Lord Chancellor"
+      ],
+      "to": [
+       "Secretary of State"
+      ]
+     },
+     {
+      "id": "section-15",
+      "from": [
+       "Lord Chancellor"
+      ],
+      "to": [
+       "Secretary of State"
+      ]
+     },
+     {
+      "id": "section-16",
+      "from": [
+       "Lord Chancellor"
+      ],
+      "to": [
+       "Secretary of State"
+      ]
+     },
+     {
+      "id": "section-20",
+      "from": [
+       "Lord Chancellor"
+      ],
+      "to": []
+     }
+    ]
+   },
+   {
+    "day": "2006-01-12",
+    "source": "uksi/2005/3429",
+    "title": "The Transfer of Functions (Lord Chancellor and Secretary of State) Order 2005",
+    "provisions": [
+     {
+      "id": "section-2",
+      "from": [],
+      "to": [
+       "Lord Chancellor"
+      ]
+     },
+     {
+      "id": "section-7",
+      "from": [],
+      "to": [
+       "Lord Chancellor"
+      ]
+     },
+     {
+      "id": "section-20",
+      "from": [],
+      "to": [
+       "Lord Chancellor"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "time_limits": [
+  {
+   "act": "ukpga/Geo5/1-2/13",
+   "act_title": "Parliament Act 1911",
+   "provision": "section-1",
+   "title": "Powers of House of Lords as to Money Bills.",
+   "phrase": "one month",
+   "quote": "(1) If a Money Bill, having been passed by the House of Commons, and sent up to the House of Lords at least one month before the end of the session, is not passed by the House of Lords without amendment within one month after it…",
+   "from": "1911-08-18",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/Geo5/1-2/13",
+   "act_title": "Parliament Act 1911",
+   "provision": "section-2",
+   "title": "Restriction of the powers of the House of Lords as to Bills other than Money Bills.",
+   "phrase": "three successive sessions",
+   "quote": "…to extend the maximum duration of Parliament beyond five years) is passed by the House of Commons in three successive sessions (whether of the same Parliament or not), and, having been sent up to the House of Lords at…",
+   "from": "1911-08-18",
+   "from_by": null,
+   "until": "1949-12-16",
+   "until_by": "ukpga/1949/103",
+   "from_title": null,
+   "until_title": "Parliament Act 1949"
+  },
+  {
+   "act": "ukpga/Geo5/1-2/13",
+   "act_title": "Parliament Act 1911",
+   "provision": "section-2",
+   "title": "Restriction of the powers of the House of Lords as to Bills other than Money Bills.",
+   "phrase": "two years",
+   "quote": "…House of Lords have not consented to the Bill : Provided that this provision shall not take effect unless two years have elapsed between the date of the second reading in the first of those sessions of the Bill in the House…",
+   "from": "1911-08-18",
+   "from_by": null,
+   "until": "1949-12-16",
+   "until_by": "ukpga/1949/103",
+   "from_title": null,
+   "until_title": "Parliament Act 1949"
+  },
+  {
+   "act": "ukpga/Geo5/1-2/13",
+   "act_title": "Parliament Act 1911",
+   "provision": "section-2",
+   "title": "Restriction of the powers of the House of Lords as to Bills other than Money Bills.",
+   "phrase": "five years",
+   "quote": "…than a Money Bill or a Bill containing any provision to extend the maximum duration of Parliament beyond five years) is passed by the House of Commons in two successive sessions (whether of the same Parliament or not), and,…",
+   "from": "1911-08-18",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/Geo5/1-2/13",
+   "act_title": "Parliament Act 1911",
+   "provision": "section-2",
+   "title": "Restriction of the powers of the House of Lords as to Bills other than Money Bills.",
+   "phrase": "one month",
+   "quote": "…sessions (whether of the same Parliament or not), and, having been sent up to the House of Lords at least one month before the end of the session, is rejected by the House of Lords in each of those sessions, that Bill shall,…",
+   "from": "1911-08-18",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/Geo5/1-2/13",
+   "act_title": "Parliament Act 1911",
+   "provision": "section-2",
+   "title": "Restriction of the powers of the House of Lords as to Bills other than Money Bills.",
+   "phrase": "two successive sessions",
+   "quote": "…to extend the maximum duration of Parliament beyond five years) is passed by the House of Commons in two successive sessions (whether of the same Parliament or not), and, having been sent up to the House of Lords at…",
+   "from": "1949-12-16",
+   "from_by": "ukpga/1949/103",
+   "until": null,
+   "until_by": null,
+   "from_title": "Parliament Act 1949",
+   "until_title": null
+  },
+  {
+   "act": "ukpga/Geo5/1-2/13",
+   "act_title": "Parliament Act 1911",
+   "provision": "section-2",
+   "title": "Restriction of the powers of the House of Lords as to Bills other than Money Bills.",
+   "phrase": "one year",
+   "quote": "…the House of Lords have not consented to the Bill: Provided that this provision shall not take effect unless one year has elapsed between the date of the second reading in the first of those sessions of the Bill in the House of…",
+   "from": "1949-12-16",
+   "from_by": "ukpga/1949/103",
+   "until": null,
+   "until_by": null,
+   "from_title": "Parliament Act 1949",
+   "until_title": null
+  },
+  {
+   "act": "ukpga/Geo5/1-2/13",
+   "act_title": "Parliament Act 1911",
+   "provision": "section-7",
+   "title": "Duration of Parliament.",
+   "phrase": "five years",
+   "quote": "Five years shall be substituted for seven years as the time fixed for the maximum duration of Parliament under the Septennial Act 1715.",
+   "from": "1911-08-18",
+   "from_by": null,
+   "until": "2011-09-15",
+   "until_by": "ukpga/2011/14",
+   "from_title": null,
+   "until_title": "Fixed-term Parliaments Act 2011"
+  },
+  {
+   "act": "ukpga/Geo5/1-2/13",
+   "act_title": "Parliament Act 1911",
+   "provision": "section-7",
+   "title": "Duration of Parliament.",
+   "phrase": "seven years",
+   "quote": "Five years shall be substituted for seven years as the time fixed for the maximum duration of Parliament under the Septennial Act 1715.",
+   "from": "1911-08-18",
+   "from_by": null,
+   "until": "2011-09-15",
+   "until_by": "ukpga/2011/14",
+   "from_title": null,
+   "until_title": "Fixed-term Parliaments Act 2011"
+  },
+  {
+   "act": "ukpga/1998/42",
+   "act_title": "Human Rights Act 1998",
+   "provision": "section-7",
+   "title": "Proceedings.",
+   "phrase": "one year",
+   "quote": "(a) the period of one year beginning with the date on which the act complained of took place; or",
+   "from": "1998-11-09",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/1998/42",
+   "act_title": "Human Rights Act 1998",
+   "provision": "section-7A",
+   "title": "Limitation: overseas armed forces proceedings",
+   "phrase": "6 years",
+   "quote": "(a) the end of the period of 6 years beginning with the date on which the act complained of took place;",
+   "from": "2021-06-30",
+   "from_by": "ukpga/2021/23",
+   "until": null,
+   "until_by": null,
+   "from_title": "Overseas Operations (Service Personnel and Veterans) Act 2021",
+   "until_title": null
+  },
+  {
+   "act": "ukpga/1998/42",
+   "act_title": "Human Rights Act 1998",
+   "provision": "section-7A",
+   "title": "Limitation: overseas armed forces proceedings",
+   "phrase": "12 months",
+   "quote": "(b) the end of the period of 12 months beginning with the date of knowledge.",
+   "from": "2021-06-30",
+   "from_by": "ukpga/2021/23",
+   "until": null,
+   "until_by": null,
+   "from_title": "Overseas Operations (Service Personnel and Veterans) Act 2021",
+   "until_title": null
+  },
+  {
+   "act": "ukpga/1998/42",
+   "act_title": "Human Rights Act 1998",
+   "provision": "section-16",
+   "title": "Period for which designated derogations have effect.",
+   "phrase": "five years",
+   "quote": ". . ., at the end of the period of five years beginning with the date on which the order designating it was made.",
+   "from": "1998-11-09",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/1998/42",
+   "act_title": "Human Rights Act 1998",
+   "provision": "section-16",
+   "title": "Period for which designated derogations have effect.",
+   "phrase": "forty days",
+   "quote": "(5) In subsection (3) “period for consideration” means the period of forty days beginning with the day on which the order was made.",
+   "from": "1998-11-09",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/1998/42",
+   "act_title": "Human Rights Act 1998",
+   "provision": "section-16",
+   "title": "Period for which designated derogations have effect.",
+   "phrase": "four days",
+   "quote": "(b) both Houses are adjourned for more than four days.",
+   "from": "1998-11-09",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/1998/42",
+   "act_title": "Human Rights Act 1998",
+   "provision": "section-17",
+   "title": "Periodic review of designated reservations.",
+   "phrase": "five years",
+   "quote": "(a) before the end of the period of five years beginning with the date on which section 1(2) came into force; and",
+   "from": "1998-11-09",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/1998/42",
+   "act_title": "Human Rights Act 1998",
+   "provision": "schedule-2-paragraph-2",
+   "title": "",
+   "phrase": "60 days",
+   "quote": "(a) a draft of the order has been approved by a resolution of each House of Parliament made after the end of the period of 60 days beginning with the day on which the draft was laid; or",
+   "from": "1998-11-09",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/1998/42",
+   "act_title": "Human Rights Act 1998",
+   "provision": "schedule-2-paragraph-3",
+   "title": "",
+   "phrase": "60 days",
+   "quote": "(b) the period of 60 days, beginning with the day on which the document required by this sub-paragraph was laid, has ended.",
+   "from": "1998-11-09",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/1998/42",
+   "act_title": "Human Rights Act 1998",
+   "provision": "schedule-2-paragraph-4",
+   "title": "",
+   "phrase": "60 days",
+   "quote": "(2) If representations have been made during the period of 60 days beginning with the day on which the original order was made, the person making it must (after the end of that period) lay before Parliament a statement containing—",
+   "from": "1998-11-09",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/1998/42",
+   "act_title": "Human Rights Act 1998",
+   "provision": "schedule-2-paragraph-4",
+   "title": "",
+   "phrase": "120 days",
+   "quote": "(4) If, at the end of the period of 120 days beginning with the day on which the original order was made, a resolution has not been passed by each House approving the original or replacement order, the order ceases to have effect…",
+   "from": "1998-11-09",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/1998/42",
+   "act_title": "Human Rights Act 1998",
+   "provision": "schedule-2-paragraph-6",
+   "title": "",
+   "phrase": "four days",
+   "quote": "(b) both Houses are adjourned for more than four days.",
+   "from": "1998-11-09",
+   "from_by": null,
+   "until": null,
+   "until_by": null,
+   "from_title": null,
+   "until_title": null
+  },
+  {
+   "act": "ukpga/1998/42",
+   "act_title": "Human Rights Act 1998",
+   "provision": "schedule-2-paragraph-7",
+   "title": "",
+   "phrase": "four days",
+   "quote": "(4) Paragraph 6 does not apply and instead, in calculating any period for the purposes of this Schedule, no account is to be taken of any time during which the Scottish Parliament is dissolved or is in recess for more than four days.",
+   "from": "2000-07-27",
+   "from_by": "uksi/2000/2040",
+   "until": null,
+   "until_by": null,
+   "from_title": "The Scotland Act 1998 (Consequential Modifications) Order 2000",
+   "until_title": null
+  }
+ ]
+}

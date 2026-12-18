@@ -19,3 +19,7 @@ open Charta
 #print axioms Examples.lords_two_sessions
 #print axioms Examples.five_years_repealed_2011
 #print axioms Examples.thirteenth_protocol
+#print axioms Findings.terrorism_derogation_removed
+#print axioms Findings.protocols_lord_chancellor_2001
+#print axioms Findings.rules_lord_chancellor_back_2006
+#print axioms Findings.no_section_7A_before

@@ -1,0 +1,130 @@
+/* Three readings of the histories (tools/analyse.py): what lasted, who holds the power, and time
+   limits. Drawn as HTML rows; every value from the data is set as text, never as markup.
+   Data: window.CHARTA (inlined by site/build.py) or data.json beside this file. */
+const D = window.CHARTA ?? await (await fetch('data.json')).json();
+const A = D.analysis;
+const $ = id => document.getElementById(id);
+const ms = s => Date.UTC(+s.slice(0, 4), +s.slice(5, 7) - 1, +s.slice(8, 10));
+const fmt = s => new Date(ms(s)).toLocaleDateString('en-GB', {day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC'});
+const year = s => s.slice(0, 4);
+const n0 = n => n.toLocaleString('en-GB');
+const pct = x => `${Math.round(x * 100)}%`;
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const label = id => {
+  const s = id.match(/^section-(\w+)$/);
+  if (s) return `s. ${s[1]}`;
+  const a = id.match(/^schedule-(\w+)(?:-part-(\w+))?(?:-(?:article|paragraph)-(\w+))?/);
+  return a ? `Sch. ${a[1]}${a[2] ? ` Pt. ${a[2]}` : ''}${a[3] ? ` para. ${a[3]}` : ''}` : id;
+};
+const KIND = {act: 'var(--act)', instrument: 'var(--order)', base: 'var(--base)'};
+/** A title with 'the' in front, unless it already has one: 'the Parliament Act 1949', 'The Transfer of Functions Order'. */
+const the = t => /^the\s/i.test(t) ? t : `the ${t}`;
+
+/* ------------------------------------------------------------------ what lasted */
+{
+  const L = A.lasting, root = $('lasting');
+  const hra = L.acts.find(a => a.act === 'ukpga/1998/42'), gone = L.sources.filter(s => s.kept === 0);
+  $('lasting-lede').textContent =
+    `${L.acts.map(a => `${pct(a.kept)} of the ${n0(a.words)} words of the ${a.title} as passed are still in it`).join('; ')}. ` +
+    `${L.sources.length} later Acts and orders changed them. Every word written by ${gone.length} of them has since gone: ` +
+    gone.map(s => the(s.title)).join(' and ') + '.';
+  const rows = [
+    ...L.acts.map(a => ({day: a.enacted, title: `${a.title}, as passed`, kind: 'base', words: a.words, kept: a.kept, note: `${n0(a.words)} words; ${pct(a.kept)} still there`})),
+    ...L.sources.map(s => {
+      const parts = [];
+      if (s.words) parts.push(`wrote ${n0(s.words)} word${s.words === 1 ? '' : 's'}; ${s.kept === 1 ? 'all still there' : s.kept === 0 ? 'none left' : `${pct(s.kept)} still there`}`);
+      if (s.removed.length) parts.push(s.removed.map(r => `${pct(r.share)} removed ${fmt(r.day)} by ${the(r.by_title)}`).join('; '));
+      if (s.took_out) parts.push(`took out ${n0(s.took_out)} word${s.took_out === 1 ? '' : 's'}`);
+      return {day: s.first, title: s.title, kind: s.kind, words: s.words, kept: s.kept, note: parts.join('. ')};
+    }),
+  ].sort((a, b) => a.day.localeCompare(b.day));
+  for (const r of rows) {
+    const row = el('li', 'row');
+    row.append(el('time', null, year(r.day)));
+    const body = el('div');
+    body.append(el('b', null, r.title));
+    const bar = el('div', 'bar');
+    if (r.words) {
+      const k = el('i'); k.style.width = `${(r.kept ?? 0) * 100}%`; k.style.background = KIND[r.kind];
+      bar.append(k);
+    } else bar.classList.add('none');
+    body.append(bar, el('small', null, r.note));
+    row.append(body);
+    root.append(row);
+  }
+}
+
+/* ------------------------------------------------------------------ who holds the power */
+{
+  const O = A.offices, root = $('offices');
+  const T0 = ms('1998-11-09'), T1 = ms(D.acts.reduce((m, a) => a.today > m ? a.today : m, '0'));
+  const X = s => ((s ? ms(s) : T1) - T0) / (T1 - T0) * 100;
+  const NAME = {'Secretary of State': 'Secretary of State', 'Lord Chancellor': 'Lord Chancellor'};
+  const who = sp => !sp.exists ? null : sp.offices.length === 2 ? 'both' : sp.offices.length ? sp.offices[0] : null;
+  const CLS = {both: 'both', 'Secretary of State': 'sos', 'Lord Chancellor': 'lc'};
+  for (const r of O.rows) {
+    const row = el('li', 'row');
+    row.append(el('time', null, label(r.provision)));
+    const body = el('div');
+    body.append(el('b', null, r.title.replace(/\.$/, '')));
+    const track = el('div', 'track');
+    for (const sp of r.spans) {
+      const w = who(sp);
+      if (!w) continue;
+      const seg = el('span', CLS[w], w === 'both' ? 'Lord Chancellor or Secretary of State' : NAME[w]);
+      seg.style.left = `${X(sp.from)}%`;
+      seg.style.width = `${X(sp.to) - X(sp.from)}%`;
+      seg.title = `${w === 'both' ? 'Lord Chancellor or Secretary of State' : w}, ${fmt(sp.from)} to ${sp.to ? fmt(sp.to) : 'today'}`;
+      track.append(seg);
+    }
+    body.append(track);
+    row.append(body);
+    root.append(row);
+  }
+  const axis = el('div', 'axis');
+  for (const y of [2000, 2005, 2010, 2015, 2020, 2025]) { const t = el('span', null, String(y)); t.style.left = `${X(`${y}-01-01`)}%`; axis.append(t); }
+  root.after(axis);
+  const list = $('office-changes');
+  for (const c of O.changes) {
+    const li = el('li');
+    // provisions that changed the same way are named together
+    const ways = new Map();
+    for (const q of c.provisions) {
+      const gone = q.from.filter(o => !q.to.includes(o)), came = q.to.filter(o => !q.from.includes(o));
+      const what = gone.length && came.length ? `${gone.join(' and ')} replaced by ${came.join(' and ')}`
+        : gone.length ? `${gone.join(' and ')} taken out` : `${came.join(' and ')} put back in`;
+      ways.set(what, [...(ways.get(what) || []), label(q.id)]);
+    }
+    li.append(el('time', null, fmt(c.day)), el('span', null,
+      `${the(c.title).replace(/^the/, 'The')}: ` + [...ways].map(([what, ids]) => `${what} in ${ids.join(', ')}`).join('; ')));
+    list.append(li);
+  }
+}
+
+/* ------------------------------------------------------------------ time limits */
+{
+  const T = A.time_limits, root = $('limits');
+  const T0 = ms('1911-01-01'), T1 = ms(D.acts.reduce((m, a) => a.today > m ? a.today : m, '0'));
+  const X = s => ((s ? ms(s) : T1) - T0) / (T1 - T0) * 100;
+  let act = '';
+  for (const o of T) {
+    if (o.act_title !== act) { act = o.act_title; root.append(el('li', 'group', act)); }
+    const row = el('li', 'row');
+    row.append(el('time', null, label(o.provision)));
+    const body = el('div');
+    const head = el('b', null, o.phrase);
+    const when = o.until ? `${year(o.from)} to ${year(o.until)}, removed by ${the(o.until_title)}` : `since ${year(o.from)}${o.from_title ? `, put in by ${the(o.from_title)}` : ''}`;
+    body.append(head, el('small', 'when', when));
+    const track = el('div', 'track thin');
+    const seg = el('span', o.from_by ? (D.sources[o.from_by]?.kind ?? 'act') : 'base');
+    seg.style.left = `${X(o.from)}%`;
+    seg.style.width = `${Math.max(0.6, X(o.until) - X(o.from))}%`;
+    track.append(seg);
+    body.append(track, el('q', null, o.quote));
+    row.append(body);
+    root.append(row);
+  }
+  const axis = el('div', 'axis');
+  for (const y of [1920, 1940, 1960, 1980, 2000, 2020]) { const t = el('span', null, String(y)); t.style.left = `${X(`${y}-01-01`)}%`; axis.append(t); }
+  root.after(axis);
+}

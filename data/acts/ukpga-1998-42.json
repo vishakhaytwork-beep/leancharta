@@ -41,7 +41,7 @@
  },
  "sources": {
   "ukpga/2002/26": {
-   "title": "2002 c. 26",
+   "title": "Justice (Northern Ireland) Act 2002",
    "class": "UnitedKingdomPublicGeneralAct",
    "year": "2002",
    "kind": "act"
@@ -89,25 +89,25 @@
    "kind": "act"
   },
   "uksi/2000/2040": {
-   "title": "S.I. 2000/2040",
+   "title": "The Scotland Act 1998 (Consequential Modifications) Order 2000",
    "class": "UnitedKingdomStatutoryInstrument",
    "year": "2000",
    "kind": "instrument"
   },
   "uksi/2001/1216": {
-   "title": "S.I. 2001/1216",
+   "title": "The Human Rights Act (Amendment) Order 2001",
    "class": "UnitedKingdomStatutoryInstrument",
    "year": "2001",
    "kind": "instrument"
   },
   "uksi/2001/3500": {
-   "title": "S.I. 2001/3500",
+   "title": "The Transfer of Functions (Miscellaneous) Order 2001",
    "class": "UnitedKingdomStatutoryInstrument",
    "year": "2001",
    "kind": "instrument"
   },
   "uksi/2001/4032": {
-   "title": "S.I. 2001/4032",
+   "title": "The Human Rights Act 1998 (Amendment No. 2)Order 2001",
    "class": "UnitedKingdomStatutoryInstrument",
    "year": "2001",
    "kind": "instrument"

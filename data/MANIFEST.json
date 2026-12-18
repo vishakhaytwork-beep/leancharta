@@ -17,11 +17,41 @@
   "sha256": "cc1af0a257c7e1024a4b641361e352458bc06ccaea408dc5e4ea46d2f30fc331",
   "retrieved": "2026-12-18T15:48:05Z"
  },
+ "data/raw/sources/ukpga-2002-26.xml": {
+  "url": "https://www.legislation.gov.uk/ukpga/2002/26/data.xml",
+  "bytes": 1676948,
+  "sha256": "1aa8f857edd1b5f3e1644dca744b6951a88f546badd028771815e942d838c4b8",
+  "retrieved": "2026-12-18T17:21:56Z"
+ },
  "data/raw/sources/ukpga-2006-32.xml": {
   "url": "https://www.legislation.gov.uk/ukpga/2006/32/data.xml",
   "bytes": 4198421,
   "sha256": "914c5db63e1a28dab397c9b9554b2ef68f6a611ef383337d4c7135a1468dff4f",
   "retrieved": "2026-12-18T15:48:40Z"
+ },
+ "data/raw/sources/uksi-2000-2040.xml": {
+  "url": "https://www.legislation.gov.uk/uksi/2000/2040/data.xml",
+  "bytes": 64505,
+  "sha256": "8c882ab771b00435ad646c8d47351cd9357acc0684d643c49a029de60b304ad2",
+  "retrieved": "2026-12-18T17:22:00Z"
+ },
+ "data/raw/sources/uksi-2001-1216.xml": {
+  "url": "https://www.legislation.gov.uk/uksi/2001/1216/data.xml",
+  "bytes": 10835,
+  "sha256": "f658d623be04dc04c19bd56f1159e169ca49236dc04276274ded4735ce11b618",
+  "retrieved": "2026-12-18T17:21:57Z"
+ },
+ "data/raw/sources/uksi-2001-3500.xml": {
+  "url": "https://www.legislation.gov.uk/uksi/2001/3500/data.xml",
+  "bytes": 117060,
+  "sha256": "667ef41db0db300cafa7a1e88bd472371cb5b9b13c5b3cff13cac7fc29f761bd",
+  "retrieved": "2026-12-18T17:21:55Z"
+ },
+ "data/raw/sources/uksi-2001-4032.xml": {
+  "url": "https://www.legislation.gov.uk/uksi/2001/4032/data.xml",
+  "bytes": 23062,
+  "sha256": "b1582c3310c5bdd9b7d89c3cf9190f3b8f66815fd6c26f98351a42c7456afa96",
+  "retrieved": "2026-12-18T17:22:03Z"
  },
  "data/raw/sources/uksi-2026-1205.xml": {
   "url": "https://www.legislation.gov.uk/uksi/2026/1205/data.xml",

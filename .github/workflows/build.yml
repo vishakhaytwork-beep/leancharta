@@ -19,6 +19,10 @@ jobs:
           git diff --exit-code -- Leancharta Leancharta.lean
       - run: lake build
       - run: bash tools/audit.sh
+      - name: Analyses are up to date with data/
+        run: |
+          python3 tools/analyse.py
+          git diff --exit-code -- data/analysis.json
       - name: Site data is up to date, and the scripts parse
         run: |
           python3 site/build.py

@@ -30,15 +30,18 @@ def main():
                           else [e["day"], e["kind"], e["source"], e["op"]] + ([e["new"]] if e["op"] == "create" else [])
                           for e in p["edits"]],
             })
-    data = {"acts": acts, "sources": dict(sorted(sources.items())), "provisions": provisions}
+    analysis = json.loads((ROOT / "data" / "analysis.json").read_text())
+    data = {"acts": acts, "sources": dict(sorted(sources.items())), "provisions": provisions, "analysis": analysis}
     text = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
     (SITE / "data.json").write_text(text + "\n")
 
     page = (SITE / "index.html").read_text()
-    script = (SITE / "threads.js").read_text()
     safe = text.replace("</", "<\\/")  # a "</script>" inside the data must not end the script
-    inline = f'<script>window.CHARTA = {safe};</script>\n<script type="module">\n{script}\n</script>'
-    page = page.replace('<script type="module" src="threads.js"></script>', inline)
+    page = page.replace('<script type="module" src="threads.js"></script>', f"<script>window.CHARTA = {safe};</script>\n"
+                        '<script type="module" src="threads.js"></script>', 1)
+    for name in ("threads.js", "findings.js"):
+        script = (SITE / name).read_text()
+        page = page.replace(f'<script type="module" src="{name}"></script>', f'<script type="module">\n{script}\n</script>')
     (SITE / "dist").mkdir(exist_ok=True)
     (SITE / "dist" / "index.html").write_text(page)
     print(f"site/data.json: {len(provisions)} provisions, {sum(len(p['edits']) for p in provisions)} edits, "

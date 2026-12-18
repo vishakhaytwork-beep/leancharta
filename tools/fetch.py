@@ -46,9 +46,9 @@ def get(url: str, tries: int = 4) -> bytes:
             wait = 3 * (k + 1)
             print(f"  {e.code} on {url}, retrying in {wait}s", file=sys.stderr)
             time.sleep(wait)
-        except urllib.error.URLError as e:
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
             wait = 3 * (k + 1)
-            print(f"  {e.reason} on {url}, retrying in {wait}s", file=sys.stderr)
+            print(f"  {getattr(e, 'reason', e)} on {url}, retrying in {wait}s", file=sys.stderr)
             time.sleep(wait)
     raise RuntimeError(f"gave up on {url}")
 

@@ -31,6 +31,28 @@ annotation explains. All of them replay to today's text, and that is a theorem f
 | `five_years_repealed_2011` | Section 7 of the 1911 Act, which cut the longest a Parliament may last from seven years to five, is gone from 15 September 2011 (Fixed-term Parliaments Act 2011). |
 | `thirteenth_protocol` | From 22 June 2004, the Human Rights Act gives effect to the Thirteenth Protocol, which abolishes the death penalty in all circumstances, in place of the Sixth. |
 
+**What lasted.** 96% of the words of the Parliament Act 1911 as passed are still in it, 58% of
+the 1949 Act's, and 84% of the Human Rights Act's. 23 later Acts and orders changed the three.
+Every word written by two of them is gone: the Human Rights Act 1998 (Amendment No. 2) Order 2001,
+whose 1,140-word derogation was removed on 8 April 2005, and the Transfer of Functions
+(Miscellaneous) Order 2001, reversed in 2003.
+
+**Who holds the power.** The Human Rights Act's powers over new protocols, derogations and
+reservations (sections 1 and 14 to 16) moved from the Secretary of State to the Lord Chancellor
+on 26 November 2001, and back on 19 August 2003. The same 2003 order took the Lord Chancellor out
+of the rule-making powers in sections 2, 7 and 20; an order of 2005 put the Lord Chancellor back,
+from 12 January 2006.
+
+**Time limits.** The three Acts set 22 periods in their own words. Four have gone: the Lords'
+delay of "three successive sessions" and "two years" (two and one from 1949), and the seven and
+five years of section 7 of the 1911 Act (repealed 2011). The one year to bring a human rights
+claim and the 60 and 120 days for remedial orders are unchanged since 1998; a 2021 Act added
+6 years and 12 months for claims about overseas military operations.
+
+Each of these dates is a theorem in [`Findings.lean`](Leancharta/Findings.lean), and the site draws
+all three: [`tools/analyse.py`](tools/analyse.py) computes them into
+[`data/analysis.json`](data/analysis.json).
+
 **Most of the Human Rights Act's changes were routine.** Of its 50 changes by statutory
 instrument, 26 move a function between the Lord Chancellor and a Secretary of State, 10 concern
 the UK's derogations from the Convention, 6 bring in the Thirteenth Protocol, 4 are remedial
@@ -84,7 +106,9 @@ python3 -m http.server -d site     # then open http://localhost:8000
    [`Leancharta/Acts`](Leancharta/Acts), each ending in three theorems proved by `decide +kernel`:
    `replays`, `traced` (every byte of today's text is traced to the enacted text or an amendment)
    and `typesetting_only` (amendments marked editorial change no letter or digit).
-5. **Audit** ([`tools/audit.sh`](tools/audit.sh)). No `sorry`, no `native_decide`, nothing but
+5. **Analyse** ([`tools/analyse.py`](tools/analyse.py)). What lasted, which office each
+   provision names over time, and every time limit, from the histories alone.
+6. **Audit** ([`tools/audit.sh`](tools/audit.sh)). No `sorry`, no `native_decide`, nothing but
    Lean's standard axioms.
 
 **Texts are stored as numbers.** A provision is stored as its bytes read as one number in base 256, so
@@ -115,7 +139,7 @@ example : HRA1998.s1.reads 20040622 words!"Article 1 of the Thirteenth Protocol"
 To rebuild everything from the sources:
 
 ```sh
-python3 tools/fetch.py && python3 tools/history.py && python3 tools/effects.py
+python3 tools/fetch.py && python3 tools/history.py && python3 tools/effects.py && python3 tools/analyse.py
 python3 tools/gen_lean.py && lake build && bash tools/audit.sh && python3 site/build.py
 ```
 

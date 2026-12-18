@@ -135,7 +135,7 @@ def main():
         (OUT / f"{act['lean']}.lean").write_text(gen(path))
         imports.append(f"import Leancharta.Acts.{act['lean']}")
         print(f"wrote Leancharta/Acts/{act['lean']}.lean")
-    imports.append("import Leancharta.Examples")
+    imports += ["import Leancharta.Examples", "import Leancharta.Findings"]
     (ROOT / "Leancharta.lean").write_text("\n".join(imports) + "\n")
 
 
