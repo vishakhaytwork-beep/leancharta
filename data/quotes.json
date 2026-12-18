@@ -1,0 +1,899 @@
+{
+ "too_short": 41,
+ "passages": [
+  {
+   "act": "ukpga/Geo5/1-2/13",
+   "lean": "PA1911",
+   "provision": "section-1",
+   "edit": 0,
+   "day": "1968-03-13",
+   "source": "ukpga/1968/13",
+   "source_title": "National Loans Act 1968",
+   "via": "s. 1(5)",
+   "passage": "the National Loans Fund ",
+   "version": "enacted",
+   "status": "in the cited provision",
+   "found_in": "section-1",
+   "parts": [
+    "the National Loans Fund "
+   ],
+   "shifted": false,
+   "excerpt": "(1) The Treasury shall have an account at the Bank of England, to be called the National Loans Fund."
+  },
+  {
+   "act": "ukpga/Geo5/1-2/13",
+   "lean": "PA1911",
+   "provision": "section-2",
+   "edit": 2,
+   "day": "1949-12-16",
+   "source": "ukpga/1949/103",
+   "source_title": "Parliament Act 1949",
+   "via": "s. 1",
+   "passage": "one year has",
+   "version": "enacted",
+   "status": "in the cited provision",
+   "found_in": "section-1",
+   "parts": [
+    "one year has"
+   ],
+   "shifted": false,
+   "excerpt": "(b) there had been substituted in subsection (1) of the said section two, for the words \" two years have elapsed \" the words \" one year has elapsed \":"
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-1",
+   "edit": 0,
+   "day": "2001-11-26",
+   "source": "uksi/2001/3500",
+   "source_title": "The Transfer of Functions (Miscellaneous) Order 2001",
+   "via": "Sch. 2 Pt. I para. 7(a)",
+   "passage": "Lord Chancellor",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "schedule-2-paragraph-7",
+   "parts": [
+    "Lord Chancellor"
+   ],
+   "shifted": false,
+   "excerpt": "In the following provisions of the Human Rights Act 1998 for the words “Secretary of State” there shall be substituted the words “Lord Chancellor”—"
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-1",
+   "edit": 1,
+   "day": "2003-08-19",
+   "source": "uksi/2003/1887",
+   "source_title": "The Secretary of State for Constitutional Affairs Order 2003",
+   "via": "Sch. 2 para. 10(1)",
+   "passage": "Secretary of State",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "schedule-2-paragraph-10",
+   "parts": [
+    "Secretary of State"
+   ],
+   "shifted": false,
+   "excerpt": "(1) In sections 1 and 14 to 16 of the Human Rights Act 1998, for “Lord Chancellor” in each place substitute “Secretary of State”."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-2",
+   "edit": 1,
+   "day": "2006-01-12",
+   "source": "uksi/2005/3429",
+   "source_title": "The Transfer of Functions (Lord Chancellor and Secretary of State) Order 2005",
+   "via": "Sch. para. 3",
+   "passage": "Lord Chancellor or the ",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "schedule-paragraph-3",
+   "parts": [
+    "the Lord Chancellor or "
+   ],
+   "shifted": true,
+   "excerpt": "In sections 2(3)(a), 7(9)(a), and 20(2) and (4) of the Human Rights Act 1998 (rules), before “the Secretary of State” insert “the Lord Chancellor or”."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-4",
+   "edit": 1,
+   "day": "2007-10-01",
+   "source": "ukpga/2005/9",
+   "source_title": "Mental Capacity Act 2005",
+   "via": "Sch. 6 para. 43",
+   "passage": ".\n(f) the Court of Protection, in any matter being dealt with by the President of the Family Division, the Vice-Chancellor or a puisne judge of the High Court",
+   "version": "enacted",
+   "status": "in the cited provision",
+   "found_in": "schedule-6-paragraph-43",
+   "parts": [
+    ".\n(f) the Court of Protection, in any matter being dealt with by the President of the Family Division, the Vice-Chancellor or a puisne judge of the High Court"
+   ],
+   "shifted": false,
+   "excerpt": "(f) the Court of Protection, in any matter being dealt with by the President of the Family Division, the Vice-Chancellor or a puisne judge of the High Court."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-4",
+   "edit": 3,
+   "day": "2009-10-01",
+   "source": "ukpga/2005/4",
+   "source_title": "Constitutional Reform Act 2005",
+   "via": "Sch. 9 para. 66(2)",
+   "passage": "Supreme Court",
+   "version": "enacted",
+   "status": "in the cited provision",
+   "found_in": "schedule-9-paragraph-66",
+   "parts": [
+    "Supreme Court"
+   ],
+   "shifted": false,
+   "excerpt": "(a) the Supreme Court;"
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-4",
+   "edit": 5,
+   "day": "2013-10-01",
+   "source": "ukpga/2013/22",
+   "source_title": "Crime and Courts Act 2013",
+   "via": "Sch. 14 para. 5(5)",
+   "passage": " of the High Court",
+   "version": "enacted",
+   "status": "in the cited provision",
+   "found_in": "schedule-14-paragraph-5",
+   "parts": [
+    " of the High Court"
+   ],
+   "shifted": false,
+   "excerpt": "(r) a deputy judge of the High Court,"
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-4",
+   "edit": 8,
+   "day": "2026-10-01",
+   "source": "uksi/2026/723",
+   "source_title": "The Senior Courts (Transfer, Amendment and Consequential Provision) Order 2026",
+   "via": "Sch. 1 para. 19",
+   "passage": "Business and Property Division",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "schedule-1-paragraph-19",
+   "parts": [
+    "Business and Property Division"
+   ],
+   "shifted": false,
+   "excerpt": "In section 4 of the Human Rights Act 1998 (declaration of incompatibility), in subsection (5)(f), for “Chancellor of the High Court” substitute “President of the Business and Property Division”."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-5",
+   "edit": 1,
+   "day": "2009-10-01",
+   "source": "ukpga/2005/4",
+   "source_title": "Constitutional Reform Act 2005",
+   "via": "Sch. 9 para. 66(3)",
+   "passage": "Supreme Court",
+   "version": "enacted",
+   "status": "in the cited provision",
+   "found_in": "schedule-9-paragraph-66",
+   "parts": [
+    "Supreme Court"
+   ],
+   "shifted": false,
+   "excerpt": "(a) the Supreme Court;"
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-5",
+   "edit": 2,
+   "day": "2009-10-01",
+   "source": "ukpga/2005/4",
+   "source_title": "Constitutional Reform Act 2005",
+   "via": "Sch. 9 para. 66(3)",
+   "passage": "Supreme Court",
+   "version": "enacted",
+   "status": "in the cited provision",
+   "found_in": "schedule-9-paragraph-66",
+   "parts": [
+    "Supreme Court"
+   ],
+   "shifted": false,
+   "excerpt": "(a) the Supreme Court;"
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-7",
+   "edit": 1,
+   "day": "2006-01-12",
+   "source": "uksi/2005/3429",
+   "source_title": "The Transfer of Functions (Lord Chancellor and Secretary of State) Order 2005",
+   "via": "Sch. para. 3",
+   "passage": "Lord Chancellor or the ",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "schedule-paragraph-3",
+   "parts": [
+    "the Lord Chancellor or "
+   ],
+   "shifted": true,
+   "excerpt": "In sections 2(3)(a), 7(9)(a), and 20(2) and (4) of the Human Rights Act 1998 (rules), before “the Secretary of State” insert “the Lord Chancellor or”."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-7A",
+   "edit": 0,
+   "day": "2021-06-30",
+   "source": "ukpga/2021/23",
+   "source_title": "Overseas Operations (Service Personnel and Veterans) Act 2021",
+   "via": "ss. 11(2)",
+   "passage": "(1) A court or tribunal exercising its discretion under section 7(5)(b) in respect of overseas armed forces proceedings must do so—\n(a) in accordance with subsection (2), and\n(b) subject to the rule in subsection (4).\n(2) The court or tribunal must have particular regard to—\n(a) the effect of the delay in bringing proceedings on the cogency of evidence adduced or likely to be adduced by the parties, with particular reference to—\n(i) the likely impact of the operational context on the ability of individuals who are (or, at the time of the events to which the proceedings relate, were) members of Her Majesty's forces to remember relevant events or actions fully or accurately, and\n(ii) the extent of dependence on the memories of such individuals, taking into account the effect of the operational context on the ability of such individuals to record, or to retain records of, relevant events or actions;\n(b) the likely impact of the proceedings on the mental health of any witness or potential witness who is (or, at the time of the events to which the proceedings relate, was) a member of Her Majesty's forces.\n(3) In subsection (2) references to “the operational context” are to the fact that the events to which the proceedings relate took place in the context of overseas operations, and include references to the exceptional demands and stresses to which members of Her Majesty's forces are subject.\n(4) The rule referred to in subsection (1)(b) is that overseas armed forces proceedings must be brought before the later of—\n(a) the end of the period of 6 years beginning with the date on which the act complained of took place;\n(b) the end of the period of 12 months beginning with the date of knowledge.\n(5) In subsection (4), the “date of knowledge” means the date on which the person bringing the proceedings first knew, or first ought to have known, both—\n(a) of the act complained of, and\n(b) that it was an act of the Ministry of Defence or the Secretary of State for Defence.\n(6) “Overseas armed forces proceedings” means proceedings—\n(a) against the Ministry of Defence or the Secretary of State for Defence, and\n(b) in connection with overseas operations.\n(7) “Overseas operations” means any operations outside the British Islands, including peacekeeping operations and operations for dealing with terrorism, civil unrest or serious public disorder, in the course of which members of Her Majesty's forces come under attack or face the threat of attack or violent resistance.\n(8) In this section the reference to the British Islands includes the territorial sea adjacent to the United Kingdom and the territorial sea adjacent to any of the Channel Islands or the Isle of Man.\n(9) In this section “Her Majesty's forces” has the same meaning as in the Armed Forces Act 2006 (see section 374 of that Act).",
+   "version": "enacted",
+   "status": "in the cited provision",
+   "found_in": "section-11",
+   "parts": [
+    "(1) A court or tribunal exercising its discretion under section 7(5)(b) in respect of overseas armed forces proceedings must do so—\n(a) in accordance with subsection (2), and\n(b) subject to the rule in subsection (4).\n(2) The court or tribunal must have particular regard to—\n(a) the effect of the delay in bringing proceedings on the cogency of evidence adduced or likely to be adduced by the parties, with particular reference to—\n(i) the likely impact of the operational context on the ability of individuals who are (or, at the time of the events to which the proceedings relate, were) members of Her Majesty's forces to remember relevant events or actions fully or accurately, and\n(ii) the extent of dependence on the memories of such individuals, taking into account the effect of the operational context on the ability of such individuals to record, or to retain records of, relevant events or actions;\n(b) the likely impact of the proceedings on the mental health of any witness or potential witness who is (or, at the time of the events to which the proceedings relate, was) a member of Her Majesty's forces.\n(3) In subsection (2) references to “the operational context” are to the fact that the events to which the proceedings relate took place in the context of overseas operations, and include references to the exceptional demands and stresses to which members of Her Majesty's forces are subject.\n(4) The rule referred to in subsection (1)(b) is that overseas armed forces proceedings must be brought before the later of—\n(a) the end of the period of 6 years beginning with the date on which the act complained of took place;\n(b) the end of the period of 12 months beginning with the date of knowledge.\n(5) In subsection (4), the “date of knowledge” means the date on which the person bringing the proceedings first knew, or first ought to have known, both—\n(a) of the act complained of, and\n(b) that it was an act of the Ministry of Defence or the Secretary of State for Defence.\n(6) “Overseas armed forces proceedings” means proceedings—\n(a) against the Ministry of Defence or the Secretary of State for Defence, and\n(b) in connection with overseas operations.\n(7) “Overseas operations” means any operations outside the British Islands, including peacekeeping operations and operations for dealing with terrorism, civil unrest or serious public disorder, in the course of which members of Her Majesty's forces come under attack or face the threat of attack or violent resistance.\n(8) In this section the reference to the British Islands includes the territorial sea adjacent to the United Kingdom and the territorial sea adjacent to any of the Channel Islands or the Isle of Man.\n(9) In this section “Her Majesty's forces” has the same meaning as in the Armed Forces Act 2006 (see section 374 of that Act)."
+   ],
+   "shifted": false,
+   "excerpt": "(1) A court or tribunal exercising its discretion under section 7(5)(b) in respect of overseas armed forces proceedings must do so—\n(a) in accordance with subsection (2), and\n(b) subject to the rule in subsection (4).\n(2) The court or tribunal must have particular regard to—\n(a) the effect of the delay in bringing proceedings on the cogency of evidence adduced or likely to be adduced by the parties, with particular reference to—\n(i) the likely impact of the operational context on the ability of individuals who are (or, at the time of the events to which the proceedings relate, were) members of Her Majesty’s forces to remember relevant events or actions fully or accurately, and\n(ii) the extent of dependence on the memories of such individuals, taking into account the effect of the operational context on the ability of such individuals to record, or to retain records of, relevant events or actions;\n(b) the likely impact of the proceedings on the mental health of any witness or potential witness who is (or, at the time of the events to which the proceedings relate, was) a member of Her Majesty’s forces.\n(3) In subsection (2) references to “the operational context” are to the fact that the events to which the proceedings relate took place in the context of overseas operations, and include references to the exceptional demands and stresses to which members of Her Majesty’s forces are subject.\n(4) The rule referred to in subsection (1)(b) is that overseas armed forces proceedings must be brought before the later of—\n(a) the end of the period of 6 years beginning with the date on which the act complained of took place;\n(b) the end of the period of 12 months beginning with the date of knowledge.\n(5) In subsection (4), the “date of knowledge” means the date on which the person bringing the proceedings first knew, or first ought to have known, both—\n(a) of the act complained of, and\n(b) that it was an act of the Ministry of Defence or the Secretary of State for Defence.\n(6) “Overseas armed forces proceedings” means proceedings—\n(a) against the Ministry of Defence or the Secretary of State for Defence, and\n(b) in connection with overseas operations.\n(7) “Overseas operations” means any operations outside the British Islands, including peacekeeping operations and operations for dealing with terrorism, civil unrest or serious public disorder, in the course of which members of Her Majesty’s forces come under attack or face the threat of attack or violent resistance.\n(8) In this section the reference to the British Islands includes the territorial sea adjacent to the United Kingdom and the territorial sea adjacent to any of the Channel Islands or the Isle of Man.\n(9) In this section “Her Majesty’s forces” has the same meaning as in the Armed Forces Act 2006 (see section 374 of that Act)."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-9",
+   "edit": 0,
+   "day": "2005-04-01",
+   "source": "ukpga/2002/26",
+   "source_title": "Justice (Northern Ireland) Act 2002",
+   "via": "Sch. 4 para. 39",
+   "passage": "(or, in Northern Ireland, a lay magistrate) ",
+   "version": "enacted",
+   "status": "in the cited provision",
+   "found_in": "schedule-4-paragraph-39",
+   "parts": [
+    "(or, in Northern Ireland, a lay magistrate) "
+   ],
+   "shifted": false,
+   "excerpt": "In section 9(5) of the Human Rights Act 1998 (c. 42) (judicial acts), in the definition of “judge”, after “a justice of the peace” insert “(or, in Northern Ireland, a lay magistrate)”."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-9",
+   "edit": 2,
+   "day": "2020-10-21",
+   "source": "uksi/2020/1160",
+   "source_title": "The Human Rights Act 1998 (Remedial) Order 2020",
+   "via": "2(1)",
+   "passage": ", or\n(b) to compensate a person for a judicial act that is incompatible with Article 6 of the Convention in circumstances where the person is detained and, but for the incompatibility, the person would not have been detained or would not have been detained for so long",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "article-2",
+   "parts": [
+    ", or\n(b) to compensate a person for a judicial act that is incompatible with Article 6 of the Convention in circumstances where the person is detained and, but for the incompatibility, the person would not have been detained or would not have been detained for so long"
+   ],
+   "shifted": false,
+   "excerpt": "(a) to compensate a person to the extent required by Article 5(5) of the Convention, or\n(b) to compensate a person for a judicial act that is incompatible with Article 6 of the Convention in circumstances where the person is detained and, but for the incompatibility, the person would not have been detained or would not have been detained for so long."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-9",
+   "edit": 4,
+   "day": "2026-11-16",
+   "source": "uksi/2026/1205",
+   "source_title": "The Human Rights Act 1998 (Remedial) Order 2026",
+   "via": "2(1)(b)",
+   "passage": " , or\n(c) to compensate a person for a judicial act that is incompatible with Article 8 of the Convention on the ground that the act was done in such a procedurally defective way as to amount to a breach of the requirements of procedural fairness under that Article",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "article-2",
+   "parts": [
+    " , or\n(c) to compensate a person for a judicial act that is incompatible with Article 8 of the Convention on the ground that the act was done in such a procedurally defective way as to amount to a breach of the requirements of procedural fairness under that Article"
+   ],
+   "shifted": false,
+   "excerpt": ", or\n(c) to compensate a person for a judicial act that is incompatible with Article 8 of the Convention on the ground that the act was done in such a procedurally defective way as to amount to a breach of the requirements of procedural fairness under that Article."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-14",
+   "edit": 3,
+   "day": "2001-11-26",
+   "source": "uksi/2001/3500",
+   "source_title": "The Transfer of Functions (Miscellaneous) Order 2001",
+   "via": "Sch. 2 Pt. I para. 7(b)",
+   "passage": "Lord Chancellor",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "schedule-2-paragraph-7",
+   "parts": [
+    "Lord Chancellor"
+   ],
+   "shifted": false,
+   "excerpt": "In the following provisions of the Human Rights Act 1998 for the words “Secretary of State” there shall be substituted the words “Lord Chancellor”—"
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-14",
+   "edit": 4,
+   "day": "2001-11-26",
+   "source": "uksi/2001/3500",
+   "source_title": "The Transfer of Functions (Miscellaneous) Order 2001",
+   "via": "Sch. 2 Pt. I para. 7(b)",
+   "passage": "Lord Chancellor",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "schedule-2-paragraph-7",
+   "parts": [
+    "Lord Chancellor"
+   ],
+   "shifted": false,
+   "excerpt": "In the following provisions of the Human Rights Act 1998 for the words “Secretary of State” there shall be substituted the words “Lord Chancellor”—"
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-14",
+   "edit": 5,
+   "day": "2001-11-26",
+   "source": "uksi/2001/3500",
+   "source_title": "The Transfer of Functions (Miscellaneous) Order 2001",
+   "via": "Sch. 2 Pt. I para. 7(b)",
+   "passage": "Lord Chancellor",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "schedule-2-paragraph-7",
+   "parts": [
+    "Lord Chancellor"
+   ],
+   "shifted": false,
+   "excerpt": "In the following provisions of the Human Rights Act 1998 for the words “Secretary of State” there shall be substituted the words “Lord Chancellor”—"
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-14",
+   "edit": 6,
+   "day": "2003-08-19",
+   "source": "uksi/2003/1887",
+   "source_title": "The Secretary of State for Constitutional Affairs Order 2003",
+   "via": "Sch. 2 para. 10(1)",
+   "passage": "Secretary of State",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "schedule-2-paragraph-10",
+   "parts": [
+    "Secretary of State"
+   ],
+   "shifted": false,
+   "excerpt": "(1) In sections 1 and 14 to 16 of the Human Rights Act 1998, for “Lord Chancellor” in each place substitute “Secretary of State”."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-14",
+   "edit": 7,
+   "day": "2003-08-19",
+   "source": "uksi/2003/1887",
+   "source_title": "The Secretary of State for Constitutional Affairs Order 2003",
+   "via": "Sch. 2 para. 10(1)",
+   "passage": "Secretary of State",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "schedule-2-paragraph-10",
+   "parts": [
+    "Secretary of State"
+   ],
+   "shifted": false,
+   "excerpt": "(1) In sections 1 and 14 to 16 of the Human Rights Act 1998, for “Lord Chancellor” in each place substitute “Secretary of State”."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-14",
+   "edit": 8,
+   "day": "2003-08-19",
+   "source": "uksi/2003/1887",
+   "source_title": "The Secretary of State for Constitutional Affairs Order 2003",
+   "via": "Sch. 2 para. 10(1)",
+   "passage": "Secretary of State",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "schedule-2-paragraph-10",
+   "parts": [
+    "Secretary of State"
+   ],
+   "shifted": false,
+   "excerpt": "(1) In sections 1 and 14 to 16 of the Human Rights Act 1998, for “Lord Chancellor” in each place substitute “Secretary of State”."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-15",
+   "edit": 0,
+   "day": "2001-11-26",
+   "source": "uksi/2001/3500",
+   "source_title": "The Transfer of Functions (Miscellaneous) Order 2001",
+   "via": "Sch. 2 Pt. I para. 7(c)",
+   "passage": "Lord Chancellor",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "schedule-2-paragraph-7",
+   "parts": [
+    "Lord Chancellor"
+   ],
+   "shifted": false,
+   "excerpt": "In the following provisions of the Human Rights Act 1998 for the words “Secretary of State” there shall be substituted the words “Lord Chancellor”—"
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-15",
+   "edit": 1,
+   "day": "2001-11-26",
+   "source": "uksi/2001/3500",
+   "source_title": "The Transfer of Functions (Miscellaneous) Order 2001",
+   "via": "Sch. 2 Pt. I para. 7(c)",
+   "passage": "Lord Chancellor",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "schedule-2-paragraph-7",
+   "parts": [
+    "Lord Chancellor"
+   ],
+   "shifted": false,
+   "excerpt": "In the following provisions of the Human Rights Act 1998 for the words “Secretary of State” there shall be substituted the words “Lord Chancellor”—"
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-15",
+   "edit": 2,
+   "day": "2001-11-26",
+   "source": "uksi/2001/3500",
+   "source_title": "The Transfer of Functions (Miscellaneous) Order 2001",
+   "via": "Sch. 2 Pt. I para. 7(c)",
+   "passage": "Lord Chancellor",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "schedule-2-paragraph-7",
+   "parts": [
+    "Lord Chancellor"
+   ],
+   "shifted": false,
+   "excerpt": "In the following provisions of the Human Rights Act 1998 for the words “Secretary of State” there shall be substituted the words “Lord Chancellor”—"
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-15",
+   "edit": 3,
+   "day": "2003-08-19",
+   "source": "uksi/2003/1887",
+   "source_title": "The Secretary of State for Constitutional Affairs Order 2003",
+   "via": "Sch. 2 para. 10(1)",
+   "passage": "Secretary of State ",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "schedule-2-paragraph-10",
+   "parts": [
+    "Secretary of State "
+   ],
+   "shifted": false,
+   "excerpt": "(1) In sections 1 and 14 to 16 of the Human Rights Act 1998, for “Lord Chancellor” in each place substitute “Secretary of State”."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-15",
+   "edit": 4,
+   "day": "2003-08-19",
+   "source": "uksi/2003/1887",
+   "source_title": "The Secretary of State for Constitutional Affairs Order 2003",
+   "via": "Sch. 2 para. 10(1)",
+   "passage": "Secretary of State",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "schedule-2-paragraph-10",
+   "parts": [
+    "Secretary of State"
+   ],
+   "shifted": false,
+   "excerpt": "(1) In sections 1 and 14 to 16 of the Human Rights Act 1998, for “Lord Chancellor” in each place substitute “Secretary of State”."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-15",
+   "edit": 5,
+   "day": "2003-08-19",
+   "source": "uksi/2003/1887",
+   "source_title": "The Secretary of State for Constitutional Affairs Order 2003",
+   "via": "Sch. 2 para. 10(1)",
+   "passage": "Secretary of State",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "schedule-2-paragraph-10",
+   "parts": [
+    "Secretary of State"
+   ],
+   "shifted": false,
+   "excerpt": "(1) In sections 1 and 14 to 16 of the Human Rights Act 1998, for “Lord Chancellor” in each place substitute “Secretary of State”."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-16",
+   "edit": 4,
+   "day": "2001-11-26",
+   "source": "uksi/2001/3500",
+   "source_title": "The Transfer of Functions (Miscellaneous) Order 2001",
+   "via": "Sch. 2 Pt. I para. 7(d)",
+   "passage": "Lord Chancellor",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "schedule-2-paragraph-7",
+   "parts": [
+    "Lord Chancellor"
+   ],
+   "shifted": false,
+   "excerpt": "In the following provisions of the Human Rights Act 1998 for the words “Secretary of State” there shall be substituted the words “Lord Chancellor”—"
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-16",
+   "edit": 5,
+   "day": "2001-11-26",
+   "source": "uksi/2001/3500",
+   "source_title": "The Transfer of Functions (Miscellaneous) Order 2001",
+   "via": "Sch. 2 Pt. I para. 7(d)",
+   "passage": "Lord Chancellor",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "schedule-2-paragraph-7",
+   "parts": [
+    "Lord Chancellor"
+   ],
+   "shifted": false,
+   "excerpt": "In the following provisions of the Human Rights Act 1998 for the words “Secretary of State” there shall be substituted the words “Lord Chancellor”—"
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-16",
+   "edit": 6,
+   "day": "2003-08-19",
+   "source": "uksi/2003/1887",
+   "source_title": "The Secretary of State for Constitutional Affairs Order 2003",
+   "via": "Sch. 2 para. 10(1)",
+   "passage": "Secretary of State",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "schedule-2-paragraph-10",
+   "parts": [
+    "Secretary of State"
+   ],
+   "shifted": false,
+   "excerpt": "(1) In sections 1 and 14 to 16 of the Human Rights Act 1998, for “Lord Chancellor” in each place substitute “Secretary of State”."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-16",
+   "edit": 7,
+   "day": "2003-08-19",
+   "source": "uksi/2003/1887",
+   "source_title": "The Secretary of State for Constitutional Affairs Order 2003",
+   "via": "Sch. 2 para. 10(1)",
+   "passage": "Secretary of State",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "schedule-2-paragraph-10",
+   "parts": [
+    "Secretary of State"
+   ],
+   "shifted": false,
+   "excerpt": "(1) In sections 1 and 14 to 16 of the Human Rights Act 1998, for “Lord Chancellor” in each place substitute “Secretary of State”."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-18",
+   "edit": 0,
+   "day": "2006-04-03",
+   "source": "ukpga/2005/4",
+   "source_title": "Constitutional Reform Act 2005",
+   "via": "Sch. 4 para. 278",
+   "passage": "\n(7A) The following paragraphs apply to the making of an order under subsection (7) in relation to any holder of a judicial office listed in subsection (1)(a)—\n(a) before deciding what transitional provision it is appropriate to make, the person making the order must consult the Lord Chief Justice of England and Wales;\n(b) before making the order, that person must consult the Lord Chief Justice of England and Wales.\n(7B) The following paragraphs apply to the making of an order under subsection (7) in relation to any holder of a judicial office listed in subsection (1)(c)—\n(a) before deciding what transitional provision it is appropriate to make, the person making the order must consult the Lord Chief Justice of Northern Ireland;\n(b) before making the order, that person must consult the Lord Chief Justice of Northern Ireland.\n(7C) The Lord Chief Justice of England and Wales may nominate a judicial office holder (within the meaning of section 109(4) of the Constitutional Reform Act 2005) to exercise his functions under this section.\n(7D) The Lord Chief Justice of Northern Ireland may nominate any of the following to exercise his functions under this section—\n(a) the holder of one of the offices listed in Schedule 1 to the Justice (Northern Ireland) Act 2002;\n(b) a Lord Justice of Appeal (as defined in section 88 of that Act).",
+   "version": "enacted",
+   "status": "in the cited provision",
+   "found_in": "schedule-4-paragraph-278",
+   "parts": [
+    "\n(7A) The following paragraphs apply to the making of an order under subsection (7) in relation to any holder of a judicial office listed in subsection (1)(a)—\n(a) before deciding what transitional provision it is appropriate to make, the person making the order must consult the Lord Chief Justice of England and Wales;\n(b) before making the order, that person must consult the Lord Chief Justice of England and Wales.\n(7B) The following paragraphs apply to the making of an order under subsection (7) in relation to any holder of a judicial office listed in subsection (1)(c)—\n(a) before deciding what transitional provision it is appropriate to make, the person making the order must consult the Lord Chief Justice of Northern Ireland;\n(b) before making the order, that person must consult the Lord Chief Justice of Northern Ireland.\n(7C) The Lord Chief Justice of England and Wales may nominate a judicial office holder (within the meaning of section 109(4) of the Constitutional Reform Act 2005) to exercise his functions under this section.\n(7D) The Lord Chief Justice of Northern Ireland may nominate any of the following to exercise his functions under this section—\n(a) the holder of one of the offices listed in Schedule 1 to the Justice (Northern Ireland) Act 2002;\n(b) a Lord Justice of Appeal (as defined in section 88 of that Act)."
+   ],
+   "shifted": false,
+   "excerpt": "(7A) The following paragraphs apply to the making of an order under subsection (7) in relation to any holder of a judicial office listed in subsection (1)(a)—\n(a) before deciding what transitional provision it is appropriate to make, the person making the order must consult the Lord Chief Justice of England and Wales;\n(b) before making the order, that person must consult the Lord Chief Justice of England and Wales.\n(7B) The following paragraphs apply to the making of an order under subsection (7) in relation to any holder of a judicial office listed in subsection (1)(c)—\n(a) before deciding what transitional provision it is appropriate to make, the person making the order must consult the Lord Chief Justice of Northern Ireland;\n(b) before making the order, that person must consult the Lord Chief Justice of Northern Ireland.\n(7C) The Lord Chief Justice of England and Wales may nominate a judicial office holder (within the meaning of section 109(4) of the Constitutional Reform Act 2005) to exercise his functions under this section.\n(7D) The Lord Chief Justice of Northern Ireland may nominate any of the following to exercise his functions under this section—\n(a) the holder of one of the offices listed in Schedule 1 to the Justice (Northern Ireland) Act 2002;\n(b) a Lord Justice of Appeal (as defined in section 88 of that Act)."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-18",
+   "edit": 1,
+   "day": "2009-10-01",
+   "source": "ukpga/2005/4",
+   "source_title": "Constitutional Reform Act 2005",
+   "via": "Sch. 11 para. 4",
+   "passage": "Senior Courts",
+   "version": "enacted",
+   "status": "in the cited provision",
+   "found_in": "schedule-11-paragraph-4",
+   "parts": [
+    "Senior Courts"
+   ],
+   "shifted": false,
+   "excerpt": "(1) In each of the enactments listed in sub-paragraph (3) for “Supreme Court” or “Supreme Court of Judicature” in each place substitute “Senior Courts”."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-18",
+   "edit": 3,
+   "day": "2009-10-01",
+   "source": "ukpga/2005/4",
+   "source_title": "Constitutional Reform Act 2005",
+   "via": "Sch. 11 para. 4",
+   "passage": "Senior Courts",
+   "version": "enacted",
+   "status": "in the cited provision",
+   "found_in": "schedule-11-paragraph-4",
+   "parts": [
+    "Senior Courts"
+   ],
+   "shifted": false,
+   "excerpt": "(1) In each of the enactments listed in sub-paragraph (3) for “Supreme Court” or “Supreme Court of Judicature” in each place substitute “Senior Courts”."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-18",
+   "edit": 4,
+   "day": "2009-10-01",
+   "source": "ukpga/2005/4",
+   "source_title": "Constitutional Reform Act 2005",
+   "via": "Sch. 11 para. 6",
+   "passage": "Court of Judicature",
+   "version": "enacted",
+   "status": "in the cited provision",
+   "found_in": "schedule-11-paragraph-6",
+   "parts": [
+    "Court of Judicature"
+   ],
+   "shifted": false,
+   "excerpt": "(1) In each of the enactments listed in sub-paragraph (3) for “Supreme Court” or “Supreme Court of Judicature” in each place substitute “Court of Judicature”."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-20",
+   "edit": 2,
+   "day": "2006-01-12",
+   "source": "uksi/2005/3429",
+   "source_title": "The Transfer of Functions (Lord Chancellor and Secretary of State) Order 2005",
+   "via": "Sch. para. 3",
+   "passage": " the Lord Chancellor or",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "schedule-paragraph-3",
+   "parts": [
+    " the Lord Chancellor or"
+   ],
+   "shifted": false,
+   "excerpt": "In sections 2(3)(a), 7(9)(a), and 20(2) and (4) of the Human Rights Act 1998 (rules), before “the Secretary of State” insert “the Lord Chancellor or”."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-20",
+   "edit": 3,
+   "day": "2006-01-12",
+   "source": "uksi/2005/3429",
+   "source_title": "The Transfer of Functions (Lord Chancellor and Secretary of State) Order 2005",
+   "via": "Sch. para. 3",
+   "passage": " the Lord Chancellor or",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "schedule-paragraph-3",
+   "parts": [
+    " the Lord Chancellor or"
+   ],
+   "shifted": false,
+   "excerpt": "In sections 2(3)(a), 7(9)(a), and 20(2) and (4) of the Human Rights Act 1998 (rules), before “the Secretary of State” insert “the Lord Chancellor or”."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-21",
+   "edit": 1,
+   "day": "2004-06-22",
+   "source": "uksi/2004/1574",
+   "source_title": "The Human Rights Act 1998 (Amendment) Order 2004",
+   "via": "art. 2(2)",
+   "passage": ";\n“the Thirteenth Protocol” means the protocol to the Convention (concerning the abolition of the death penalty in all circumstances) agreed at Vilnius on 3rd May 2002",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "article-2",
+   "parts": [
+    ";\n“the Thirteenth Protocol” means the protocol to the Convention (concerning the abolition of the death penalty in all circumstances) agreed at Vilnius on 3rd May 2002"
+   ],
+   "shifted": false,
+   "excerpt": "“the Thirteenth Protocol” means the protocol to the Convention (concerning the abolition of the death penalty in all circumstances) agreed at Vilnius on 3rd May 2002;"
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-21",
+   "edit": 2,
+   "day": "2006-07-25",
+   "source": "ukpga/2006/32",
+   "source_title": "Government of Wales Act 2006",
+   "via": "Sch. 10 para.56(2)",
+   "passage": "Welsh Ministers, the First Minister",
+   "version": "enacted",
+   "status": "in the cited provision",
+   "found_in": "schedule-10-paragraph-56",
+   "parts": [
+    "Welsh Ministers, the First Minister"
+   ],
+   "shifted": false,
+   "excerpt": "(2) In the definition of “primary legislation”, for “National Assembly for Wales” substitute “Welsh Ministers, the First Minister for Wales, the Counsel General to the Welsh Assembly Government,”."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-21",
+   "edit": 3,
+   "day": "2006-07-25",
+   "source": "ukpga/2006/32",
+   "source_title": "Government of Wales Act 2006",
+   "via": "Sch. 10 para.56(2)",
+   "passage": ", the Counsel General to the Welsh Assembly Government",
+   "version": "enacted",
+   "status": "in the cited provision",
+   "found_in": "schedule-10-paragraph-56",
+   "parts": [
+    ", the Counsel General to the Welsh Assembly Government"
+   ],
+   "shifted": false,
+   "excerpt": "(2) In the definition of “primary legislation”, for “National Assembly for Wales” substitute “Welsh Ministers, the First Minister for Wales, the Counsel General to the Welsh Assembly Government,”."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-21",
+   "edit": 4,
+   "day": "2006-07-25",
+   "source": "ukpga/2006/32",
+   "source_title": "Government of Wales Act 2006",
+   "via": "Sch. 10 para.56(3)",
+   "passage": "Measure of the National Assembly for Wales;\nAct of the National Assembly for Wales;\n",
+   "version": "enacted",
+   "status": "in the cited provision, in parts",
+   "found_in": "schedule-10-paragraph-56",
+   "parts": [
+    "Measure of the National Assembly for Wales;",
+    "Act of the National Assembly for Wales;"
+   ],
+   "shifted": false,
+   "excerpt": "(ba) Measure of the National Assembly for Wales;\n(bb) Act of the National Assembly for Wales;"
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-21",
+   "edit": 5,
+   "day": "2006-07-25",
+   "source": "ukpga/2006/32",
+   "source_title": "Government of Wales Act 2006",
+   "via": "Sch. 10 para.56(4)",
+   "passage": " , Welsh Ministers, the First Minister for Wales, the Counsel General to the Welsh Assembly Government",
+   "version": "enacted",
+   "status": "in the cited provision",
+   "found_in": "schedule-10-paragraph-56",
+   "parts": [
+    " , Welsh Ministers, the First Minister for Wales, the Counsel General to the Welsh Assembly Government"
+   ],
+   "shifted": false,
+   "excerpt": "(2) In the definition of “primary legislation”, for “National Assembly for Wales” substitute “Welsh Ministers, the First Minister for Wales, the Counsel General to the Welsh Assembly Government,”."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "section-22",
+   "edit": 1,
+   "day": "2021-06-30",
+   "source": "ukpga/2021/23",
+   "source_title": "Overseas Operations (Service Personnel and Veterans) Act 2021",
+   "via": "ss. 11(3)",
+   "passage": "4A) Section 7A (limitation: overseas armed forces proceedings) applies to proceedings brought under section 7(1)(a) on or after the date on which section 7A comes into force, whenever the act in question took place.\n(",
+   "version": "enacted",
+   "status": "in the cited provision",
+   "found_in": "section-11",
+   "parts": [
+    "(4A) Section 7A (limitation: overseas armed forces proceedings) applies to proceedings brought under section 7(1)(a) on or after the date on which section 7A comes into force, whenever the act in question took place.\n"
+   ],
+   "shifted": true,
+   "excerpt": "(4A) Section 7A (limitation: overseas armed forces proceedings) applies to proceedings brought under section 7(1)(a) on or after the date on which section 7A comes into force, whenever the act in question took place."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "schedule-2-paragraph-7",
+   "edit": 0,
+   "day": "2000-07-27",
+   "source": "uksi/2000/2040",
+   "source_title": "The Scotland Act 1998 (Consequential Modifications) Order 2000",
+   "via": "Sch. Pt. I para. 21",
+   "passage": "(1) This paragraph applies in relation to–\n(a) any remedial order made, and any draft of such an order proposed to be made,–\n(i) by the Scottish Ministers; or\n(ii) within devolved competence (within the meaning of the Scotland Act 1998) by Her Majesty in Council; and\n(b) any document or statement to be laid in connection with such an order (or proposed order).\n(2) This Schedule has effect in relation to any such order (or proposed order), document or statement subject to the following modifications.\n(3) Any reference to Parliament, each House of Parliament or both Houses of Parliament shall be construed as a reference to the Scottish Parliament.\n(4) Paragraph 6 does not apply and instead, in calculating any period for the purposes of this Schedule, no account is to be taken of any time during which the Scottish Parliament is dissolved or is in recess for more than four days.",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "schedule-paragraph-21",
+   "parts": [
+    "(1) This paragraph applies in relation to–\n(a) any remedial order made, and any draft of such an order proposed to be made,–\n(i) by the Scottish Ministers; or\n(ii) within devolved competence (within the meaning of the Scotland Act 1998) by Her Majesty in Council; and\n(b) any document or statement to be laid in connection with such an order (or proposed order).\n(2) This Schedule has effect in relation to any such order (or proposed order), document or statement subject to the following modifications.\n(3) Any reference to Parliament, each House of Parliament or both Houses of Parliament shall be construed as a reference to the Scottish Parliament.\n(4) Paragraph 6 does not apply and instead, in calculating any period for the purposes of this Schedule, no account is to be taken of any time during which the Scottish Parliament is dissolved or is in recess for more than four days."
+   ],
+   "shifted": false,
+   "excerpt": "(1) This paragraph applies in relation to–\n(a) any remedial order made, and any draft of such an order proposed to be made,–\n(i) by the Scottish Ministers; or\n(ii) within devolved competence (within the meaning of the Scotland Act 1998) by Her Majesty in Council; and\n(b) any document or statement to be laid in connection with such an order (or proposed order).\n(2) This Schedule has effect in relation to any such order (or proposed order), document or statement subject to the following modifications.\n(3) Any reference to Parliament, each House of Parliament or both Houses of Parliament shall be construed as a reference to the Scottish Parliament.\n(4) Paragraph 6 does not apply and instead, in calculating any period for the purposes of this Schedule, no account is to be taken of any time during which the Scottish Parliament is dissolved or is in recess for more than four days."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "schedule-3-part-1-text",
+   "edit": 2,
+   "day": "2001-12-20",
+   "source": "uksi/2001/4032",
+   "source_title": "The Human Rights Act 1998 (Amendment No. 2)Order 2001",
+   "via": "Sch.",
+   "passage": "The United Kingdom Permanent Representative to the Council of Europe presents his compliments to the Secretary General of the Council, and has the honour to convey the following information in order to ensure compliance with the obligations of Her Majesty’s Government in the United Kingdom under Article 15(3) of the Convention for the Protection of Human Rights and Fundamental Freedoms signed at Rome on 4 November 1950.\nThe terrorist attacks in New York, Washington, D.C. and Pennsylvania on 11th September 2001 resulted in several thousand deaths, including many British victims and others from 70 different countries. In its resolutions 1368 (2001) and 1373 (2001), the United Nations Security Council recognised the attacks as a threat to international peace and security.\nThe threat from international terrorism is a continuing one. In its resolution 1373 (2001), the Security Council, acting under Chapter VII of the United Nations Charter, required all States to take measures to prevent the commission of terrorist attacks, including by denying safe haven to those who finance, plan, support or commit terrorist attacks.\nThere exists a terrorist threat to the United Kingdom from persons suspected of involvement in international terrorism. In particular, there are foreign nationals present in the United Kingdom who are suspected of being concerned in the commission, preparation or instigation of acts of international terrorism, of being members of organisations or groups which are so concerned or of having links with members of such organisations or groups, and who are a threat to the national security of the United Kingdom.\nAs a result, a public emergency, within the meaning of Article 15(1) of the Convention, exists in the United Kingdom.\nAs a result of the public emergency, provision is made in the Anti-terrorism, Crime and Security Act 2001, inter alia, for an extended power to arrest and detain a foreign national which will apply where it is intended to remove or deport the person from the United Kingdom but where removal or deportation is not for the time being possible, with the consequence that the detention would be unlawful under existing domestic law powers. The extended power to arrest and detain will apply where the Secretary of State issues a certificate indicating his belief that the person’s presence in the United Kingdom is a risk to national security and that he suspects the person of being an international terrorist. That certificate will be subject to an appeal to the Special Immigration Appeals Commission (“SIAC”), established under the Special Immigration Appeals Commission Act 1997, which will have power to cancel it if it considers that the certificate should not have been issued. There will be an appeal on a point of law from a ruling by SIAC. In addition, the certificate will be reviewed by SIAC at regular intervals. SIAC will also be able to grant bail, where appropriate, subject to conditions. It will be open to a detainee to end his detention at any time by agreeing to leave the United Kingdom.\nThe extended power of arrest and detention in the Anti-terrorism, Crime and Security Act 2001 is a measure which is strictly required by the exigencies of the situation. It is a temporary provision which comes into force for an initial period of 15 months and then expires unless renewed by Parliament. Thereafter, it is subject to annual renewal by Parliament. If, at any time, in the Government’s assessment, the public emergency no longer exists or the extended power is no longer strictly required by the exigencies of the situation, then the Secretary of State will, by Order, repeal the provision.\nThe Government has powers under the Immigration Act 1971 (“the 1971 Act”) to remove or deport persons on the ground that their presence in the United Kingdom is not conducive to the public good on national security grounds. Persons can also be arrested and detained under Schedules 2 and 3 to the 1971 Act pending their removal or deportation. The courts in the United Kingdom have ruled that this power of detention can only be exercised during the period necessary, in all the circumstances of the particular case, to effect removal and that, if it becomes clear that removal is not going to be possible within a reasonable time, detention will be unlawful (R v Governor of Durham Prison, ex parte Singh [1984] 1A11 ER 983).\nIt is well established that Article 5(1)(f) permits the detention of a person with a view to deportation only in circumstance where “action is being taken with a view to deportation” (Chahal v United Kingdom (1996) 23 EHRR 413 at paragraph 112). In that case the European Court of Human Rights indicated that detention will cease to be permissible under Article 5(1)(f) if deportation proceedings are not prosecuted with due diligence and that it was necessary in such cases to determine whether the duration of the deportation proceedings was excessive (paragraph 113).\nIn some cases, where the intention remains to remove or deport a person on national security grounds, continued detention may not be consistent with Article 5(1)(f) as interpreted by the Court in the Chahal case. This may be the case, for example, if the person has established that removal to their own country might result in treatment contrary to Article 3 of the Convention. In such circumstances, irrespective of the gravity of the threat to national security posed by the person concerned, it is well established that Article 3 prevents removal or deportation to a place where there is a real risk that the person will suffer treatment contrary to that article. If no alternative destination is immediately available then removal or deportation may not, for the time being, be possible even though the ultimate intention remains to remove or deport the person once satisfactory arrangements can be made. In addition, it may not be possible to prosecute the person for a criminal offence given the strict rules on the admissibility of evidence in the criminal justice system of the United Kingdom and the high standard of proof required.\nThe Government has considered whether the exercise of the extended power to detain contained in the Anti-terrorism, Crime and Security Act 2001 may be inconsistent with the obligations under Article 5(1) of the Convention. As indicated above, there may be cases where, notwithstanding a continuing intention to remove or deport a person who is being detained, it is not possible to say that “action is being taken with a view to deportation” within the meaning of Article 5(1)(f) as interpreted by the Court in the Chahal case. To the extent, therefore, that the exercise of the extended power may be inconsistent with the United Kingdom’s obligations under Article 5(1), the Government has decided to avail itself of the right of derogation conferred by Article 15(1) of the Convention and will continue to do so until further notice.",
+   "version": "made",
+   "status": "in the cited provision",
+   "found_in": "schedule-part-1-text",
+   "parts": [
+    "The United Kingdom Permanent Representative to the Council of Europe presents his compliments to the Secretary General of the Council, and has the honour to convey the following information in order to ensure compliance with the obligations of Her Majesty’s Government in the United Kingdom under Article 15(3) of the Convention for the Protection of Human Rights and Fundamental Freedoms signed at Rome on 4 November 1950.\nThe terrorist attacks in New York, Washington, D.C. and Pennsylvania on 11th September 2001 resulted in several thousand deaths, including many British victims and others from 70 different countries. In its resolutions 1368 (2001) and 1373 (2001), the United Nations Security Council recognised the attacks as a threat to international peace and security.\nThe threat from international terrorism is a continuing one. In its resolution 1373 (2001), the Security Council, acting under Chapter VII of the United Nations Charter, required all States to take measures to prevent the commission of terrorist attacks, including by denying safe haven to those who finance, plan, support or commit terrorist attacks.\nThere exists a terrorist threat to the United Kingdom from persons suspected of involvement in international terrorism. In particular, there are foreign nationals present in the United Kingdom who are suspected of being concerned in the commission, preparation or instigation of acts of international terrorism, of being members of organisations or groups which are so concerned or of having links with members of such organisations or groups, and who are a threat to the national security of the United Kingdom.\nAs a result, a public emergency, within the meaning of Article 15(1) of the Convention, exists in the United Kingdom.\nAs a result of the public emergency, provision is made in the Anti-terrorism, Crime and Security Act 2001, inter alia, for an extended power to arrest and detain a foreign national which will apply where it is intended to remove or deport the person from the United Kingdom but where removal or deportation is not for the time being possible, with the consequence that the detention would be unlawful under existing domestic law powers. The extended power to arrest and detain will apply where the Secretary of State issues a certificate indicating his belief that the person’s presence in the United Kingdom is a risk to national security and that he suspects the person of being an international terrorist. That certificate will be subject to an appeal to the Special Immigration Appeals Commission (“SIAC”), established under the Special Immigration Appeals Commission Act 1997, which will have power to cancel it if it considers that the certificate should not have been issued. There will be an appeal on a point of law from a ruling by SIAC. In addition, the certificate will be reviewed by SIAC at regular intervals. SIAC will also be able to grant bail, where appropriate, subject to conditions. It will be open to a detainee to end his detention at any time by agreeing to leave the United Kingdom.\nThe extended power of arrest and detention in the Anti-terrorism, Crime and Security Act 2001 is a measure which is strictly required by the exigencies of the situation. It is a temporary provision which comes into force for an initial period of 15 months and then expires unless renewed by Parliament. Thereafter, it is subject to annual renewal by Parliament. If, at any time, in the Government’s assessment, the public emergency no longer exists or the extended power is no longer strictly required by the exigencies of the situation, then the Secretary of State will, by Order, repeal the provision.\nThe Government has powers under the Immigration Act 1971 (“the 1971 Act”) to remove or deport persons on the ground that their presence in the United Kingdom is not conducive to the public good on national security grounds. Persons can also be arrested and detained under Schedules 2 and 3 to the 1971 Act pending their removal or deportation. The courts in the United Kingdom have ruled that this power of detention can only be exercised during the period necessary, in all the circumstances of the particular case, to effect removal and that, if it becomes clear that removal is not going to be possible within a reasonable time, detention will be unlawful (R v Governor of Durham Prison, ex parte Singh [1984] 1A11 ER 983).\nIt is well established that Article 5(1)(f) permits the detention of a person with a view to deportation only in circumstance where “action is being taken with a view to deportation” (Chahal v United Kingdom (1996) 23 EHRR 413 at paragraph 112). In that case the European Court of Human Rights indicated that detention will cease to be permissible under Article 5(1)(f) if deportation proceedings are not prosecuted with due diligence and that it was necessary in such cases to determine whether the duration of the deportation proceedings was excessive (paragraph 113).\nIn some cases, where the intention remains to remove or deport a person on national security grounds, continued detention may not be consistent with Article 5(1)(f) as interpreted by the Court in the Chahal case. This may be the case, for example, if the person has established that removal to their own country might result in treatment contrary to Article 3 of the Convention. In such circumstances, irrespective of the gravity of the threat to national security posed by the person concerned, it is well established that Article 3 prevents removal or deportation to a place where there is a real risk that the person will suffer treatment contrary to that article. If no alternative destination is immediately available then removal or deportation may not, for the time being, be possible even though the ultimate intention remains to remove or deport the person once satisfactory arrangements can be made. In addition, it may not be possible to prosecute the person for a criminal offence given the strict rules on the admissibility of evidence in the criminal justice system of the United Kingdom and the high standard of proof required.\nThe Government has considered whether the exercise of the extended power to detain contained in the Anti-terrorism, Crime and Security Act 2001 may be inconsistent with the obligations under Article 5(1) of the Convention. As indicated above, there may be cases where, notwithstanding a continuing intention to remove or deport a person who is being detained, it is not possible to say that “action is being taken with a view to deportation” within the meaning of Article 5(1)(f) as interpreted by the Court in the Chahal case. To the extent, therefore, that the exercise of the extended power may be inconsistent with the United Kingdom’s obligations under Article 5(1), the Government has decided to avail itself of the right of derogation conferred by Article 15(1) of the Convention and will continue to do so until further notice."
+   ],
+   "shifted": false,
+   "excerpt": "The United Kingdom Permanent Representative to the Council of Europe presents his compliments to the Secretary General of the Council, and has the honour to convey the following information in order to ensure compliance with the obligations of Her Majesty’s Government in the United Kingdom under Article 15(3) of the Convention for the Protection of Human Rights and Fundamental Freedoms signed at Rome on 4 November 1950.\nThe terrorist attacks in New York, Washington, D.C. and Pennsylvania on 11th September 2001 resulted in several thousand deaths, including many British victims and others from 70 different countries. In its resolutions 1368 (2001) and 1373 (2001), the United Nations Security Council recognised the attacks as a threat to international peace and security.\nThe threat from international terrorism is a continuing one. In its resolution 1373 (2001), the Security Council, acting under Chapter VII of the United Nations Charter, required all States to take measures to prevent the commission of terrorist attacks, including by denying safe haven to those who finance, plan, support or commit terrorist attacks.\nThere exists a terrorist threat to the United Kingdom from persons suspected of involvement in international terrorism. In particular, there are foreign nationals present in the United Kingdom who are suspected of being concerned in the commission, preparation or instigation of acts of international terrorism, of being members of organisations or groups which are so concerned or of having links with members of such organisations or groups, and who are a threat to the national security of the United Kingdom.\nAs a result, a public emergency, within the meaning of Article 15(1) of the Convention, exists in the United Kingdom.\nAs a result of the public emergency, provision is made in the Anti-terrorism, Crime and Security Act 2001, inter alia, for an extended power to arrest and detain a foreign national which will apply where it is intended to remove or deport the person from the United Kingdom but where removal or deportation is not for the time being possible, with the consequence that the detention would be unlawful under existing domestic law powers. The extended power to arrest and detain will apply where the Secretary of State issues a certificate indicating his belief that the person’s presence in the United Kingdom is a risk to national security and that he suspects the person of being an international terrorist. That certificate will be subject to an appeal to the Special Immigration Appeals Commission (“SIAC”), established under the Special Immigration Appeals Commission Act 1997, which will have power to cancel it if it considers that the certificate should not have been issued. There will be an appeal on a point of law from a ruling by SIAC. In addition, the certificate will be reviewed by SIAC at regular intervals. SIAC will also be able to grant bail, where appropriate, subject to conditions. It will be open to a detainee to end his detention at any time by agreeing to leave the United Kingdom.\nThe extended power of arrest and detention in the Anti-terrorism, Crime and Security Act 2001 is a measure which is strictly required by the exigencies of the situation. It is a temporary provision which comes into force for an initial period of 15 months and then expires unless renewed by Parliament. Thereafter, it is subject to annual renewal by Parliament. If, at any time, in the Government’s assessment, the public emergency no longer exists or the extended power is no longer strictly required by the exigencies of the situation, then the Secretary of State will, by Order, repeal the provision.\nThe Government has powers under the Immigration Act 1971 (“the 1971 Act”) to remove or deport persons on the ground that their presence in the United Kingdom is not conducive to the public good on national security grounds. Persons can also be arrested and detained under Schedules 2 and 3 to the 1971 Act pending their removal or deportation. The courts in the United Kingdom have ruled that this power of detention can only be exercised during the period necessary, in all the circumstances of the particular case, to effect removal and that, if it becomes clear that removal is not going to be possible within a reasonable time, detention will be unlawful (R v Governor of Durham Prison, ex parte Singh [1984] 1A11 ER 983).\nIt is well established that Article 5(1)(f) permits the detention of a person with a view to deportation only in circumstance where “action is being taken with a view to deportation” (Chahal v United Kingdom (1996) 23 EHRR 413 at paragraph 112). In that case the European Court of Human Rights indicated that detention will cease to be permissible under Article 5(1)(f) if deportation proceedings are not prosecuted with due diligence and that it was necessary in such cases to determine whether the duration of the deportation proceedings was excessive (paragraph 113).\nIn some cases, where the intention remains to remove or deport a person on national security grounds, continued detention may not be consistent with Article 5(1)(f) as interpreted by the Court in the Chahal case. This may be the case, for example, if the person has established that removal to their own country might result in treatment contrary to Article 3 of the Convention. In such circumstances, irrespective of the gravity of the threat to national security posed by the person concerned, it is well established that Article 3 prevents removal or deportation to a place where there is a real risk that the person will suffer treatment contrary to that article. If no alternative destination is immediately available then removal or deportation may not, for the time being, be possible even though the ultimate intention remains to remove or deport the person once satisfactory arrangements can be made. In addition, it may not be possible to prosecute the person for a criminal offence given the strict rules on the admissibility of evidence in the criminal justice system of the United Kingdom and the high standard of proof required.\nThe Government has considered whether the exercise of the extended power to detain contained in the Anti-terrorism, Crime and Security Act 2001 may be inconsistent with the obligations under Article 5(1) of the Convention. As indicated above, there may be cases where, notwithstanding a continuing intention to remove or deport a person who is being detained, it is not possible to say that “action is being taken with a view to deportation” within the meaning of Article 5(1)(f) as interpreted by the Court in the Chahal case. To the extent, therefore, that the exercise of the extended power may be inconsistent with the United Kingdom’s obligations under Article 5(1), the Government has decided to avail itself of the right of derogation conferred by Article 15(1) of the Convention and will continue to do so until further notice."
+  },
+  {
+   "act": "ukpga/1998/42",
+   "lean": "HRA1998",
+   "provision": "schedule-4-paragraph-4",
+   "edit": 1,
+   "day": "2014-04-01",
+   "source": "ukpga/2013/25",
+   "source_title": "Public Service Pensions Act 2013",
+   "via": "Sch. 8 para. 26",
+   "passage": "\nthe Public Service Pensions Act 2013;",
+   "version": "enacted",
+   "status": "in the cited provision",
+   "found_in": "schedule-8-paragraph-26",
+   "parts": [
+    "\nthe Public Service Pensions Act 2013;"
+   ],
+   "shifted": false,
+   "excerpt": "(e) the Public Service Pensions Act 2013;"
+  }
+ ]
+}

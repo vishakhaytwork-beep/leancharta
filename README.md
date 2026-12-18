@@ -53,6 +53,16 @@ Each of these dates is a theorem in [`Findings.lean`](Leancharta/Findings.lean),
 all three: [`tools/analyse.py`](tools/analyse.py) computes them into
 [`data/analysis.json`](data/analysis.json).
 
+**Every inserted passage is in its source.** An amendment quotes the words it puts in, so each
+passage an Act or order inserted should stand in that Act or order's own text.
+[`tools/quotes.py`](tools/quotes.py) fetches each source as first enacted or made and looks.
+All 47 passages long enough to check (two words and eight letters or more) stand, letter for
+letter, in the very provision their annotation cites. Three match once the comparison of
+versions is read one word or bracket over, and one (two definitions put in by one paragraph) in
+two parts. Lean checks each against the lines of its source:
+[`Quotations.lean`](Leancharta/Quotations.lean), theorem `all_found`. 41 shorter passages, such
+as "two" or "second", are counted but not checked.
+
 **Most of the Human Rights Act's changes were routine.** Of its 50 changes by statutory
 instrument, 26 move a function between the Lord Chancellor and a Secretary of State, 10 concern
 the UK's derogations from the Convention, 6 bring in the Thirteenth Protocol, 4 are remedial
@@ -106,9 +116,11 @@ python3 -m http.server -d site     # then open http://localhost:8000
    [`Leancharta/Acts`](Leancharta/Acts), each ending in three theorems proved by `decide +kernel`:
    `replays`, `traced` (every byte of today's text is traced to the enacted text or an amendment)
    and `typesetting_only` (amendments marked editorial change no letter or digit).
-5. **Analyse** ([`tools/analyse.py`](tools/analyse.py)). What lasted, which office each
+5. **Check against the sources** ([`tools/quotes.py`](tools/quotes.py)). Every inserted passage
+   looked for in the Act or order credited with it, as first enacted or made.
+6. **Analyse** ([`tools/analyse.py`](tools/analyse.py)). What lasted, which office each
    provision names over time, and every time limit, from the histories alone.
-6. **Audit** ([`tools/audit.sh`](tools/audit.sh)). No `sorry`, no `native_decide`, nothing but
+7. **Audit** ([`tools/audit.sh`](tools/audit.sh)). No `sorry`, no `native_decide`, nothing but
    Lean's standard axioms.
 
 **Texts are stored as numbers.** A provision is stored as its bytes read as one number in base 256, so
@@ -139,7 +151,8 @@ example : HRA1998.s1.reads 20040622 words!"Article 1 of the Thirteenth Protocol"
 To rebuild everything from the sources:
 
 ```sh
-python3 tools/fetch.py && python3 tools/history.py && python3 tools/effects.py && python3 tools/analyse.py
+python3 tools/fetch.py && python3 tools/history.py && python3 tools/effects.py
+python3 tools/quotes.py && python3 tools/analyse.py
 python3 tools/gen_lean.py && lake build && bash tools/audit.sh && python3 site/build.py
 ```
 
@@ -165,7 +178,6 @@ This is not an official source of the law and not legal advice. The official tex
 - More of the canon: the Parliament Act's companions (Fixed-term Parliaments Act 2011,
   Dissolution and Calling of Parliament Act 2022), the devolution Acts, the Constitutional Reform
   Act 2005.
-- Check each inserted passage against the text of the Act or order credited with it.
 - When each provision came into force, as well as what it said.
 - A language for writing a bill and testing what it would change.
 

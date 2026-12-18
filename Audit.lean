@@ -23,3 +23,4 @@ open Charta
 #print axioms Findings.protocols_lord_chancellor_2001
 #print axioms Findings.rules_lord_chancellor_back_2006
 #print axioms Findings.no_section_7A_before
+#print axioms Quotations.all_found

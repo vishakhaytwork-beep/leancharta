@@ -39,3 +39,35 @@ def Provision.reads (p : Provision) (d : Day) (q : Text) : Bool :=
   | none => false
 
 end Charta
+
+/-! ## Checking a passage against its source
+
+An amending Act or order quotes the words it puts in. A `Quotation` holds those words (in one
+or more parts) and the lines of the amending text that hold them; `found` checks, letter for
+letter, that each part stands in those lines. Typesetting is set aside on both sides
+(`letters`), as quotation marks, dashes and spacing differ between the two prints. -/
+
+namespace Charta
+
+/-- A list of bytes as a text. -/
+def Text.ofBytes (bs : List Nat) : Text := ⟨bs.length, pack bs⟩
+
+/-- A text with typesetting set aside: its letters (as lower case), digits and brackets. -/
+def Text.squash (t : Text) : Text := Text.ofBytes (letters t)
+
+structure Quotation where
+  /-- Where the words were put, such as `"HRA1998 section-2"` -/
+  into : String
+  /-- The Act or order that put them there, by legislation.gov.uk id -/
+  source : String
+  /-- The provision of the source its annotation cites -/
+  via : String
+  parts : List Text
+  /-- Lines of the source, as first enacted or made -/
+  excerpt : Text
+
+def Quotation.found (q : Quotation) : Bool :=
+  let e := q.excerpt.squash
+  q.parts.all (fun x => e.occurs x.squash)
+
+end Charta

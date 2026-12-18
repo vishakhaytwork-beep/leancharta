@@ -1,4 +1,112 @@
 {
+ "data/raw/made/ukpga-1949-103-enacted.xml": {
+  "url": "https://www.legislation.gov.uk/ukpga/1949/103/enacted/data.xml",
+  "bytes": 9545,
+  "sha256": "ab5c1a99df760250d5dcd60916b4af864caba6cb858e6a431661e43c9df5b2dc",
+  "retrieved": "2026-12-18T17:30:46Z"
+ },
+ "data/raw/made/ukpga-1968-13-enacted.xml": {
+  "url": "https://www.legislation.gov.uk/ukpga/1968/13/enacted/data.xml",
+  "bytes": 360739,
+  "sha256": "f33072c7688535184c60800abdea83d40a4820e4f9cfeb097fa5c1dcf50af525",
+  "retrieved": "2026-12-18T17:30:09Z"
+ },
+ "data/raw/made/ukpga-2002-26-enacted.xml": {
+  "url": "https://www.legislation.gov.uk/ukpga/2002/26/enacted/data.xml",
+  "bytes": 923312,
+  "sha256": "865e3a760d658dff1faa4bdaa6535263f075382568807765f054d172f5ec5a4d",
+  "retrieved": "2026-12-18T17:32:30Z"
+ },
+ "data/raw/made/ukpga-2005-4-enacted.xml": {
+  "url": "https://www.legislation.gov.uk/ukpga/2005/4/enacted/data.xml",
+  "bytes": 2322312,
+  "sha256": "1c7c5b20a443a8d6de99fce23c9d10980edb25d2e3c9dd5f43a271b2578947d8",
+  "retrieved": "2026-12-18T17:32:23Z"
+ },
+ "data/raw/made/ukpga-2005-9-enacted.xml": {
+  "url": "https://www.legislation.gov.uk/ukpga/2005/9/enacted/data.xml",
+  "bytes": 783862,
+  "sha256": "a3902d0bedeaf77ad2e889c8280fbaa788f7584e830ae00a36f5f50293fa4897",
+  "retrieved": "2026-12-18T17:32:21Z"
+ },
+ "data/raw/made/ukpga-2006-32-enacted.xml": {
+  "url": "https://www.legislation.gov.uk/ukpga/2006/32/enacted/data.xml",
+  "bytes": 1521255,
+  "sha256": "b48f794556348054cae8c2c000c0a0ff410bee97e83ef1c140974c66c0ea1f36",
+  "retrieved": "2026-12-18T17:34:37Z"
+ },
+ "data/raw/made/ukpga-2013-22-enacted.xml": {
+  "url": "https://www.legislation.gov.uk/ukpga/2013/22/enacted/data.xml",
+  "bytes": 2651336,
+  "sha256": "e38f9dd8d3a1be6e3d9bd157314c1d83c92a5fd15f15d0bd34b851970de5df7b",
+  "retrieved": "2026-12-18T17:32:24Z"
+ },
+ "data/raw/made/ukpga-2013-25-enacted.xml": {
+  "url": "https://www.legislation.gov.uk/ukpga/2013/25/enacted/data.xml",
+  "bytes": 360933,
+  "sha256": "205ac472143a1801bad555d444bace2e4b673a1f01ab481ddafc3dfa213f0739",
+  "retrieved": "2026-12-18T17:34:40Z"
+ },
+ "data/raw/made/ukpga-2021-23-enacted.xml": {
+  "url": "https://www.legislation.gov.uk/ukpga/2021/23/enacted/data.xml",
+  "bytes": 153789,
+  "sha256": "b04fbcb5ee62fb0ae6716c4927cb1b55f6821c2d7846f2c0c36d10e50d6b0ef1",
+  "retrieved": "2026-12-18T17:32:27Z"
+ },
+ "data/raw/made/uksi-2000-2040-made.xml": {
+  "url": "https://www.legislation.gov.uk/uksi/2000/2040/made/data.xml",
+  "bytes": 64505,
+  "sha256": "8c882ab771b00435ad646c8d47351cd9357acc0684d643c49a029de60b304ad2",
+  "retrieved": "2026-12-18T17:34:38Z"
+ },
+ "data/raw/made/uksi-2001-3500-made.xml": {
+  "url": "https://www.legislation.gov.uk/uksi/2001/3500/made/data.xml",
+  "bytes": 94398,
+  "sha256": "6517dd1f1f158f7369b0f6ab70bc50af3c8222e7016a956aa40497f0194382c9",
+  "retrieved": "2026-12-18T17:31:27Z"
+ },
+ "data/raw/made/uksi-2001-4032-made.xml": {
+  "url": "https://www.legislation.gov.uk/uksi/2001/4032/made/data.xml",
+  "bytes": 23062,
+  "sha256": "b1582c3310c5bdd9b7d89c3cf9190f3b8f66815fd6c26f98351a42c7456afa96",
+  "retrieved": "2026-12-18T17:34:39Z"
+ },
+ "data/raw/made/uksi-2003-1887-made.xml": {
+  "url": "https://www.legislation.gov.uk/uksi/2003/1887/made/data.xml",
+  "bytes": 68105,
+  "sha256": "5029f83d233aa1bd1d3445201cd7f59cfd56d5e1c42cc8ca6b6355736e48ada6",
+  "retrieved": "2026-12-18T17:31:28Z"
+ },
+ "data/raw/made/uksi-2004-1574-made.xml": {
+  "url": "https://www.legislation.gov.uk/uksi/2004/1574/made/data.xml",
+  "bytes": 13420,
+  "sha256": "32b2bfe0ac44fa5a9239f74efd7c65bf9cc6065b8cb06405b89e2deb77fa57ba",
+  "retrieved": "2026-12-18T17:33:15Z"
+ },
+ "data/raw/made/uksi-2005-3429-made.xml": {
+  "url": "https://www.legislation.gov.uk/uksi/2005/3429/made/data.xml",
+  "bytes": 27792,
+  "sha256": "4fe1162c62a0aa642a320da845dfbcd02652a7d6ade6584215e694b3ac11d80a",
+  "retrieved": "2026-12-18T17:31:29Z"
+ },
+ "data/raw/made/uksi-2020-1160-made.xml": {
+  "url": "https://www.legislation.gov.uk/uksi/2020/1160/made/data.xml",
+  "bytes": 13819,
+  "sha256": "16ba2361e4c302ea4f3fb582e45f2988bf6e0c002b90809253694ff2ec8e4876",
+  "retrieved": "2026-12-18T17:32:31Z"
+ },
+ "data/raw/made/uksi-2026-1205-made.xml": {
+  "url": "https://www.legislation.gov.uk/uksi/2026/1205/made/data.xml",
+  "bytes": 14561,
+  "sha256": "0ff241153546f321a0a06d451ccee2553e19db5277859ce95e8dc56e4b8411bd",
+  "retrieved": "2026-12-18T17:32:32Z"
+ },
+ "data/raw/made/uksi-2026-723-made.xml": {
+  "url": "https://www.legislation.gov.uk/uksi/2026/723/made/data.xml",
+  "bytes": 105218,
+  "sha256": "074f825b8275e63fbcb6f65fe138cf0d9e7bb024e5a71522a521db48044fec8e",
+  "retrieved": "2026-12-18T17:32:26Z"
+ },
  "data/raw/sources/ukpga-1949-103.xml": {
   "url": "https://www.legislation.gov.uk/ukpga/1949/103/data.xml",
   "bytes": 9604,

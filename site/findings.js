@@ -11,10 +11,13 @@ const n0 = n => n.toLocaleString('en-GB');
 const pct = x => `${Math.round(x * 100)}%`;
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 const label = id => {
-  const s = id.match(/^section-(\w+)$/);
-  if (s) return `s. ${s[1]}`;
-  const a = id.match(/^schedule-(\w+)(?:-part-(\w+))?(?:-(?:article|paragraph)-(\w+))?/);
-  return a ? `Sch. ${a[1]}${a[2] ? ` Pt. ${a[2]}` : ''}${a[3] ? ` para. ${a[3]}` : ''}` : id;
+  if (!id) return '';
+  const s = id.match(/^(section|article|regulation)-(\w+)$/);
+  if (s) return `${{section: 's.', article: 'art.', regulation: 'reg.'}[s[1]]} ${s[2]}`;
+  const a = id.match(/^schedule(?:-(\d+\w*))?(?:-part-(\w+))?(?:-(?:article|paragraph)-(\w+))?/);
+  if (!a) return id;
+  const kind = /-article-/.test(id) ? 'Art.' : 'para.';
+  return `Sch.${a[1] ? ` ${a[1]}` : ''}${a[2] ? ` Pt. ${a[2]}` : ''}${a[3] ? ` ${kind} ${a[3]}` : ''}`;
 };
 const KIND = {act: 'var(--act)', instrument: 'var(--order)', base: 'var(--base)'};
 /** A title with 'the' in front, unless it already has one: 'the Parliament Act 1949', 'The Transfer of Functions Order'. */
@@ -127,4 +130,29 @@ const the = t => /^the\s/i.test(t) ? t : `the ${t}`;
   const axis = el('div', 'axis');
   for (const y of [1920, 1940, 1960, 1980, 2000, 2020]) { const t = el('span', null, String(y)); t.style.left = `${X(`${y}-01-01`)}%`; axis.append(t); }
   root.after(axis);
+}
+
+/* ------------------------------------------------------------------ checked against the source */
+{
+  const Q = A.quotes, root = $('quotes');
+  const ok = Q.passages.filter(o => o.status.startsWith('in the cited provision'));
+  $('quotes-lede').textContent =
+    `${ok.length} of the ${Q.passages.length} inserted passages long enough to check stand, letter for letter, in the provision ` +
+    `of the Act or order their annotation cites, as first enacted or made. ` +
+    `${Q.too_short} shorter ones, such as "two" or "second", are counted but not checked.`;
+  const by = new Map();
+  for (const o of Q.passages) by.set(o.source, [...(by.get(o.source) || []), o]);
+  for (const [, os] of [...by].sort((a, b) => a[1][0].day.localeCompare(b[1][0].day))) {
+    const row = el('li', 'row');
+    row.append(el('time', null, year(os[0].day)));
+    const body = el('div');
+    body.append(el('b', null, os[0].source_title));
+    const into = [...new Set(os.map(o => `${o.lean.replace(/\d{4}$/, m => ' ' + m)} ${label(o.provision)}`))];
+    const found = [...new Set(os.map(o => o.found_in ? label(o.found_in) : null).filter(Boolean))];
+    const good = os.every(o => o.status.startsWith('in the cited provision'));
+    body.append(el('small', null, `${os.length} passage${os.length === 1 ? '' : 's'} into ${into.join(', ')}: ` +
+      (good ? `found in ${found.join(', ')}` : os.map(o => o.status).join('; '))));
+    row.append(body);
+    root.append(row);
+  }
 }

@@ -31,6 +31,10 @@ def main():
                           for e in p["edits"]],
             })
     analysis = json.loads((ROOT / "data" / "analysis.json").read_text())
+    q = json.loads((ROOT / "data" / "quotes.json").read_text())
+    analysis["quotes"] = {"too_short": q["too_short"], "passages": [
+        {k: o.get(k) for k in ("lean", "provision", "day", "source", "source_title", "via", "status", "found_in", "shifted")}
+        for o in q["passages"]]}
     data = {"acts": acts, "sources": dict(sorted(sources.items())), "provisions": provisions, "analysis": analysis}
     text = json.dumps(data, ensure_ascii=False, separators=(",", ":"))
     (SITE / "data.json").write_text(text + "\n")

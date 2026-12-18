@@ -11,6 +11,7 @@ for f in Leancharta/Acts/*.lean; do
   a=$(basename "$f" .lean)
   grep -q "^#print axioms $a.replays" Audit.lean || { echo "Audit.lean does not check $a"; exit 1; }
 done
+grep -q "^theorem all_found : all.all Quotation.found = true := by decide +kernel" Leancharta/Quotations.lean || { echo "no all_found in Quotations.lean"; exit 1; }
 out=$(lake env lean Audit.lean)
 echo "$out"
 extra=$(echo "$out" | tr '\n' ' ' | grep -oE '\[[^]]*\]' | tr -d '[] ' | tr ',' '\n' | sort -u | grep -vE '^(propext|Classical[.]choice|Quot[.]sound)$' | grep -v '^$' || true)

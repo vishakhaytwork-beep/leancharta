@@ -203,7 +203,8 @@ def provisions(root) -> list[dict]:
             if not any(tag(a) == "P1" for a in ancestors(p1)):
                 unit(p1, p1.get("id"))
     for sch in root.iter(NS + "Schedule"):
-        sid = "schedule-" + (re.search(r"(\d+[A-Z]*)", plain(sch.find(NS + "Number"))) or re.search(r"(\d+[A-Z]*)", sch.get("id") or "0")).group(1)
+        num = re.search(r"(\d+[A-Z]*)", plain(sch.find(NS + "Number"))) or re.search(r"(\d+[A-Z]*)", sch.get("id") or "")
+        sid = f"schedule-{num.group(1)}" if num else "schedule"  # an instrument's only Schedule has no number
         # Articles (of the Convention, say) are units whether the XML wraps them in a Chapter or a
         # Pblock; versions of the same Act do both, so they are named by their number, not their XML id.
         articles = [c for c in sch.iter() if tag(c) in ("Chapter", "Pblock") and ARTICLE.match(plain(c.find(NS + "Number")) or plain(c.find(NS + "Title")))]
