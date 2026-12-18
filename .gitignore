@@ -1,0 +1,8 @@
+.lake/
+build/
+__pycache__/
+*.olean
+# raw downloads: re-fetch with tools/fetch.py; data/MANIFEST.json keeps each file's sha256
+data/raw/
+site/dist/
+.DS_Store

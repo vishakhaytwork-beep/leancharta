@@ -1,0 +1,42 @@
+[
+ {
+  "act": "ukpga/Geo5/1-2/13",
+  "provision": "section-2",
+  "day": "1991-02-01",
+  "op": "splice",
+  "old": "A.D. HH 1. ",
+  "new": ""
+ },
+ {
+  "act": "ukpga/Geo5/1-2/13",
+  "provision": "section-2",
+  "day": "1991-02-01",
+  "op": "splice",
+  "old": "Â£or",
+  "new": "for"
+ },
+ {
+  "act": "ukpga/Geo5/1-2/13",
+  "provision": "section-5",
+  "day": "1991-02-01",
+  "op": "splice",
+  "old": " Provisional",
+  "new": ""
+ },
+ {
+  "act": "ukpga/1998/42",
+  "provision": "section-22",
+  "day": "2009-10-31",
+  "op": "splice",
+  "old": "Section 21(5), so far as it relates to any provision contained in the Army Act 1955, the Air Force Act 1955 or the Naval Discipline Act 1957, extends to any place to which that provision extends",
+  "new": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . "
+ },
+ {
+  "act": "ukpga/1998/42",
+  "provision": "schedule-1-part-3-article-2",
+  "day": "2004-06-22",
+  "op": "omit",
+  "old": "",
+  "new": ""
+ }
+]

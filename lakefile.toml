@@ -1,0 +1,5 @@
+name = "Leancharta"
+defaultTargets = ["Leancharta"]
+
+[[lean_lib]]
+name = "Leancharta"

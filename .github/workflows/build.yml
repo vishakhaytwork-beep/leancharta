@@ -1,0 +1,26 @@
+name: build
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+jobs:
+  lean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Lean
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Generated Lean is up to date with data/
+        run: |
+          python3 tools/gen_lean.py
+          git diff --exit-code -- Leancharta Leancharta.lean
+      - run: lake build
+      - run: bash tools/audit.sh
+      - name: Site data is up to date, and the scripts parse
+        run: |
+          python3 site/build.py
+          git diff --exit-code -- site/data.json
+          for f in site/*.js; do node --input-type=module --check < "$f" || exit 1; done

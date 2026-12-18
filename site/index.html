@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Leancharta threads</title>
+<meta name="claude:search" content="An animated field of threads showing every word of three UK constitutional Acts (the Parliament Acts 1911 and 1949 and the Human Rights Act 1998), coloured by who wrote each word: the Act as first passed, a later Act of Parliament, or a statutory instrument. Press play or drag the timeline from 1911 to 2026 to watch words arrive and disappear; hover a thread to see its words and source. Below, a list of every change in order. Like a legislative history visualisation or a git blame for the law.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#121310;--panel:#1b1c18;--ink:#ece6d6;--soft:#a9a291;--line:#34352f;
+  --base:#e8dfca;--act:#2fb67c;--order:#ef4b5c;--editorial:#615e55;--unexplained:#7cc4ff}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;background:var(--bg);color:var(--ink)}
+body{font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(20px,3vw,40px);padding-inline:max(4vw,16px)}
+main{max-width:1240px;margin:0 auto}
+h1{font:500 clamp(32px,4.6vw,52px)/1.05 Newsreader,Georgia,serif;margin:0 0 10px;max-width:22ch}
+h2{font:500 30px/1.1 Newsreader,Georgia,serif;margin:0 0 6px}
+p{margin:0 0 10px;max-width:68ch}
+.lede{color:var(--soft)}
+.key{display:flex;flex-wrap:wrap;gap:6px 20px;margin:14px 0 0;padding:0;list-style:none;font-size:14px}
+.key li{display:flex;align-items:center;gap:8px}
+.key i{width:22px;height:6px;border-radius:2px;display:inline-block}
+.key b{font-weight:600}
+#field{display:block;width:100%;height:clamp(300px,46vh,500px);margin-top:18px;cursor:crosshair;touch-action:pan-y}
+.deck{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;margin-top:10px}
+#play{width:52px;height:52px;border-radius:50%;border:0;background:var(--ink);color:var(--bg);font-size:18px;cursor:pointer}
+#play:focus-visible,#when:focus-visible,.story button:focus-visible{outline:3px solid var(--act);outline-offset:3px}
+.time{position:relative;height:84px}
+#bars{position:absolute;inset:0 0 22px 0;width:100%;height:62px}
+#when{position:absolute;left:0;right:0;bottom:16px;width:100%;margin:0;height:70px;background:none;appearance:none;-webkit-appearance:none;cursor:ew-resize}
+#when::-webkit-slider-runnable-track{height:70px;background:none}
+#when::-moz-range-track{height:70px;background:none}
+#when::-webkit-slider-thumb{-webkit-appearance:none;width:14px;height:70px;background:linear-gradient(var(--ink),var(--ink)) center/2px 100% no-repeat}
+#when::-moz-range-thumb{width:14px;height:70px;border:0;border-radius:0;background:linear-gradient(var(--ink),var(--ink)) center/2px 100% no-repeat}
+.years{position:absolute;left:0;right:0;bottom:0;height:16px;font-size:13px;color:var(--soft)}
+.years span{position:absolute;transform:translateX(-50%)}
+.readout{display:flex;flex-wrap:wrap;gap:4px 28px;align-items:baseline;margin-top:8px}
+#date{font:500 30px/1.1 Newsreader,Georgia,serif}
+#count{color:var(--soft)}
+#tip{position:fixed;z-index:2;pointer-events:none;max-width:340px;background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:10px 12px;font-size:14px;line-height:1.4;display:none}
+#tip b{display:block}
+#tip q{display:block;color:var(--soft);margin-top:6px}
+.story{border-top:1px solid var(--line)}
+.story ol{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:2px}
+.story button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:9.5em 1.1em minmax(0,1fr);gap:4px 12px;width:100%;padding:9px 8px;border-radius:4px;cursor:pointer}
+.story button:hover,.story button[aria-current=true]{background:var(--panel)}
+.story time{color:var(--soft);font-variant-numeric:tabular-nums}
+.story i{width:10px;height:10px;border-radius:2px;margin-top:7px}
+.story small{display:block;color:var(--soft);font-size:14px}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+footer a,.story a{color:var(--ink)}
+@media(max-width:600px){.story button{grid-template-columns:1.1em minmax(0,1fr)}.story time{grid-column:2}.story i{grid-row:1/3}}
+</style>
+</head>
+<body>
+<main>
+<section class="band">
+  <h1>Who wrote the UK's constitutional Acts, word by word</h1>
+  <p class="lede">Each thread is a run of words, coloured by who wrote it. Press play to watch the law change from 1911 to today: words grow in when they are added and fade when they are removed. Lean checks that the history replays, word for word, to today's official text.</p>
+  <ul class="key" id="key"></ul>
+  <canvas id="field" role="img" aria-label="Every word of the Parliament Acts 1911 and 1949 and the Human Rights Act 1998 as threads, coloured by who wrote it, on the date shown below."></canvas>
+  <div class="deck">
+    <button id="play" type="button" aria-label="Play">▶</button>
+    <div class="time">
+      <svg id="bars" aria-hidden="true"></svg>
+      <input id="when" type="range" aria-label="Date shown">
+      <div class="years" id="years" aria-hidden="true"></div>
+    </div>
+  </div>
+  <div class="readout" aria-live="polite"><span id="date"></span><span id="count"></span></div>
+</section>
+<section class="band story">
+  <h2>Every change, in order</h2>
+  <p class="lede">Choose one to see the threads as they stood that day. Changes that only touch spacing or quotation marks are left out.</p>
+  <ol id="story"></ol>
+</section>
+<footer class="band">
+  <p>Text from <a href="https://www.legislation.gov.uk">legislation.gov.uk</a>, Crown copyright, reused under the Open Government Licence v3.0. This is not an official source of the law and not legal advice.</p>
+</footer>
+</main>
+<div id="tip" role="tooltip"></div>
+<script type="module" src="threads.js"></script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+[
+ {
+  "act": "ukpga/1998/42",
+  "provision": "s. 3",
+  "type": "excluded by 1997 c. 43, s. 34A (as inserted)",
+  "by": "ukpga/2024/21",
+  "by_title": "Victims and Prisoners Act 2024",
+  "by_provision": "s. 69",
+  "extent": "E+W",
+  "in_force": [],
+  "textual": false
+ },
+ {
+  "act": "ukpga/1998/42",
+  "provision": "s. 3",
+  "type": "excluded by 2003 c. 44, s. 268A (as inserted)",
+  "by": "ukpga/2024/21",
+  "by_title": "Victims and Prisoners Act 2024",
+  "by_provision": "s. 70",
+  "extent": "E+W",
+  "in_force": [],
+  "textual": false
+ },
+ {
+  "act": "ukpga/1998/42",
+  "provision": "s. 3",
+  "type": "excluded by 2012 c. 10, s. 128(7) (as inserted)",
+  "by": "ukpga/2024/21",
+  "by_title": "Victims and Prisoners Act 2024",
+  "by_provision": "s. 71",
+  "extent": "E+W",
+  "in_force": [],
+  "textual": false
+ },
+ {
+  "act": "ukpga/1998/42",
+  "provision": "s. 3",
+  "type": "excluded",
+  "by": "ukpga/2023/37",
+  "by_title": "Illegal Migration Act 2023",
+  "by_provision": "s. 1(5)",
+  "extent": "S+A+M+E+A+S+A+F+F+E+C+T+E+D",
+  "in_force": [],
+  "textual": false
+ }
+]

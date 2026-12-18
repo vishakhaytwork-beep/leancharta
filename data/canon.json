@@ -1,0 +1,23 @@
+{
+  "about": "The Acts Leancharta treats as constitutional. The UK has no single written constitution, so this list is a choice; each entry says why it is on it. Ids are legislation.gov.uk ids.",
+  "acts": [
+    {
+      "id": "ukpga/Geo5/1-2/13",
+      "lean": "PA1911",
+      "title": "Parliament Act 1911",
+      "why": "Limits the House of Lords' power to block bills, and set the longest a Parliament may last."
+    },
+    {
+      "id": "ukpga/Geo6/12-13-14/103",
+      "lean": "PA1949",
+      "title": "Parliament Act 1949",
+      "why": "Amends the 1911 Act to shorten the Lords' delaying power: the first replay test, one Act changing another."
+    },
+    {
+      "id": "ukpga/1998/42",
+      "lean": "HRA1998",
+      "title": "Human Rights Act 1998",
+      "why": "Brings the European Convention on Human Rights into UK law; courts may declare an Act incompatible with it."
+    }
+  ]
+}

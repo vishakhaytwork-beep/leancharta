@@ -1,0 +1,401 @@
+{
+ "act": {
+  "id": "ukpga/Geo6/12-13-14/103",
+  "lean": "PA1949",
+  "title": "Parliament Act 1949",
+  "enacted": "1949-12-16",
+  "versions": [
+   "1991-02-01"
+  ],
+  "today": "1991-02-01"
+ },
+ "sources": {
+  "ukpga/1986/12": {
+   "title": "Statute Law (Repeals) Act 1986",
+   "class": "UnitedKingdomPublicGeneralAct",
+   "year": "1986",
+   "kind": "act"
+  }
+ },
+ "provisions": [
+  {
+   "id": "section-1",
+   "title": "Substitution of references to two sessions and one year for reference to three sessions and two years respectively.",
+   "enacted": "The Parliament Act, 1911, shall have effect, and shall be deemed to have had effect from the beginning of the session in which the Bill for this Act originated (save as regards that Bill itself), as if—\n(a) there had been substituted in subsections (1) and (4) of section two thereof, for the words \" in three successive sessions \" , \" for the third time \", \" in the third of those sessions \", \" in the third session \", and \" in the second or third session\" respectively, the words \" in two successive sessions \", \" for the second time \", \" in the second of those sessions \", \" in the second session \", and \" in the second session \" respectively; and\n(b) there had been substituted in subsection (1) of the said section two, for the words \" two years have elapsed \" the words \" one year has elapsed \":\nProvided that, if a Bill has been rejected for the second time by the House of Lords before the signification of the Royal Assent to the Bill for this Act, whether such rejection was in the same session as that in which the Royal Assent to the Bill for this Act was signified or in an earlier session, the requirement of the said section two that a Bill is to be presented to His Majesty on its rejection for the second time by the House of Lords shall have effect in relation to the Bill rejected as a requirement that it is to be presented to His Majesty as soon as the Royal Assent to the Bill for this Act has been signified, and, notwithstanding that such rejection was in an earlier session, the Royal Assent to the Bill rejected may be signified in the session in which the Royal Assent to the Bill for this Act was signified.",
+   "today": "The Parliament Act, 1911, shall have effect, and shall be deemed to have had effect from the beginning of the session in which the Bill for this Act originated (save as regards that Bill itself), as if—\n(a) there had been substituted in subsections (1) and (4) of section two thereof, for the words “in three successive sessions”, “for the third time”, “in the third of those sessions”, “in the third session”, and “in the second or third session” respectively, the words “ in two successive sessions”, “for the second time”, “in the second of those sessions”, “in the second session”, and “in the second session” respectively; and\n(b) there had been substituted in subsection (1) of the said section two, for the words “two years have elapsed” the words “one year has elapsed”:\n...",
+   "edits": [
+    {
+     "day": "1986-05-02",
+     "op": "splice",
+     "pos": 802,
+     "old": "Provided that, if a Bill has been rejected for the second time by the House of Lords before the signification of the Royal Assent to the Bill for this Act, whether such rejection was in the same session as that in which the Royal Assent to the Bill for this Act was signified or in an earlier session, the requirement of the said section two that a Bill is to be presented to His Majesty on its rejection for the second time by the House of Lords shall have effect in relation to the Bill rejected as a requirement that it is to be presented to His Majesty as soon as the Royal Assent to the Bill for this Act has been signified, and, notwithstanding that such rejection was in an earlier session, the Royal Assent to the Bill rejected may be signified in the session in which the Royal Assent to the Bill for this Act was signified",
+     "new": "",
+     "kind": "act",
+     "source": "ukpga/1986/12",
+     "via": "Sch. 1 Pt. X",
+     "note": "S. 1 proviso repealed by Statute Law (Repeals) Act 1986 (c. 12), s. 1(1), Sch. 1 Pt. X"
+    },
+    {
+     "day": "1986-05-02",
+     "op": "splice",
+     "pos": 803,
+     "old": "",
+     "new": "..",
+     "kind": "act",
+     "source": "ukpga/1986/12",
+     "via": "Sch. 1 Pt. X",
+     "note": "S. 1 proviso repealed by Statute Law (Repeals) Act 1986 (c. 12), s. 1(1), Sch. 1 Pt. X"
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 299,
+     "old": "\" ",
+     "new": "“",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 328,
+     "old": " \" ",
+     "new": "”",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 331,
+     "old": "\" ",
+     "new": "“",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 350,
+     "old": " \"",
+     "new": "”",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 353,
+     "old": "\" ",
+     "new": "“",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 384,
+     "old": " \"",
+     "new": "”",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 387,
+     "old": "\" ",
+     "new": "“",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 408,
+     "old": " \"",
+     "new": "”",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 415,
+     "old": "\" ",
+     "new": "“",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 446,
+     "old": "\"",
+     "new": "”",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 472,
+     "old": "\"",
+     "new": "“",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 500,
+     "old": " \"",
+     "new": "”",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 503,
+     "old": "\" ",
+     "new": "“",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 523,
+     "old": " \"",
+     "new": "”",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 526,
+     "old": "\" ",
+     "new": "“",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 558,
+     "old": " \"",
+     "new": "”",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 561,
+     "old": "\" ",
+     "new": "“",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 583,
+     "old": " \"",
+     "new": "”",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 590,
+     "old": "\" ",
+     "new": "“",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 612,
+     "old": " \"",
+     "new": "”",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 720,
+     "old": "\" ",
+     "new": "“",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 743,
+     "old": " \"",
+     "new": "”",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 755,
+     "old": "\" ",
+     "new": "“",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 776,
+     "old": " \"",
+     "new": "”",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "section-2",
+   "title": "Short title, construction and citation.",
+   "enacted": "(1) This Act may be cited as the Parliament Act, 1949.\n(2) This Act and the Parliament Act, 1911, shall be construed as one and may be cited together as the Parliament Acts, 1911 and 1949, and accordingly subsection (1) of section four of the Parliament Act, 1911 (which specifies the words of enactment to be inserted in a Bill presented to His Majesty under that Act) shall have effect with the substitution of the words \" the Parliament Acts, 1911 and 1949 \" for the words \" the Parliament Act, 1911 \".",
+   "today": "(1) This Act may be cited as the Parliament Act 1949.\n(2) This Act and the Parliament Act 1911, shall be construed as one and may be cited together as the Parliament Acts 1911 and 1949, and accordingly subsection (1) of section four of the Parliament Act, 1911 (which specifies the words of enactment to be inserted in a Bill presented to His Majesty under that Act) shall have effect with the substitution of the words “the Parliament Acts, 1911 and 1949” for the words “the Parliament Act, 1911”.",
+   "edits": [
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 47,
+     "old": ",",
+     "new": "",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 89,
+     "old": ",",
+     "new": "",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 170,
+     "old": ",",
+     "new": "",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 420,
+     "old": "\" ",
+     "new": "“",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 455,
+     "old": " \"",
+     "new": "”",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 471,
+     "old": "\" ",
+     "new": "“",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    },
+    {
+     "day": "1991-02-01",
+     "op": "splice",
+     "pos": 496,
+     "old": " \"",
+     "new": "”",
+     "kind": "editorial",
+     "source": null,
+     "via": "",
+     "note": ""
+    }
+   ]
+  }
+ ]
+}
